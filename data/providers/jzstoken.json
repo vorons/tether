@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "jzstoken",
  "models": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "context": 1000000,
-   "id": "deepseek-v4.1-flash"
+   "id": "deepseek-v4.1-flash-1017"
   },
   {
    "context": 1000000,

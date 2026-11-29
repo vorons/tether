@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "nvidia",
  "models": [
   {
@@ -64,7 +64,15 @@
   },
   {
    "context": 262144,
+   "id": "mistralai/mistral-large-4-1t-a52b"
+  },
+  {
+   "context": 262144,
    "id": "moonshotai/kimi-k2.6"
+  },
+  {
+   "context": 1048576,
+   "id": "moonshotai/kimi-k3.1-pro"
   },
   {
    "context": 0,

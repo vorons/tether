@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "edenai",
  "models": [
   {
@@ -815,6 +815,10 @@
    "id": "palmyra-vision-7b"
   },
   {
+   "context": 16384,
+   "id": "phi-4"
+  },
+  {
    "context": 128000,
    "id": "pixtral-large-2502"
   },
@@ -825,6 +829,10 @@
   {
    "context": 4096,
    "id": "qwen-mt-plus"
+  },
+  {
+   "context": 32768,
+   "id": "qwen2.5-72b-instruct"
   },
   {
    "context": 32768,

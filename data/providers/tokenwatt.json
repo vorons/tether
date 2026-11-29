@@ -1,10 +1,10 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "tokenwatt",
  "models": [
   {
-   "context": 131072,
-   "id": "qwen/qwen3-coder-30b-a3b-instruct"
+   "context": 262144,
+   "id": "qwen/qwen3.8-27b"
   }
  ],
  "schema": 1

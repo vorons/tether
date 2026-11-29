@@ -1,7 +1,11 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "hetzner",
  "models": [
+  {
+   "context": 262144,
+   "id": "Aleph-Alpha/Kolibri-1"
+  },
   {
    "context": 262144,
    "id": "Qwen/Qwen3.6-35B-A3B-FP8"
@@ -9,6 +13,14 @@
   {
    "context": 262144,
    "id": "Qwen3.8-27B"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.3"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.3-Flash"
   }
  ],
  "schema": 1

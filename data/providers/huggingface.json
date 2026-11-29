@@ -1,7 +1,11 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "huggingface",
  "models": [
+  {
+   "context": 128000,
+   "id": "ByteDance-Seed/UI-TARS-1.5-7B"
+  },
   {
    "context": 192000,
    "id": "CohereLabs/command-a-plus-05-2026-bf16"
@@ -11,12 +15,8 @@
    "id": "Gryphe/MythoMax-L2-13b"
   },
   {
-   "context": 204800,
-   "id": "MiniMaxAI/MiniMax-M2"
-  },
-  {
-   "context": 204800,
-   "id": "MiniMaxAI/MiniMax-M2.1"
+   "context": 128000,
+   "id": "LiquidAI/LFM2.5-24B-A2B"
   },
   {
    "context": 65536,
@@ -36,11 +36,11 @@
   },
   {
    "context": 131072,
-   "id": "NousResearch/Hermes-3-Llama-3.1-70B"
+   "id": "NousResearch/Hermes-4-405B"
   },
   {
-   "context": 131072,
-   "id": "NousResearch/Hermes-4-405B"
+   "context": 32768,
+   "id": "Qwen/Qwen2.5-72B-Instruct"
   },
   {
    "context": 32768,
@@ -51,12 +51,12 @@
    "id": "Qwen/Qwen2.5-VL-72B-Instruct"
   },
   {
-   "context": 262144,
-   "id": "Qwen/Qwen3-235B-A22B-Instruct-2507"
+   "context": 40960,
+   "id": "Qwen/Qwen3-14B"
   },
   {
-   "context": 128000,
-   "id": "Qwen/Qwen3-235B-A22B-Thinking-2507"
+   "context": 262144,
+   "id": "Qwen/Qwen3-235B-A22B-Instruct-2507"
   },
   {
    "context": 40960,
@@ -69,10 +69,6 @@
   {
    "context": 40960,
    "id": "Qwen/Qwen3-32B"
-  },
-  {
-   "context": 40960,
-   "id": "Qwen/Qwen3-8B"
   },
   {
    "context": 262144,
@@ -108,7 +104,7 @@
   },
   {
    "context": 262144,
-   "id": "Qwen/Qwen3.5-122B-A10B"
+   "id": "Qwen/Qwen3-VL-8B-Instruct"
   },
   {
    "context": 262144,
@@ -147,10 +143,6 @@
    "id": "Qwen/Qwen3.8-Flash-Next"
   },
   {
-   "context": 1048576,
-   "id": "Qwen/Qwen3.8-Flash-Next-FP8"
-  },
-  {
    "context": 16384,
    "id": "RekaAI/reka-edge-2603"
   },
@@ -161,14 +153,6 @@
   {
    "context": 6144,
    "id": "Undi95/ReMM-SLERP-L2-13B"
-  },
-  {
-   "context": 262144,
-   "id": "XiaomiMiMo/MiMo-V2.5"
-  },
-  {
-   "context": 1048576,
-   "id": "XiaomiMiMo/MiMo-V2.5-Pro"
   },
   {
    "context": 1048576,
@@ -183,20 +167,8 @@
    "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL"
   },
   {
-   "context": 131072,
-   "id": "aisingapore/Gemma-SEA-LION-v4-27B-IT"
-  },
-  {
-   "context": 65535,
-   "id": "alpindale/WizardLM-2-8x22B"
-  },
-  {
    "context": 32768,
    "id": "anthracite-org/magnum-v4-72b"
-  },
-  {
-   "context": 64000,
-   "id": "deepseek-ai/DeepSeek-R1"
   },
   {
    "context": 163840,
@@ -283,16 +255,8 @@
    "id": "inclusionAI/Ling-3.0-flash"
   },
   {
-   "context": 262144,
-   "id": "inclusionAI/Ling-3.0-flash-Fin"
-  },
-  {
    "context": 131072,
    "id": "inclusionAI/Ling-3.0-flash-VL"
-  },
-  {
-   "context": 1000000,
-   "id": "inclusionAI/Ling-3.1-flash"
   },
   {
    "context": 131072,
@@ -305,10 +269,6 @@
   {
    "context": 131072,
    "id": "meta-llama/Llama-3.1-8B-Instruct"
-  },
-  {
-   "context": 60000,
-   "id": "meta-llama/Llama-3.2-1B-Instruct"
   },
   {
    "context": 131072,
@@ -339,20 +299,12 @@
    "id": "meta-models/Muse-Spark-Open-816B-A42B"
   },
   {
+   "context": 16384,
+   "id": "microsoft/phi-4"
+  },
+  {
    "context": 1048576,
    "id": "mistralai/Mistral-Large-4-1T-A52B"
-  },
-  {
-   "context": 131072,
-   "id": "moonshotai/Kimi-K2-Instruct"
-  },
-  {
-   "context": 262144,
-   "id": "moonshotai/Kimi-K2-Instruct-0905"
-  },
-  {
-   "context": 262144,
-   "id": "moonshotai/Kimi-K2-Thinking"
   },
   {
    "context": 262144,
@@ -395,10 +347,6 @@
    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
   },
   {
-   "context": 1048576,
-   "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"
-  },
-  {
    "context": 131072,
    "id": "openai/gpt-oss-120b"
   },
@@ -413,18 +361,6 @@
   {
    "context": 1048576,
    "id": "reflection/Beam-1.0-501B-A23B"
-  },
-  {
-   "context": 262144,
-   "id": "stepfun-ai/Step-3.5-Flash"
-  },
-  {
-   "context": 262144,
-   "id": "stepfun-ai/Step-3.7-Flash"
-  },
-  {
-   "context": 262144,
-   "id": "tencent/Hy3"
   },
   {
    "context": 1048576,
@@ -455,32 +391,12 @@
    "id": "thinkingmachines/Inkling-Small"
   },
   {
-   "context": 65536,
-   "id": "zai-org/AutoGLM-Phone-9B-Multilingual"
-  },
-  {
    "context": 131072,
-   "id": "zai-org/GLM-4.5"
-  },
-  {
-   "context": 131072,
-   "id": "zai-org/GLM-4.5-Air"
-  },
-  {
-   "context": 65536,
-   "id": "zai-org/GLM-4.5V"
+   "id": "tngtech/DeepSeek-TNG-R1T2-Chimera"
   },
   {
    "context": 202752,
    "id": "zai-org/GLM-4.6"
-  },
-  {
-   "context": 131072,
-   "id": "zai-org/GLM-4.6V"
-  },
-  {
-   "context": 131072,
-   "id": "zai-org/GLM-4.6V-Flash"
   },
   {
    "context": 202752,
@@ -493,10 +409,6 @@
   {
    "context": 202752,
    "id": "zai-org/GLM-5"
-  },
-  {
-   "context": 202752,
-   "id": "zai-org/GLM-5.1"
   },
   {
    "context": 1048576,

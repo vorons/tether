@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "volcengine",
  "models": [
   {
@@ -57,6 +57,10 @@
   {
    "context": 1024000,
    "id": "doubao-seed-evolving"
+  },
+  {
+   "context": 4000,
+   "id": "doubao-seed-translation-250915"
   },
   {
    "context": 1000000,

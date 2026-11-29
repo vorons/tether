@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "alibaba-cn",
  "models": [
   {
@@ -9,6 +9,10 @@
   {
    "context": 204800,
    "id": "MiniMax/MiniMax-M2.7"
+  },
+  {
+   "context": 1048576,
+   "id": "antdigital/Ling-3.1-flash"
   },
   {
    "context": 131072,

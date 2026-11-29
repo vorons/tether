@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "berget",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 327680,
    "id": "moonshotai/Kimi-K3"
+  },
+  {
+   "context": 327680,
+   "id": "moonshotai/Kimi-K3.1-Pro"
   },
   {
    "context": 524288,

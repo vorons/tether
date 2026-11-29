@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "concentrate",
  "models": [
   {
@@ -497,6 +497,10 @@
   {
    "context": 1000000,
    "id": "qwen-plus"
+  },
+  {
+   "context": 40960,
+   "id": "qwen3-14b"
   },
   {
    "context": 262144,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "infer",
  "models": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "context": 199999,
-   "id": "infer/gemini-3.1-pro-preview:low-cost"
+   "id": "infer/gemini-3.1-pro-preview:official"
   },
   {
    "context": 1048576,

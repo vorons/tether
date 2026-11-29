@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "lyceum",
  "models": [
   {
@@ -9,6 +9,10 @@
   {
    "context": 1048576,
    "id": "deepseek/deepseek-v4.1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "minimax/minimax-m3.1-flash"
   },
   {
    "context": 262144,

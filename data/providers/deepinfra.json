@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "deepinfra",
  "models": [
   {
@@ -13,6 +13,14 @@
   {
    "context": 524288,
    "id": "MiniMaxAI/MiniMax-M3"
+  },
+  {
+   "context": 32768,
+   "id": "Qwen/Qwen2.5-72B-Instruct"
+  },
+  {
+   "context": 40960,
+   "id": "Qwen/Qwen3-14B"
   },
   {
    "context": 262144,
@@ -213,6 +221,10 @@
   {
    "context": 131072,
    "id": "meta-models/Muse-Glimmer-30B"
+  },
+  {
+   "context": 16384,
+   "id": "microsoft/phi-4"
   },
   {
    "context": 131072,

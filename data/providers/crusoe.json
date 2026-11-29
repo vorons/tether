@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "crusoe",
  "models": [
   {
@@ -9,6 +9,10 @@
   {
    "context": 163840,
    "id": "deepseek-ai/DeepSeek-V3-0324"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash"
   },
   {
    "context": 262144,
@@ -31,12 +35,20 @@
    "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"
   },
   {
+   "context": 1048576,
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL"
+  },
+  {
    "context": 256000,
    "id": "nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B"
   },
   {
    "context": 131072,
    "id": "openai/gpt-oss-120b"
+  },
+  {
+   "context": 1000000,
+   "id": "zai-org/GLM-5.3"
   },
   {
    "context": 200000,

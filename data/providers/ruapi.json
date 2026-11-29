@@ -1,5 +1,5 @@
 {
- "generated_at": 1795870663,
+ "generated_at": 1795958523,
  "id": "ruapi",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 1050000,
    "id": "gpt-5.6-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-luna"
   }
  ],
  "schema": 1
