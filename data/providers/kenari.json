@@ -1,5 +1,5 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "id": "kenari",
  "models": [
   {
@@ -79,6 +79,22 @@
    "id": "gemini-3-8-flash-lite-tts"
   },
   {
+   "context": 1048576,
+   "id": "gemini-4-argon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-hydrogen"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-neon"
+  },
+  {
    "context": 128000,
    "id": "glm-4-6v-flash:free"
   },
@@ -97,6 +113,10 @@
   {
    "context": 1000000,
    "id": "glm-5-3-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5-4"
   },
   {
    "context": 1050000,

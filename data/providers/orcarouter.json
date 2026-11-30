@@ -1,10 +1,18 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "id": "orcarouter",
  "models": [
   {
    "context": 1000000,
    "id": "anthropic/claude-fable-5"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-fable-5.1"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-fable-5.2"
   },
   {
    "context": 200000,
@@ -32,6 +40,10 @@
   },
   {
    "context": 1000000,
+   "id": "anthropic/claude-opus-5.5"
+  },
+  {
+   "context": 1000000,
    "id": "anthropic/claude-sonnet-4.5"
   },
   {
@@ -41,6 +53,10 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-5"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-sonnet-5.5"
   },
   {
    "context": 1000000,
@@ -73,6 +89,14 @@
   {
    "context": 1000000,
    "id": "deepseek/deepseek-v4-pro-0813"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek/deepseek-v4.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek/deepseek-v4.1-flash-1017"
   },
   {
    "context": 1048576,
@@ -120,6 +144,18 @@
   },
   {
    "context": 1048576,
+   "id": "google/gemini-3.8-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-argon"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
    "id": "google/gemini-flash-latest"
   },
   {
@@ -151,6 +187,10 @@
    "id": "grok/grok-4.6"
   },
   {
+   "context": 500000,
+   "id": "grok/grok-4.7"
+  },
+  {
    "context": 262144,
    "id": "kimi/kimi-k2.5"
   },
@@ -165,6 +205,10 @@
   {
    "context": 1048576,
    "id": "kimi/kimi-k3"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi/kimi-k3.1-pro"
   },
   {
    "context": 1048576,
@@ -193,6 +237,10 @@
   {
    "context": 1048576,
    "id": "minimax/minimax-m3"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax/minimax-m3.1-flash"
   },
   {
    "context": 16385,
@@ -331,6 +379,34 @@
    "id": "openai/gpt-5.6-terra"
   },
   {
+   "context": 1050000,
+   "id": "openai/gpt-6-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6-luna"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.1-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.1-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.2-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.2-sol"
+  },
+  {
    "context": 131072,
    "id": "openai/gpt-oss-120b"
   },
@@ -365,6 +441,10 @@
   {
    "context": 131072,
    "id": "qwen/qwen3-vl-235b-a22b-thinking"
+  },
+  {
+   "context": 131072,
+   "id": "qwen/qwen3-vl-8b-instruct"
   },
   {
    "context": 262144,
@@ -420,7 +500,19 @@
   },
   {
    "context": 1000000,
+   "id": "qwen/qwen3.8-flash"
+  },
+  {
+   "context": 1000000,
    "id": "qwen/qwen3.8-max"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen/qwen3.8-max-0902"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen/qwen4-max"
   },
   {
    "context": 256000,
@@ -429,6 +521,26 @@
   {
    "context": 256000,
    "id": "tencent/hy3-free"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/hy4"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/hy4-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "thinkingmachines/inkling-2-mini"
+  },
+  {
+   "context": 1048576,
+   "id": "xiaomi/mimo-v2.6-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "xiaomi/mimo-v2.6-pro"
   },
   {
    "context": 131072,

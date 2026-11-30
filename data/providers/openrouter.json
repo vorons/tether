@@ -1,5 +1,5 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "id": "openrouter",
  "models": [
   {
@@ -391,10 +391,6 @@
    "id": "inclusionai/ling-3.0-flash-vl"
   },
   {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-tiny"
-  },
-  {
    "context": 1048576,
    "id": "inclusionai/ling-3.1-flash"
   },
@@ -673,10 +669,6 @@
   {
    "context": 1000000,
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
-  },
-  {
-   "context": 131072,
-   "id": "nvidia/nemotron-3.5-content-safety"
   },
   {
    "context": 1048576,

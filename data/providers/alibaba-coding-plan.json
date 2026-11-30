@@ -1,14 +1,10 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "id": "alibaba-coding-plan",
  "models": [
   {
    "context": 196608,
    "id": "MiniMax-M2.5"
-  },
-  {
-   "context": 202752,
-   "id": "glm-4.7"
   },
   {
    "context": 202752,

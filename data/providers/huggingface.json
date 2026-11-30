@@ -1,5 +1,5 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "id": "huggingface",
  "models": [
   {
@@ -95,7 +95,7 @@
    "id": "Qwen/Qwen3-Next-80B-A3B-Instruct"
   },
   {
-   "context": 262144,
+   "context": 131072,
    "id": "Qwen/Qwen3-VL-235B-A22B-Instruct"
   },
   {
@@ -305,6 +305,10 @@
   {
    "context": 1048576,
    "id": "mistralai/Mistral-Large-4-1T-A52B"
+  },
+  {
+   "context": 32000,
+   "id": "moondream/moondream3.1-9B-A2B"
   },
   {
    "context": 262144,

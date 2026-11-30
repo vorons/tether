@@ -1,5 +1,5 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -1925,10 +1925,6 @@
   {
    "context": 1000000,
    "id": "vertex-anthropic/claude-opus-5-5"
-  },
-  {
-   "context": 200000,
-   "id": "vertex-anthropic/claude-sonnet-4-5"
   },
   {
    "context": 1000000,

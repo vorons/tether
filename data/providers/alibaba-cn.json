@@ -1,5 +1,5 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "id": "alibaba-cn",
  "models": [
   {
@@ -8,7 +8,23 @@
   },
   {
    "context": 204800,
+   "id": "MiniMax/MiniMax-M2.1"
+  },
+  {
+   "context": 204800,
    "id": "MiniMax/MiniMax-M2.7"
+  },
+  {
+   "context": 1048576,
+   "id": "MiniMax/MiniMax-M3"
+  },
+  {
+   "context": 1000000,
+   "id": "MiniMax/MiniMax-M3.1-Flash"
+  },
+  {
+   "context": 1048576,
+   "id": "ZHIPU/GLM-5.3-Flash"
   },
   {
    "context": 1048576,
@@ -125,6 +141,10 @@
   {
    "context": 262144,
    "id": "kimi/kimi-k2.5"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi/kimi-k3.1-pro-highspeed"
   },
   {
    "context": 131072,
@@ -275,8 +295,16 @@
    "id": "siliconflow/deepseek-v3.2"
   },
   {
+   "context": 262144,
+   "id": "stepfun/step-3.7-flash"
+  },
+  {
    "context": 8192,
    "id": "tongyi-intent-detect-v3"
+  },
+  {
+   "context": 1048576,
+   "id": "xiaomi/mimo-v2.6-pro-ultraspeed"
   }
  ],
  "schema": 1

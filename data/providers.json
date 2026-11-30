@@ -1,5 +1,5 @@
 {
- "generated_at": 1795958523,
+ "generated_at": 1796052261,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -2423,7 +2423,23 @@
     },
     {
      "context": 204800,
+     "id": "MiniMax/MiniMax-M2.1"
+    },
+    {
+     "context": 204800,
      "id": "MiniMax/MiniMax-M2.7"
+    },
+    {
+     "context": 1048576,
+     "id": "MiniMax/MiniMax-M3"
+    },
+    {
+     "context": 1000000,
+     "id": "MiniMax/MiniMax-M3.1-Flash"
+    },
+    {
+     "context": 1048576,
+     "id": "ZHIPU/GLM-5.3-Flash"
     },
     {
      "context": 1048576,
@@ -2540,6 +2556,10 @@
     {
      "context": 262144,
      "id": "kimi/kimi-k2.5"
+    },
+    {
+     "context": 1048576,
+     "id": "kimi/kimi-k3.1-pro-highspeed"
     },
     {
      "context": 131072,
@@ -2690,8 +2710,16 @@
      "id": "siliconflow/deepseek-v3.2"
     },
     {
+     "context": 262144,
+     "id": "stepfun/step-3.7-flash"
+    },
+    {
      "context": 8192,
      "id": "tongyi-intent-detect-v3"
+    },
+    {
+     "context": 1048576,
+     "id": "xiaomi/mimo-v2.6-pro-ultraspeed"
     }
    ],
    "wire": "openai"
@@ -2706,10 +2734,6 @@
     {
      "context": 196608,
      "id": "MiniMax-M2.5"
-    },
-    {
-     "context": 202752,
-     "id": "glm-4.7"
     },
     {
      "context": 202752,
@@ -2744,10 +2768,6 @@
     {
      "context": 196608,
      "id": "MiniMax-M2.5"
-    },
-    {
-     "context": 202752,
-     "id": "glm-4.7"
     },
     {
      "context": 202752,
@@ -12563,7 +12583,7 @@
   },
   "github-copilot": {
    "api_key_env": [
-    "GITHUB_TOKEN"
+    "COPILOT_GITHUB_TOKEN"
    ],
    "base_url": "https://api.individual.githubcopilot.com",
    "model": "gpt-5.4",
@@ -13898,10 +13918,6 @@
     },
     {
      "context": 1000000,
-     "id": "claude-sonnet-4.5"
-    },
-    {
-     "context": 1000000,
      "id": "claude-sonnet-4.6"
     },
     {
@@ -14181,7 +14197,7 @@
      "id": "Qwen/Qwen3-Next-80B-A3B-Instruct"
     },
     {
-     "context": 262144,
+     "context": 131072,
      "id": "Qwen/Qwen3-VL-235B-A22B-Instruct"
     },
     {
@@ -14391,6 +14407,10 @@
     {
      "context": 1048576,
      "id": "mistralai/Mistral-Large-4-1T-A52B"
+    },
+    {
+     "context": 32000,
+     "id": "moondream/moondream3.1-9B-A2B"
     },
     {
      "context": 262144,
@@ -16173,7 +16193,7 @@
     "KENARI_API_KEY"
    ],
    "base_url": "https://kenari.id/v1",
-   "model": "inkling-2-mini-uncensored",
+   "model": "glm-5-4",
    "models": [
     {
      "context": 262144,
@@ -16252,6 +16272,22 @@
      "id": "gemini-3-8-flash-lite-tts"
     },
     {
+     "context": 1048576,
+     "id": "gemini-4-argon"
+    },
+    {
+     "context": 1048576,
+     "id": "gemini-4-carbon"
+    },
+    {
+     "context": 1048576,
+     "id": "gemini-4-hydrogen"
+    },
+    {
+     "context": 1048576,
+     "id": "gemini-4-neon"
+    },
+    {
      "context": 128000,
      "id": "glm-4-6v-flash:free"
     },
@@ -16270,6 +16306,10 @@
     {
      "context": 1000000,
      "id": "glm-5-3-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "glm-5-4"
     },
     {
      "context": 1050000,
@@ -16954,10 +16994,6 @@
      "id": "inclusionai/ling-3.0-flash-vl"
     },
     {
-     "context": 262144,
-     "id": "inclusionai/ling-3.0-tiny"
-    },
-    {
      "context": 1048576,
      "id": "inclusionai/ling-3.1-flash"
     },
@@ -17312,10 +17348,6 @@
     {
      "context": 1000000,
      "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
-    },
-    {
-     "context": 131072,
-     "id": "nvidia/nemotron-3.5-content-safety"
     },
     {
      "context": 262144,
@@ -18218,7 +18250,7 @@
      "id": "z-ai/glm-4.6v"
     },
     {
-     "context": 204800,
+     "context": 202752,
      "id": "z-ai/glm-4.7"
     },
     {
@@ -18258,7 +18290,7 @@
      "id": "z-ai/glm-5.3-fast"
     },
     {
-     "context": 1048575,
+     "context": 1048576,
      "id": "z-ai/glm-5.3-flash"
     },
     {
@@ -21638,10 +21670,6 @@
      "id": "vertex-anthropic/claude-opus-5-5"
     },
     {
-     "context": 200000,
-     "id": "vertex-anthropic/claude-sonnet-4-5"
-    },
-    {
      "context": 1000000,
      "id": "vertex-anthropic/claude-sonnet-4-6"
     },
@@ -24092,10 +24120,6 @@
     {
      "context": 1048576,
      "id": "gemini-2.5-flash-lite"
-    },
-    {
-     "context": 1048576,
-     "id": "gemini-2.5-flash-nothinking"
     },
     {
      "context": 1048576,
@@ -29511,10 +29535,6 @@
      "id": "inclusionai/ling-3.0-flash-vl"
     },
     {
-     "context": 262144,
-     "id": "inclusionai/ling-3.0-tiny"
-    },
-    {
      "context": 1048576,
      "id": "inclusionai/ling-3.1-flash"
     },
@@ -29793,10 +29813,6 @@
     {
      "context": 1000000,
      "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
-    },
-    {
-     "context": 131072,
-     "id": "nvidia/nemotron-3.5-content-safety"
     },
     {
      "context": 1048576,
@@ -30856,11 +30872,19 @@
     "ORCAROUTER_API_KEY"
    ],
    "base_url": "https://api.orcarouter.ai/v1",
-   "model": "deepseek/deepseek-v4-flash-vision-exp",
+   "model": "thinkingmachines/inkling-2-mini",
    "models": [
     {
      "context": 1000000,
      "id": "anthropic/claude-fable-5"
+    },
+    {
+     "context": 1000000,
+     "id": "anthropic/claude-fable-5.1"
+    },
+    {
+     "context": 1000000,
+     "id": "anthropic/claude-fable-5.2"
     },
     {
      "context": 200000,
@@ -30888,6 +30912,10 @@
     },
     {
      "context": 1000000,
+     "id": "anthropic/claude-opus-5.5"
+    },
+    {
+     "context": 1000000,
      "id": "anthropic/claude-sonnet-4.5"
     },
     {
@@ -30897,6 +30925,10 @@
     {
      "context": 1000000,
      "id": "anthropic/claude-sonnet-5"
+    },
+    {
+     "context": 1000000,
+     "id": "anthropic/claude-sonnet-5.5"
     },
     {
      "context": 1000000,
@@ -30929,6 +30961,14 @@
     {
      "context": 1000000,
      "id": "deepseek/deepseek-v4-pro-0813"
+    },
+    {
+     "context": 1000000,
+     "id": "deepseek/deepseek-v4.1-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "deepseek/deepseek-v4.1-flash-1017"
     },
     {
      "context": 1048576,
@@ -30976,6 +31016,18 @@
     },
     {
      "context": 1048576,
+     "id": "google/gemini-3.8-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "google/gemini-4-argon"
+    },
+    {
+     "context": 1048576,
+     "id": "google/gemini-4-carbon"
+    },
+    {
+     "context": 1048576,
      "id": "google/gemini-flash-latest"
     },
     {
@@ -31007,6 +31059,10 @@
      "id": "grok/grok-4.6"
     },
     {
+     "context": 500000,
+     "id": "grok/grok-4.7"
+    },
+    {
      "context": 262144,
      "id": "kimi/kimi-k2.5"
     },
@@ -31021,6 +31077,10 @@
     {
      "context": 1048576,
      "id": "kimi/kimi-k3"
+    },
+    {
+     "context": 1048576,
+     "id": "kimi/kimi-k3.1-pro"
     },
     {
      "context": 1048576,
@@ -31049,6 +31109,10 @@
     {
      "context": 1048576,
      "id": "minimax/minimax-m3"
+    },
+    {
+     "context": 1000000,
+     "id": "minimax/minimax-m3.1-flash"
     },
     {
      "context": 16385,
@@ -31187,6 +31251,34 @@
      "id": "openai/gpt-5.6-terra"
     },
     {
+     "context": 1050000,
+     "id": "openai/gpt-6-astra"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6-luna"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.1-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.1-terra"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.2-astra"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.2-sol"
+    },
+    {
      "context": 131072,
      "id": "openai/gpt-oss-120b"
     },
@@ -31221,6 +31313,10 @@
     {
      "context": 131072,
      "id": "qwen/qwen3-vl-235b-a22b-thinking"
+    },
+    {
+     "context": 131072,
+     "id": "qwen/qwen3-vl-8b-instruct"
     },
     {
      "context": 262144,
@@ -31276,7 +31372,19 @@
     },
     {
      "context": 1000000,
+     "id": "qwen/qwen3.8-flash"
+    },
+    {
+     "context": 1000000,
      "id": "qwen/qwen3.8-max"
+    },
+    {
+     "context": 1000000,
+     "id": "qwen/qwen3.8-max-0902"
+    },
+    {
+     "context": 1000000,
+     "id": "qwen/qwen4-max"
     },
     {
      "context": 256000,
@@ -31285,6 +31393,26 @@
     {
      "context": 256000,
      "id": "tencent/hy3-free"
+    },
+    {
+     "context": 1048576,
+     "id": "tencent/hy4"
+    },
+    {
+     "context": 1048576,
+     "id": "tencent/hy4-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "thinkingmachines/inkling-2-mini"
+    },
+    {
+     "context": 1048576,
+     "id": "xiaomi/mimo-v2.6-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "xiaomi/mimo-v2.6-pro"
     },
     {
      "context": 131072,
