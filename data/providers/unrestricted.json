@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "unrestricted",
  "models": [
   {
@@ -9,10 +9,6 @@
   {
    "context": 1048576,
    "id": "glm-5.3-flash-uncensored"
-  },
-  {
-   "context": 1048576,
-   "id": "mimo-v2.6-flash-uncensored"
   },
   {
    "context": 262144,

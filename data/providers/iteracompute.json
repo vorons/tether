@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "iteracompute",
  "models": [
   {
@@ -43,14 +43,6 @@
    "id": "gemini/gemini-4-argon"
   },
   {
-   "context": 204800,
-   "id": "minimax/minimax-m2.5"
-  },
-  {
-   "context": 204800,
-   "id": "minimax/minimax-m2.7"
-  },
-  {
    "context": 1048576,
    "id": "minimax/minimax-m3"
   },
@@ -84,23 +76,11 @@
   },
   {
    "context": 1048576,
-   "id": "qwen/qwen3.8-2.4t-a95b"
-  },
-  {
-   "context": 131072,
-   "id": "qwen/qwen3.8-27b"
-  },
-  {
-   "context": 1048576,
    "id": "qwen/qwen3.8-flash"
   },
   {
    "context": 1048576,
    "id": "qwen/qwen3.8-max"
-  },
-  {
-   "context": 1048576,
-   "id": "z-ai/glm-5.2"
   },
   {
    "context": 1048576,

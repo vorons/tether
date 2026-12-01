@@ -1,14 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "unorouter",
  "models": [
   {
    "context": 200000,
    "id": "claude-haiku-4-5-20251001"
-  },
-  {
-   "context": 1000000,
-   "id": "claude-opus-4-8"
   },
   {
    "context": 1000000,
@@ -27,10 +23,6 @@
    "id": "deepseek-v4-pro"
   },
   {
-   "context": 1000000,
-   "id": "deepseek-v4-pro:free"
-  },
-  {
    "context": 1048576,
    "id": "gemini-3.5-flash"
   },
@@ -47,28 +39,8 @@
    "id": "glm-5.2"
   },
   {
-   "context": 1000000,
-   "id": "glm-5.2:free"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.2"
-  },
-  {
-   "context": 1050000,
-   "id": "gpt-5.4"
-  },
-  {
-   "context": 1050000,
-   "id": "gpt-5.4:free"
-  },
-  {
    "context": 1050000,
    "id": "gpt-5.5"
-  },
-  {
-   "context": 1050000,
-   "id": "gpt-5.5:free"
   },
   {
    "context": 262144,
@@ -79,16 +51,8 @@
    "id": "minimax-m2.7"
   },
   {
-   "context": 204800,
-   "id": "minimax-m2.7:free"
-  },
-  {
    "context": 1000000,
    "id": "nemotron-3-ultra-550b-a55b:free"
-  },
-  {
-   "context": 262144,
-   "id": "qwen3.5-397b-a17b:free"
   },
   {
    "context": 256000,

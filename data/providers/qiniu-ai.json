@@ -1,54 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "qiniu-ai",
  "models": [
   {
    "context": 1000000,
    "id": "MiniMax-M1"
-  },
-  {
-   "context": 200000,
-   "id": "claude-3.5-haiku"
-  },
-  {
-   "context": 200000,
-   "id": "claude-3.5-sonnet"
-  },
-  {
-   "context": 200000,
-   "id": "claude-3.7-sonnet"
-  },
-  {
-   "context": 200000,
-   "id": "claude-4.0-opus"
-  },
-  {
-   "context": 200000,
-   "id": "claude-4.0-sonnet"
-  },
-  {
-   "context": 200000,
-   "id": "claude-4.1-opus"
-  },
-  {
-   "context": 200000,
-   "id": "claude-4.5-haiku"
-  },
-  {
-   "context": 200000,
-   "id": "claude-4.5-opus"
-  },
-  {
-   "context": 200000,
-   "id": "claude-4.5-sonnet"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek-r1"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek-r1-0528"
   },
   {
    "context": 128000,
@@ -59,24 +15,8 @@
    "id": "deepseek-v3.1"
   },
   {
-   "context": 160000,
-   "id": "deepseek/deepseek-math-v2"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek/deepseek-v3.1-terminus"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek/deepseek-v3.1-terminus-thinking"
-  },
-  {
    "context": 128000,
    "id": "deepseek/deepseek-v3.2-251201"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek/deepseek-v3.2-exp"
   },
   {
    "context": 128000,
@@ -85,10 +25,6 @@
   {
    "context": 128000,
    "id": "doubao-1.5-pro-32k"
-  },
-  {
-   "context": 128000,
-   "id": "doubao-1.5-thinking-pro"
   },
   {
    "context": 128000,
@@ -123,52 +59,8 @@
    "id": "doubao-seed-2.0-pro"
   },
   {
-   "context": 1048576,
-   "id": "gemini-2.0-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.0-flash-lite"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-flash"
-  },
-  {
-   "context": 65536,
-   "id": "gemini-2.5-flash-image"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-flash-lite"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-pro"
-  },
-  {
-   "context": 1000000,
-   "id": "gemini-3.0-flash-preview"
-  },
-  {
-   "context": 32768,
-   "id": "gemini-3.0-pro-image-preview"
-  },
-  {
-   "context": 1000000,
-   "id": "gemini-3.0-pro-preview"
-  },
-  {
    "context": 131072,
    "id": "glm-4.5"
-  },
-  {
-   "context": 131000,
-   "id": "glm-4.5-air"
-  },
-  {
-   "context": 128000,
-   "id": "gpt-oss-20b"
   },
   {
    "context": 128000,
@@ -179,16 +71,8 @@
    "id": "kling-v2-6"
   },
   {
-   "context": 131072,
-   "id": "meituan/longcat-flash-chat"
-  },
-  {
    "context": 256000,
    "id": "meituan/longcat-flash-lite"
-  },
-  {
-   "context": 256000,
-   "id": "mimo-v2-flash"
   },
   {
    "context": 200000,
@@ -208,23 +92,11 @@
   },
   {
    "context": 256000,
-   "id": "moonshotai/kimi-k2-0905"
-  },
-  {
-   "context": 256000,
    "id": "moonshotai/kimi-k2-thinking"
   },
   {
    "context": 256000,
    "id": "moonshotai/kimi-k2.5"
-  },
-  {
-   "context": 400000,
-   "id": "openai/gpt-5"
-  },
-  {
-   "context": 400000,
-   "id": "openai/gpt-5.2"
   },
   {
    "context": 128000,
@@ -297,46 +169,6 @@
   {
    "context": 256000,
    "id": "qwen3.5-397b-a17b"
-  },
-  {
-   "context": 8192,
-   "id": "stepfun-ai/gelab-zero-4b-preview"
-  },
-  {
-   "context": 64000,
-   "id": "stepfun/step-3.5-flash"
-  },
-  {
-   "context": 2000000,
-   "id": "x-ai/grok-4-fast"
-  },
-  {
-   "context": 2000000,
-   "id": "x-ai/grok-4-fast-non-reasoning"
-  },
-  {
-   "context": 2000000,
-   "id": "x-ai/grok-4-fast-reasoning"
-  },
-  {
-   "context": 2000000,
-   "id": "x-ai/grok-4.1-fast"
-  },
-  {
-   "context": 2000000,
-   "id": "x-ai/grok-4.1-fast-non-reasoning"
-  },
-  {
-   "context": 20000000,
-   "id": "x-ai/grok-4.1-fast-reasoning"
-  },
-  {
-   "context": 256000,
-   "id": "x-ai/grok-code-fast-1"
-  },
-  {
-   "context": 12800,
-   "id": "z-ai/autoglm-phone-9b"
   },
   {
    "context": 200000,

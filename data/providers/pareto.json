@@ -1,14 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "pareto",
  "models": [
   {
    "context": 1000000,
    "id": "deepseek/deepseek-v4.1-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "xiaomi/mimo-v2.6-flash"
   },
   {
    "context": 1000000,

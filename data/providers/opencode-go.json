@@ -1,7 +1,11 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "opencode-go",
  "models": [
+  {
+   "context": 1048576,
+   "id": "beam-contributor"
+  },
   {
    "context": 1048576,
    "id": "beam-free"
@@ -72,7 +76,7 @@
   },
   {
    "context": 1048576,
-   "id": "hy4-flash-free"
+   "id": "hy4-flash"
   },
   {
    "context": 1048576,
@@ -81,10 +85,6 @@
   {
    "context": 262144,
    "id": "iceman-contributor-free"
-  },
-  {
-   "context": 262144,
-   "id": "kimi-k2.7-code"
   },
   {
    "context": 1048576,
@@ -169,6 +169,10 @@
   {
    "context": 1048576,
    "id": "space-bunny"
+  },
+  {
+   "context": 1000000,
+   "id": "step-5"
   },
   {
    "context": 1000000,

@@ -1,14 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "regolo-ai",
  "models": [
   {
    "context": 30000,
    "id": "apertus-70b"
-  },
-  {
-   "context": 100000,
-   "id": "brick-complexity-pro"
   },
   {
    "context": 100000,
@@ -39,20 +35,12 @@
    "id": "gpt-oss-20b"
   },
   {
-   "context": 128000,
-   "id": "llama-3.3-70b-instruct"
-  },
-  {
    "context": 256000,
    "id": "mistral-small-4-119b"
   },
   {
    "context": 8192,
    "id": "qwen-image"
-  },
-  {
-   "context": 262144,
-   "id": "qwen3-coder-next"
   },
   {
    "context": 32768,

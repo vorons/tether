@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "deepinfra",
  "models": [
   {
@@ -93,6 +93,10 @@
   {
    "context": 1000000,
    "id": "Qwen/Qwen4-Max"
+  },
+  {
+   "context": 262144,
+   "id": "RadixArk/DaisyRose-27B"
   },
   {
    "context": 8192,
@@ -285,10 +289,6 @@
   {
    "context": 1048576,
    "id": "tencent/Hy4-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "tencent/Hy4-preview"
   },
   {
    "context": 1048576,

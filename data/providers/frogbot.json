@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "frogbot",
  "models": [
   {
@@ -171,32 +171,12 @@
    "id": "kimi-k2-6"
   },
   {
-   "context": 256000,
-   "id": "kimi-k2.5"
-  },
-  {
    "context": 1040000,
    "id": "kimi-k3"
   },
   {
-   "context": 192000,
-   "id": "minimax-m2-5"
-  },
-  {
-   "context": 192000,
-   "id": "minimax-m2-7"
-  },
-  {
    "context": 512000,
    "id": "minimax-m3"
-  },
-  {
-   "context": 1000000,
-   "id": "qwen-3-6-plus"
-  },
-  {
-   "context": 198000,
-   "id": "zai-glm-5-1"
   },
   {
    "context": 1040000,

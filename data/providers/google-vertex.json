@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "google-vertex",
  "models": [
   {
@@ -55,10 +55,6 @@
    "id": "claude-opus-5@default"
   },
   {
-   "context": 200000,
-   "id": "claude-sonnet-4-5@20250929"
-  },
-  {
    "context": 1000000,
    "id": "claude-sonnet-4-6@default"
   },
@@ -83,24 +79,12 @@
    "id": "deepseek-ai/deepseek-v4.1-flash-1017-maas"
   },
   {
-   "context": 1048576,
-   "id": "gemini-2.5-flash"
-  },
-  {
    "context": 65536,
    "id": "gemini-2.5-flash-image"
   },
   {
-   "context": 1048576,
-   "id": "gemini-2.5-flash-lite"
-  },
-  {
    "context": 32768,
    "id": "gemini-2.5-flash-tts"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-pro"
   },
   {
    "context": 32768,
@@ -201,14 +185,6 @@
   {
    "context": 131072,
    "id": "openai/gpt-oss-120b-maas"
-  },
-  {
-   "context": 128000,
-   "id": "xai/grok-4.1-fast-non-reasoning"
-  },
-  {
-   "context": 128000,
-   "id": "xai/grok-4.1-fast-reasoning"
   },
   {
    "context": 2000000,

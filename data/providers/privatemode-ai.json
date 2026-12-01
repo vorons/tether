@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "privatemode-ai",
  "models": [
   {
@@ -25,14 +25,6 @@
   {
    "context": 128000,
    "id": "gpt-oss-120b"
-  },
-  {
-   "context": 256000,
-   "id": "kimi-k2.6"
-  },
-  {
-   "context": 256000,
-   "id": "kimi-latest"
   },
   {
    "context": 32000,

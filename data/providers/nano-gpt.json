@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "nano-gpt",
  "models": [
   {
@@ -368,6 +368,10 @@
   },
   {
    "context": 200000,
+   "id": "anthropic/claude-opus-4.1"
+  },
+  {
+   "context": 200000,
    "id": "anthropic/claude-opus-4.5"
   },
   {
@@ -700,19 +704,7 @@
   },
   {
    "context": 1048576,
-   "id": "gemini-2.5-flash"
-  },
-  {
-   "context": 1048576,
    "id": "gemini-2.5-flash-lite"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-pro-preview-06-05"
   },
   {
    "context": 65536,
@@ -915,6 +907,14 @@
    "id": "heabsy/qwen3.8-27b-uncensored-fast"
   },
   {
+   "context": 262144,
+   "id": "hemmingway/hemmingway-1"
+  },
+  {
+   "context": 262144,
+   "id": "hemmingway/hemmingway-1.5"
+  },
+  {
    "context": 1048576,
    "id": "hermes-high"
   },
@@ -1017,10 +1017,6 @@
   {
    "context": 1048576,
    "id": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
-  },
-  {
-   "context": 256000,
-   "id": "jiunsong/supergemma4-26b-uncensored"
   },
   {
    "context": 200000,
@@ -2215,7 +2211,7 @@
    "id": "x-ai/grok-latest"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "xiaomi/mimo-v2.5"
   },
   {
@@ -2227,7 +2223,7 @@
    "id": "xiaomi/mimo-v2.5-pro:thinking"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "xiaomi/mimo-v2.5:thinking"
   },
   {
@@ -2259,7 +2255,7 @@
    "id": "xtools-at/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic"
   },
   {
-   "context": 980000,
+   "context": 1048576,
    "id": "yetalabs/kimi-k3.1-pro-abliterated"
   },
   {

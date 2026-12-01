@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "zenmux",
  "models": [
   {
@@ -13,10 +13,6 @@
   {
    "context": 200000,
    "id": "anthropic/claude-haiku-4.5"
-  },
-  {
-   "context": 200000,
-   "id": "anthropic/claude-opus-4.1"
   },
   {
    "context": 200000,
@@ -51,10 +47,6 @@
    "id": "anthropic/claude-sonnet-5"
   },
   {
-   "context": 128000,
-   "id": "baidu/ernie-5.0-thinking-preview"
-  },
-  {
    "context": 256000,
    "id": "bytedance/doubao-seed-1.8"
   },
@@ -83,10 +75,6 @@
    "id": "deepseek/deepseek-v3.2"
   },
   {
-   "context": 163000,
-   "id": "deepseek/deepseek-v3.2-exp"
-  },
-  {
    "context": 1000000,
    "id": "deepseek/deepseek-v4-flash"
   },
@@ -108,10 +96,6 @@
   },
   {
    "context": 1048000,
-   "id": "google/gemini-2.5-pro"
-  },
-  {
-   "context": 1048000,
    "id": "google/gemini-3-flash-preview"
   },
   {
@@ -125,10 +109,6 @@
   {
    "context": 1048576,
    "id": "google/gemini-3.5-flash"
-  },
-  {
-   "context": 262000,
-   "id": "inclusionai/ring-2.6-1t"
   },
   {
    "context": 204000,
@@ -263,14 +243,6 @@
    "id": "openai/gpt-6-sol"
   },
   {
-   "context": 1000000,
-   "id": "qwen/qwen3-coder-plus"
-  },
-  {
-   "context": 256000,
-   "id": "qwen/qwen3-max"
-  },
-  {
    "context": 1020000,
    "id": "qwen/qwen3.5-flash"
   },
@@ -343,10 +315,6 @@
    "id": "x-ai/grok-4.6"
   },
   {
-   "context": 256000,
-   "id": "x-ai/grok-build-0.1"
-  },
-  {
    "context": 66000,
    "id": "x-ai/grok-imagine-image-2.0"
   },
@@ -357,14 +325,6 @@
   {
    "context": 15000,
    "id": "x-ai/grok-voice-tts-1.0"
-  },
-  {
-   "context": 1048576,
-   "id": "xiaomi/mimo-v2.5"
-  },
-  {
-   "context": 1048576,
-   "id": "xiaomi/mimo-v2.5-pro"
   },
   {
    "context": 1048576,
@@ -437,10 +397,6 @@
   {
    "context": 200000,
    "id": "z-ai/glm-5v-turbo"
-  },
-  {
-   "context": 10240,
-   "id": "z-ai/glm-image"
   }
  ],
  "schema": 1

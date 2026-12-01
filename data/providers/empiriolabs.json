@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "empiriolabs",
  "models": [
   {
@@ -159,6 +159,14 @@
    "id": "qwen3-5-flash"
   },
   {
+   "context": 196608,
+   "id": "qwen3-5-omni-flash"
+  },
+  {
+   "context": 196608,
+   "id": "qwen3-5-omni-plus"
+  },
+  {
    "context": 983616,
    "id": "qwen3-5-plus"
   },
@@ -245,6 +253,10 @@
   {
    "context": 262144,
    "id": "step-3-7-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "step-5"
   },
   {
    "context": 1024000,

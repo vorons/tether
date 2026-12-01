@@ -1,14 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "sokkan",
  "models": [
   {
    "context": 131072,
    "id": "openai/gpt-oss-120b"
-  },
-  {
-   "context": 65536,
-   "id": "openai/gpt-oss-20b"
   },
   {
    "context": 262144,

@@ -1,22 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "upstage",
  "models": [
   {
-   "context": 32768,
-   "id": "solar-mini"
-  },
-  {
    "context": 524288,
    "id": "solar-mini4"
-  },
-  {
-   "context": 65536,
-   "id": "solar-pro2"
-  },
-  {
-   "context": 131072,
-   "id": "solar-pro3"
   },
   {
    "context": 524288,

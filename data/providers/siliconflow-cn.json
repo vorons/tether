@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "siliconflow-cn",
  "models": [
   {
@@ -28,19 +28,7 @@
   },
   {
    "context": 262000,
-   "id": "Pro/moonshotai/Kimi-K2.5"
-  },
-  {
-   "context": 262000,
    "id": "Pro/moonshotai/Kimi-K2.6"
-  },
-  {
-   "context": 205000,
-   "id": "Pro/zai-org/GLM-5"
-  },
-  {
-   "context": 205000,
-   "id": "Pro/zai-org/GLM-5.1"
   },
   {
    "context": 33000,
@@ -68,15 +56,7 @@
   },
   {
    "context": 262000,
-   "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct"
-  },
-  {
-   "context": 262000,
    "id": "Qwen/Qwen3-VL-30B-A3B-Instruct"
-  },
-  {
-   "context": 262000,
-   "id": "Qwen/Qwen3-VL-30B-A3B-Thinking"
   },
   {
    "context": 262000,
@@ -89,10 +69,6 @@
   {
    "context": 262000,
    "id": "Qwen/Qwen3-VL-8B-Instruct"
-  },
-  {
-   "context": 262144,
-   "id": "Qwen/Qwen3.5-122B-A10B"
   },
   {
    "context": 262144,
@@ -159,20 +135,8 @@
    "id": "inclusionAI/Ling-flash-2.0"
   },
   {
-   "context": 262000,
-   "id": "stepfun-ai/Step-3.5-Flash"
-  },
-  {
-   "context": 131000,
-   "id": "tencent/Hunyuan-A13B-Instruct"
-  },
-  {
    "context": 131000,
    "id": "zai-org/GLM-4.5-Air"
-  },
-  {
-   "context": 65536,
-   "id": "zai-org/GLM-4.5V"
   },
   {
    "context": 1049000,

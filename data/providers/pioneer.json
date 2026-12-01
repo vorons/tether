@@ -1,31 +1,7 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "pioneer",
  "models": [
-  {
-   "context": 1000000,
-   "id": "claude-fable-5"
-  },
-  {
-   "context": 200000,
-   "id": "claude-haiku-4-5"
-  },
-  {
-   "context": 1000000,
-   "id": "claude-opus-5"
-  },
-  {
-   "context": 1000000,
-   "id": "claude-opus-5-fast"
-  },
-  {
-   "context": 1000000,
-   "id": "claude-sonnet-5"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek-ai/DeepSeek-V4-Flash"
-  },
   {
    "context": 8192,
    "id": "fastino/GLiNER-2.5-Decide"
@@ -67,40 +43,12 @@
    "id": "fastino/gliner2.5-multi-v1"
   },
   {
-   "context": 1050000,
-   "id": "gpt-5.5"
-  },
-  {
-   "context": 1050000,
-   "id": "gpt-5.6-luna"
-  },
-  {
-   "context": 1050000,
-   "id": "gpt-5.6-sol"
-  },
-  {
-   "context": 1050000,
-   "id": "gpt-5.6-terra"
-  },
-  {
-   "context": 1000000,
-   "id": "moonshotai/Kimi-K3"
-  },
-  {
-   "context": 1000000,
-   "id": "moonshotai/Kimi-K3-Fast"
-  },
-  {
    "context": 65536,
    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
   },
   {
    "context": 262144,
    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4"
-  },
-  {
-   "context": 1040000,
-   "id": "zai-org/GLM-5.2"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "inferall",
  "models": [
   {
@@ -13,14 +13,6 @@
   {
    "context": 1048576,
    "id": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-  },
-  {
-   "context": 131072,
-   "id": "openai/gpt-oss-20b"
-  },
-  {
-   "context": 1000000,
-   "id": "z-ai/glm-5.3"
   },
   {
    "context": 1000000,

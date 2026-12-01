@@ -1,18 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "vultr",
  "models": [
   {
    "context": 1048576,
-   "id": "deepseek-v4-flash-0731"
-  },
-  {
-   "context": 1048576,
    "id": "deepseek-v4.1-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "glm-5.2"
   },
   {
    "context": 1048576,
@@ -23,28 +15,12 @@
    "id": "glm-5.3-flash"
   },
   {
-   "context": 202752,
-   "id": "glm-5.x-menthol"
-  },
-  {
-   "context": 1048576,
-   "id": "laguna-s-2.1"
-  },
-  {
    "context": 1048576,
    "id": "mimo-v2.6-flash-rl"
   },
   {
    "context": 1048576,
    "id": "mimo-v2.6-pro-rl"
-  },
-  {
-   "context": 524288,
-   "id": "minimax-m3"
-  },
-  {
-   "context": 131072,
-   "id": "muse-glimmer-30b"
   },
   {
    "context": 262144,

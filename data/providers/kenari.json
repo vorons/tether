@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "kenari",
  "models": [
   {
@@ -223,10 +223,6 @@
    "id": "hy4-flash"
   },
   {
-   "context": 1048576,
-   "id": "hy4-flash:free"
-  },
-  {
    "context": 262144,
    "id": "inkling-2-mini-uncensored"
   },
@@ -245,10 +241,6 @@
   {
    "context": 1048576,
    "id": "kimi-k3-1-pro"
-  },
-  {
-   "context": 1000000,
-   "id": "longcat-2-5:free"
   },
   {
    "context": 131072,
@@ -339,7 +331,7 @@
    "id": "step-3-7-flash"
   },
   {
-   "context": 1000000,
+   "context": 262144,
    "id": "step-5-preview"
   },
   {

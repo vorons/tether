@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "meganova",
  "models": [
   {
@@ -21,10 +21,6 @@
   {
    "context": 1000000,
    "id": "Qwen/Qwen3.5-Plus"
-  },
-  {
-   "context": 262144,
-   "id": "XiaomiMiMo/MiMo-V2-Flash"
   },
   {
    "context": 163840,

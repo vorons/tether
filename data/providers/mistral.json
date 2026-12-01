@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "mistral",
  "models": [
   {
@@ -13,10 +13,6 @@
   {
    "context": 1048576,
    "id": "deepseek-v4-1-flash-1017"
-  },
-  {
-   "context": 1048576,
-   "id": "glm-5-2"
   },
   {
    "context": 262144,
@@ -93,10 +89,6 @@
   {
    "context": 32768,
    "id": "voxtral-small-latest"
-  },
-  {
-   "context": 1048576,
-   "id": "zai-glm-5-2"
   },
   {
    "context": 1048576,

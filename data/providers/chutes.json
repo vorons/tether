@@ -1,7 +1,11 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "chutes",
  "models": [
+  {
+   "context": 262144,
+   "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE"
+  },
   {
    "context": 262144,
    "id": "Qwen/Qwen3.5-27B-TEE"
@@ -32,6 +36,18 @@
   },
   {
    "context": 131072,
+   "id": "coder3101/gemma-4-31B-it-heretic-TEE"
+  },
+  {
+   "context": 1048576,
+   "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"
+  },
+  {
+   "context": 1048576,
+   "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE"
+  },
+  {
+   "context": 131072,
    "id": "deepseek-ai/DeepSeek-V3.2-TEE"
   },
   {
@@ -45,6 +61,10 @@
   {
    "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE"
   },
   {
    "context": 131072,
@@ -61,6 +81,10 @@
   {
    "context": 1048576,
    "id": "moonshotai/Kimi-K3-TEE"
+  },
+  {
+   "context": 262144,
+   "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE"
   },
   {
    "context": 202752,

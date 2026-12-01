@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "stackit",
  "models": [
   {
@@ -17,10 +17,6 @@
   {
    "context": 128000,
    "id": "cortecs/Llama-3.3-70B-Instruct-FP8-Dynamic"
-  },
-  {
-   "context": 37000,
-   "id": "google/gemma-3-27b-it"
   },
   {
    "context": 4096,

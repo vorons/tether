@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "huggingface",
  "models": [
   {
@@ -11,7 +11,7 @@
    "id": "CohereLabs/command-a-plus-05-2026-bf16"
   },
   {
-   "context": 8192,
+   "context": 4096,
    "id": "Gryphe/MythoMax-L2-13b"
   },
   {
@@ -95,7 +95,7 @@
    "id": "Qwen/Qwen3-Next-80B-A3B-Instruct"
   },
   {
-   "context": 131072,
+   "context": 262144,
    "id": "Qwen/Qwen3-VL-235B-A22B-Instruct"
   },
   {
@@ -140,7 +140,7 @@
   },
   {
    "context": 262144,
-   "id": "Qwen/Qwen3.8-Flash-Next"
+   "id": "RadixArk/DaisyRose-27B"
   },
   {
    "context": 16384,
@@ -153,10 +153,6 @@
   {
    "context": 6144,
    "id": "Undi95/ReMM-SLERP-L2-13B"
-  },
-  {
-   "context": 1048576,
-   "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
   },
   {
    "context": 1048576,
@@ -375,11 +371,7 @@
    "id": "tencent/Hy4-flash"
   },
   {
-   "context": 1048576,
-   "id": "tencent/Hy4-preview"
-  },
-  {
-   "context": 1048576,
+   "context": 524288,
    "id": "thinkingmachines/Inkling"
   },
   {

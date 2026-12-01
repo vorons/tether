@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "opencode",
  "models": [
   {
@@ -377,10 +377,6 @@
   {
    "context": 262144,
    "id": "kimi-k2.6"
-  },
-  {
-   "context": 262144,
-   "id": "kimi-k2.7-code"
   },
   {
    "context": 1048576,

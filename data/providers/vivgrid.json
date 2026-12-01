@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "vivgrid",
  "models": [
   {
@@ -35,10 +35,6 @@
    "id": "claude-sonnet-5-5"
   },
   {
-   "context": 128000,
-   "id": "deepseek-v3.2"
-  },
-  {
    "context": 1000000,
    "id": "deepseek-v4-flash"
   },
@@ -53,14 +49,6 @@
   {
    "context": 1000000,
    "id": "deepseek-v4.1-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-3.1-flash-lite-preview"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-3.1-pro-preview"
   },
   {
    "context": 1048576,
@@ -84,10 +72,6 @@
   },
   {
    "context": 1000000,
-   "id": "glm-5.2"
-  },
-  {
-   "context": 1000000,
    "id": "glm-5.3"
   },
   {
@@ -97,42 +81,6 @@
   {
    "context": 1000000,
    "id": "glm-5.4"
-  },
-  {
-   "context": 272000,
-   "id": "gpt-5-mini"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.1-codex"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.1-codex-max"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.2-codex"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.3-codex"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.4"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.4-mini"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.4-nano"
-  },
-  {
-   "context": 1050000,
-   "id": "gpt-5.5"
   },
   {
    "context": 1050000,

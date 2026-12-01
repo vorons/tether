@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "commandcode",
  "models": [
   {
@@ -203,10 +203,6 @@
    "id": "inclusionai/ling-3.1-flash"
   },
   {
-   "context": 262144,
-   "id": "inclusionai/ling-3.1-flash:free"
-  },
-  {
    "context": 1000000,
    "id": "meituan/LongCat-2.0"
   },
@@ -281,14 +277,6 @@
   {
    "context": 262144,
    "id": "ornith/ornith-1.5-122b"
-  },
-  {
-   "context": 256000,
-   "id": "poolside/laguna-s-2.1-free"
-  },
-  {
-   "context": 1048576,
-   "id": "reflection/beam:free"
   },
   {
    "context": 1000000,

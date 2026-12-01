@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "impossibl",
  "models": [
   {
@@ -107,24 +107,12 @@
    "id": "moonshotai/kimi-k3"
   },
   {
-   "context": 16385,
-   "id": "openai/gpt-3.5-turbo"
-  },
-  {
-   "context": 128000,
-   "id": "openai/gpt-4-turbo"
-  },
-  {
    "context": 1047576,
    "id": "openai/gpt-4.1"
   },
   {
    "context": 1047576,
    "id": "openai/gpt-4.1-mini"
-  },
-  {
-   "context": 1047576,
-   "id": "openai/gpt-4.1-nano"
   },
   {
    "context": 128000,
@@ -216,19 +204,7 @@
   },
   {
    "context": 200000,
-   "id": "openai/o1"
-  },
-  {
-   "context": 200000,
    "id": "openai/o3"
-  },
-  {
-   "context": 200000,
-   "id": "openai/o3-mini"
-  },
-  {
-   "context": 200000,
-   "id": "openai/o4-mini"
   },
   {
    "context": 1000000,
@@ -241,10 +217,6 @@
   {
    "context": 1000000,
    "id": "qwen/qwen3.7-plus"
-  },
-  {
-   "context": 1000000,
-   "id": "qwen/qwen3.8-max-preview"
   },
   {
    "context": 65536,
@@ -265,14 +237,6 @@
   {
    "context": 500000,
    "id": "xai/grok-4.5"
-  },
-  {
-   "context": 256000,
-   "id": "xai/grok-build-0.1"
-  },
-  {
-   "context": 1048576,
-   "id": "xiaomi/mimo-v2.5"
   },
   {
    "context": 131072,

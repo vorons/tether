@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "moark",
  "models": [
   {
@@ -11,20 +11,12 @@
    "id": "DeepSeek-V4-Pro"
   },
   {
-   "context": 204800,
-   "id": "GLM-4.7"
-  },
-  {
    "context": 1000000,
    "id": "GLM-5.3"
   },
   {
    "context": 262144,
    "id": "Kimi-K2.6"
-  },
-  {
-   "context": 204800,
-   "id": "MiniMax-M2.1"
   },
   {
    "context": 204800,

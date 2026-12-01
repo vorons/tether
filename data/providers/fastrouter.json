@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "fastrouter",
  "models": [
   {
@@ -73,18 +73,6 @@
   {
    "context": 262144,
    "id": "google/gemma-4-31b-it"
-  },
-  {
-   "context": 400000,
-   "id": "google/veo3.1"
-  },
-  {
-   "context": 400000,
-   "id": "google/veo3.1-fast"
-  },
-  {
-   "context": 400000,
-   "id": "google/veo3.1-lite"
   },
   {
    "context": 4096,
@@ -189,10 +177,6 @@
   {
    "context": 400000,
    "id": "wanx/wan-v2-6"
-  },
-  {
-   "context": 256000,
-   "id": "x-ai/grok-4"
   },
   {
    "context": 1000000,

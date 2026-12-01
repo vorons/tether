@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "prime",
  "models": [
   {
@@ -297,6 +297,10 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.2"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.3"
   }
  ],
  "schema": 1

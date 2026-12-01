@@ -1,26 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "jiekou",
  "models": [
   {
-   "context": 123000,
-   "id": "baidu/ernie-4.5-300b-a47b-paddle"
-  },
-  {
-   "context": 123000,
-   "id": "baidu/ernie-4.5-vl-424b-a47b"
-  },
-  {
    "context": 200000,
    "id": "claude-haiku-4-5-20251001"
-  },
-  {
-   "context": 200000,
-   "id": "claude-opus-4-1-20250805"
-  },
-  {
-   "context": 200000,
-   "id": "claude-opus-4-20250514"
   },
   {
    "context": 200000,
@@ -32,67 +16,11 @@
   },
   {
    "context": 200000,
-   "id": "claude-sonnet-4-20250514"
-  },
-  {
-   "context": 200000,
    "id": "claude-sonnet-4-5-20250929"
-  },
-  {
-   "context": 163840,
-   "id": "deepseek/deepseek-r1-0528"
-  },
-  {
-   "context": 163840,
-   "id": "deepseek/deepseek-v3-0324"
-  },
-  {
-   "context": 163840,
-   "id": "deepseek/deepseek-v3.1"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-flash-lite"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-flash-lite-preview-06-17"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-flash-lite-preview-09-2025"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-flash-preview-05-20"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-2.5-pro-preview-06-05"
   },
   {
    "context": 1048576,
    "id": "gemini-3-flash-preview"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-3-pro-preview"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5-chat-latest"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5-codex"
   },
   {
    "context": 400000,
@@ -113,10 +41,6 @@
   {
    "context": 400000,
    "id": "gpt-5.1-codex"
-  },
-  {
-   "context": 400000,
-   "id": "gpt-5.1-codex-max"
   },
   {
    "context": 400000,
@@ -147,14 +71,6 @@
    "id": "grok-4-1-fast-reasoning"
   },
   {
-   "context": 2000000,
-   "id": "grok-4-fast-non-reasoning"
-  },
-  {
-   "context": 2000000,
-   "id": "grok-4-fast-reasoning"
-  },
-  {
    "context": 256000,
    "id": "grok-code-fast-1"
   },
@@ -181,14 +97,6 @@
   {
    "context": 200000,
    "id": "o3"
-  },
-  {
-   "context": 200000,
-   "id": "o3-mini"
-  },
-  {
-   "context": 200000,
-   "id": "o4-mini"
   },
   {
    "context": 40960,

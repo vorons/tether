@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "nebius",
  "models": [
   {
@@ -13,10 +13,6 @@
   {
    "context": 131072,
    "id": "NousResearch/Hermes-4-405B"
-  },
-  {
-   "context": 262144,
-   "id": "Qwen/Qwen3-235B-A22B-Instruct-2507"
   },
   {
    "context": 262144,

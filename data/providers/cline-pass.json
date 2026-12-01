@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "cline-pass",
  "models": [
   {
@@ -45,14 +45,6 @@
   {
    "context": 1048576,
    "id": "cline-pass/kimi-k3.1-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "cline-pass/mimo-v2.5"
-  },
-  {
-   "context": 1048576,
-   "id": "cline-pass/mimo-v2.5-pro"
   },
   {
    "context": 1048576,

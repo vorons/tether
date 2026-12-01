@@ -1,18 +1,10 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "moneo",
  "models": [
   {
-   "context": 200000,
-   "id": "Claude Haiku 5.5"
-  },
-  {
    "context": 198000,
    "id": "MiniMax-M2.7:web"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek-v4-1-flash-1017-uncensored"
   },
   {
    "context": 1000000,
@@ -33,10 +25,6 @@
   {
    "context": 256000,
    "id": "kimi-k2.7-code:web"
-  },
-  {
-   "context": 262144,
-   "id": "nvidia-nemotron-3-5-super-vl-120b-a12b"
   },
   {
    "context": 128000,

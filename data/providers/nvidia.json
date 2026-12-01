@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "nvidia",
  "models": [
   {
@@ -19,44 +19,8 @@
    "id": "black-forest-labs/flux_2-klein-4b"
   },
   {
-   "context": 1000000,
-   "id": "deepseek-ai/deepseek-v4.1-flash"
-  },
-  {
-   "context": 250000,
-   "id": "google/diffusiongemma-26b-a4b-it"
-  },
-  {
-   "context": 131072,
-   "id": "google/gemma-3-12b-it"
-  },
-  {
-   "context": 131072,
-   "id": "google/gemma-3-4b-it"
-  },
-  {
-   "context": 256000,
-   "id": "google/gemma-4-31b-it"
-  },
-  {
    "context": 128000,
    "id": "google/google-paligemma"
-  },
-  {
-   "context": 128000,
-   "id": "meta/llama-3.2-11b-vision-instruct"
-  },
-  {
-   "context": 128000,
-   "id": "meta/llama-3.2-90b-vision-instruct"
-  },
-  {
-   "context": 163840,
-   "id": "meta/llama-guard-4-12b"
-  },
-  {
-   "context": 131072,
-   "id": "meta/muse-glimmer-30b"
   },
   {
    "context": 262144,
@@ -65,10 +29,6 @@
   {
    "context": 262144,
    "id": "mistralai/mistral-large-4-1t-a52b"
-  },
-  {
-   "context": 262144,
-   "id": "moonshotai/kimi-k2.6"
   },
   {
    "context": 1048576,
@@ -83,24 +43,12 @@
    "id": "nvidia/bevformer"
   },
   {
-   "context": 131072,
-   "id": "nvidia/cosmos-reason2-8b"
-  },
-  {
-   "context": 0,
-   "id": "nvidia/cosmos-transfer2_5-2b"
+   "context": 262144,
+   "id": "nvidia/ising-calibration-1.5-31b"
   },
   {
    "context": 128000,
    "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
-  },
-  {
-   "context": 8192,
-   "id": "nvidia/llama-nemotron-embed-vl-1b-v2"
-  },
-  {
-   "context": 10240,
-   "id": "nvidia/llama-nemotron-rerank-vl-1b-v2"
   },
   {
    "context": 0,
@@ -115,6 +63,10 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
+   "context": 65536,
+   "id": "nvidia/nemotron-3.5-bolt-e4b"
+  },
+  {
    "context": 128000,
    "id": "nvidia/nemotron-3.5-content-safety"
   },
@@ -127,8 +79,8 @@
    "id": "nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
-   "context": 128000,
-   "id": "nvidia/nemotron-voicechat"
+   "context": 8192,
+   "id": "nvidia/riva-translate-4b-instruct-v2"
   },
   {
    "context": 128000,
@@ -145,10 +97,6 @@
   {
    "context": 0,
    "id": "nvidia/synthetic-video-detector"
-  },
-  {
-   "context": 131072,
-   "id": "openai/gpt-oss-20b"
   },
   {
    "context": 448,

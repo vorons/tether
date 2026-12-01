@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "aimlapi",
  "models": [
   {
@@ -521,10 +521,6 @@
   {
    "context": 8192,
    "id": "sao10k/l3-lunaris-8b"
-  },
-  {
-   "context": 131072,
-   "id": "sao10k/l3.1-euryale-70b"
   },
   {
    "context": 1000000,

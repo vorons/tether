@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "synthetic",
  "models": [
   {
@@ -9,10 +9,6 @@
   {
    "context": 524288,
    "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
-  },
-  {
-   "context": 524288,
-   "id": "hf:moonshotai/Kimi-K3"
   },
   {
    "context": 524288,

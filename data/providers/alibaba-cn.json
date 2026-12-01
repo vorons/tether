@@ -1,5 +1,5 @@
 {
- "generated_at": 1796052261,
+ "generated_at": 1796164553,
  "id": "alibaba-cn",
  "models": [
   {
@@ -31,58 +31,6 @@
    "id": "antdigital/Ling-3.1-flash"
   },
   {
-   "context": 131072,
-   "id": "deepseek-r1"
-  },
-  {
-   "context": 131072,
-   "id": "deepseek-r1-0528"
-  },
-  {
-   "context": 32768,
-   "id": "deepseek-r1-distill-llama-70b"
-  },
-  {
-   "context": 32768,
-   "id": "deepseek-r1-distill-llama-8b"
-  },
-  {
-   "context": 32768,
-   "id": "deepseek-r1-distill-qwen-1-5b"
-  },
-  {
-   "context": 32768,
-   "id": "deepseek-r1-distill-qwen-14b"
-  },
-  {
-   "context": 32768,
-   "id": "deepseek-r1-distill-qwen-32b"
-  },
-  {
-   "context": 32768,
-   "id": "deepseek-r1-distill-qwen-7b"
-  },
-  {
-   "context": 65536,
-   "id": "deepseek-v3"
-  },
-  {
-   "context": 131072,
-   "id": "deepseek-v3-1"
-  },
-  {
-   "context": 131072,
-   "id": "deepseek-v3-2-exp"
-  },
-  {
-   "context": 131072,
-   "id": "deepseek-v3.2"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek-v4-flash"
-  },
-  {
    "context": 1000000,
    "id": "deepseek-v4-flash-0731"
   },
@@ -99,7 +47,7 @@
    "id": "glm-5"
   },
   {
-   "context": 202752,
+   "context": 202745,
    "id": "glm-5.1"
   },
   {
@@ -113,10 +61,6 @@
   {
    "context": 1000000,
    "id": "glm-5.3-prime"
-  },
-  {
-   "context": 262144,
-   "id": "kimi-k2-thinking"
   },
   {
    "context": 262144,
@@ -139,16 +83,8 @@
    "id": "kimi-k3.1-pro-prime"
   },
   {
-   "context": 262144,
-   "id": "kimi/kimi-k2.5"
-  },
-  {
    "context": 1048576,
    "id": "kimi/kimi-k3.1-pro-highspeed"
-  },
-  {
-   "context": 131072,
-   "id": "moonshot-kimi-k2-instruct"
   },
   {
    "context": 1000000,
@@ -167,11 +103,7 @@
    "id": "qwen-long"
   },
   {
-   "context": 4096,
-   "id": "qwen-math-turbo"
-  },
-  {
-   "context": 131072,
+   "context": 32768,
    "id": "qwen-max"
   },
   {
@@ -201,10 +133,6 @@
   {
    "context": 65536,
    "id": "qwen3-omni-flash"
-  },
-  {
-   "context": 131072,
-   "id": "qwen3-vl-30b-a3b"
   },
   {
    "context": 262144,
