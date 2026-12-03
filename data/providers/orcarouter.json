@@ -1,7 +1,11 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "orcarouter",
  "models": [
+  {
+   "context": 1048576,
+   "id": "amazon/ergo-1.0"
+  },
   {
    "context": 1000000,
    "id": "anthropic/claude-fable-5"
@@ -515,19 +519,19 @@
    "id": "z-ai/glm-4.5-air"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "z-ai/glm-4.6"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "z-ai/glm-4.7"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "z-ai/glm-5"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "z-ai/glm-5.1"
   },
   {
@@ -545,6 +549,10 @@
   {
    "context": 1000000,
    "id": "z-ai/glm-5.3-flash-free"
+  },
+  {
+   "context": 1000000,
+   "id": "z-ai/glm-5.4"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "llmgateway",
  "models": [
   {
@@ -133,6 +133,10 @@
   {
    "context": 262144,
    "id": "devstral-2512"
+  },
+  {
+   "context": 1000000,
+   "id": "ergo-1.0"
   },
   {
    "context": 1000000,
@@ -291,6 +295,10 @@
    "id": "glm-5.3-prime"
   },
   {
+   "context": 1048576,
+   "id": "glm-5.4"
+  },
+  {
    "context": 200000,
    "id": "glm-5v-turbo"
   },
@@ -445,10 +453,6 @@
   {
    "context": 0,
    "id": "gpt-transcribe"
-  },
-  {
-   "context": 131072,
-   "id": "granite-4.2-8b"
   },
   {
    "context": 256000,

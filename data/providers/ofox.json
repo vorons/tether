@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "ofox",
  "models": [
   {
@@ -367,23 +367,23 @@
    "id": "x-ai/grok-4.7"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "z-ai/glm-4.7"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "z-ai/glm-4.7-flashx"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "z-ai/glm-5"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "z-ai/glm-5-turbo"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "z-ai/glm-5.1"
   },
   {
@@ -403,7 +403,7 @@
    "id": "z-ai/glm-5.3-flashx"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "z-ai/glm-5v-turbo"
   }
  ],

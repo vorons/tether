@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "jiekou",
  "models": [
   {
@@ -147,11 +147,11 @@
    "id": "zai-org/glm-4.5v"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "zai-org/glm-4.7"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "zai-org/glm-4.7-flash"
   }
  ],

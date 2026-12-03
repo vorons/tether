@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "digitalocean",
  "models": [
   {
@@ -297,10 +297,6 @@
   {
    "context": 0,
    "id": "openai-gpt-image-1"
-  },
-  {
-   "context": 0,
-   "id": "openai-gpt-image-1.5"
   },
   {
    "context": 0,

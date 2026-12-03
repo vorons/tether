@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "openrouter",
  "models": [
   {
@@ -27,7 +27,7 @@
    "id": "aion-labs/aion-rp-llama-3.1-8b"
   },
   {
-   "context": 1048568,
+   "context": 1048576,
    "id": "amazon/ergo-1.0"
   },
   {
@@ -393,10 +393,6 @@
   {
    "context": 262144,
    "id": "inclusionai/ling-3.2-air"
-  },
-  {
-   "context": 1048576,
-   "id": "inclusionai/ling-3.2-flash"
   },
   {
    "context": 131072,
@@ -927,10 +923,6 @@
    "id": "particle-ai/particle-1"
   },
   {
-   "context": 1048576,
-   "id": "particle-ai/particle-1:free"
-  },
-  {
    "context": 32768,
    "id": "perceptron/perceptron-mk1"
   },
@@ -1343,7 +1335,7 @@
    "id": "z-ai/glm-4.6v"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "z-ai/glm-4.7"
   },
   {
@@ -1385,6 +1377,10 @@
   {
    "context": 1000000,
    "id": "z-ai/glm-5.3-prime"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.4"
   },
   {
    "context": 202752,

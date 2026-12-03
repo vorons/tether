@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "siliconflow-cn",
  "models": [
   {
@@ -133,6 +133,14 @@
   {
    "context": 131000,
    "id": "inclusionAI/Ling-flash-2.0"
+  },
+  {
+   "context": 1048576,
+   "id": "meituan-longcat/LongCat-2.0"
+  },
+  {
+   "context": 262144,
+   "id": "moonshotai/Kimi-K2.7-Code"
   },
   {
    "context": 131000,

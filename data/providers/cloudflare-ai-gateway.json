@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "cloudflare-ai-gateway",
  "models": [
   {
@@ -315,10 +315,6 @@
    "id": "reflection-ai/beam-1.0-501b-a23b"
   },
   {
-   "context": 262144,
-   "id": "unbiased/pareto"
-  },
-  {
    "context": 2000000,
    "id": "xai/grok-4.20-0309-non-reasoning"
   },
@@ -345,6 +341,10 @@
   {
    "context": 1048576,
    "id": "xiaomi/mimo-v2.6-pro"
+  },
+  {
+   "context": 1000000,
+   "id": "z-ai/glm-5.3"
   }
  ],
  "schema": 1

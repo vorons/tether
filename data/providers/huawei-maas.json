@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "huawei-maas",
  "models": [
   {
@@ -15,7 +15,7 @@
    "id": "deepseek-v4.1-flash-1017"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "glm-5.1"
   },
   {

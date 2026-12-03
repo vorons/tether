@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -229,6 +229,10 @@
   {
    "context": 128000,
    "id": "eu.mistral.pixtral-large-2502-v1:0"
+  },
+  {
+   "context": 1048576,
+   "id": "global.amazon.ergo-1.0"
   },
   {
    "context": 1000000,
@@ -637,6 +641,10 @@
   {
    "context": 128000,
    "id": "us-gov.openai.gpt-oss-20b-1:0"
+  },
+  {
+   "context": 1048576,
+   "id": "us.amazon.ergo-1.0"
   },
   {
    "context": 1000000,

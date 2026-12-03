@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "fastrouter",
  "models": [
   {
@@ -195,11 +195,11 @@
    "id": "x-ai/grok-build-0.1"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "z-ai/glm-5"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "z-ai/glm-5.1"
   },
   {

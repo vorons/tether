@@ -1,7 +1,11 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "huggingface",
  "models": [
+  {
+   "context": 1048576,
+   "id": "Amazon-FMR/Ergo"
+  },
   {
    "context": 128000,
    "id": "ByteDance-Seed/UI-TARS-1.5-7B"
@@ -11,7 +15,7 @@
    "id": "CohereLabs/command-a-plus-05-2026-bf16"
   },
   {
-   "context": 4096,
+   "context": 8192,
    "id": "Gryphe/MythoMax-L2-13b"
   },
   {
@@ -140,6 +144,10 @@
   },
   {
    "context": 262144,
+   "id": "Qwen/Qwen3.8-Flash-Next"
+  },
+  {
+   "context": 262144,
    "id": "RadixArk/DaisyRose-27B"
   },
   {
@@ -153,6 +161,10 @@
   {
    "context": 6144,
    "id": "Undi95/ReMM-SLERP-L2-13B"
+  },
+  {
+   "context": 1048576,
+   "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
   },
   {
    "context": 1048576,
@@ -173,10 +185,6 @@
   {
    "context": 163840,
    "id": "deepseek-ai/DeepSeek-V3"
-  },
-  {
-   "context": 131072,
-   "id": "deepseek-ai/DeepSeek-V3-0324"
   },
   {
    "context": 163840,
@@ -303,10 +311,6 @@
    "id": "mistralai/Mistral-Large-4-1T-A52B"
   },
   {
-   "context": 32000,
-   "id": "moondream/moondream3.1-9B-A2B"
-  },
-  {
    "context": 262144,
    "id": "moonshotai/Kimi-K2.5"
   },
@@ -371,7 +375,7 @@
    "id": "tencent/Hy4-flash"
   },
   {
-   "context": 524288,
+   "context": 1048576,
    "id": "thinkingmachines/Inkling"
   },
   {

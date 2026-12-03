@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "engy",
  "models": [
   {
@@ -13,6 +13,10 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1178624,
+   "id": "ergo-1.0"
   },
   {
    "context": 262144,

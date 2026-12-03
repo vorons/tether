@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "impossibl",
  "models": [
   {
@@ -247,23 +247,23 @@
    "id": "zai/glm-4.5-air"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "zai/glm-4.6"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "zai/glm-4.7"
   },
   {
-   "context": 204800,
+   "context": 202752,
    "id": "zai/glm-5"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "zai/glm-5-turbo"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "zai/glm-5.1"
   },
   {

@@ -1,11 +1,7 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "openai",
  "models": [
-  {
-   "context": 0,
-   "id": "chatgpt-image-latest"
-  },
   {
    "context": 1047576,
    "id": "gpt-4.1"
@@ -153,14 +149,6 @@
   {
    "context": 400000,
    "id": "gpt-daybreak-red-latest"
-  },
-  {
-   "context": 0,
-   "id": "gpt-image-1-mini"
-  },
-  {
-   "context": 0,
-   "id": "gpt-image-1.5"
   },
   {
    "context": 0,

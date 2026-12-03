@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -277,6 +277,10 @@
   {
    "context": 1000000,
    "id": "aws-bedrock/claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "aws-bedrock/ergo-1.0"
   },
   {
    "context": 1000000,
@@ -588,6 +592,10 @@
   },
   {
    "context": 1048576,
+   "id": "baidu/glm-5.4"
+  },
+  {
+   "context": 1048576,
    "id": "baidu/kimi-k3"
   },
   {
@@ -751,10 +759,6 @@
    "id": "deepinfra/glm-5.3-flash"
   },
   {
-   "context": 131072,
-   "id": "deepinfra/granite-4.2-8b"
-  },
-  {
    "context": 1048576,
    "id": "deepinfra/hy4"
   },
@@ -857,6 +861,10 @@
   {
    "context": 1048576,
    "id": "fireworks/glm-5.3-flash"
+  },
+  {
+   "context": 524288,
+   "id": "fireworks/hy4-flash"
   },
   {
    "context": 1040384,
@@ -1671,6 +1679,10 @@
    "id": "scx-ai-gp/glm-5.3-flash"
   },
   {
+   "context": 1000000,
+   "id": "scx-ai-gp/glm-5.4"
+  },
+  {
    "context": 262144,
    "id": "scx-ai-gp/kimi-k2.7-code"
   },
@@ -2057,6 +2069,10 @@
   {
    "context": 1048576,
    "id": "zai/glm-5.3-flashx"
+  },
+  {
+   "context": 1000000,
+   "id": "zai/glm-5.4"
   }
  ],
  "schema": 1

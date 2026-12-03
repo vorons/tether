@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "perplexity-agent",
  "models": [
   {
@@ -29,6 +29,10 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-opus-4-7"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-opus-4-8"
   },
   {
    "context": 1000000,
@@ -64,6 +68,10 @@
   },
   {
    "context": 1048576,
+   "id": "google/gemini-3.5-flash-lite"
+  },
+  {
+   "context": 1048576,
    "id": "google/gemini-3.6-flash"
   },
   {
@@ -77,6 +85,18 @@
   {
    "context": 1048576,
    "id": "google/gemini-4-argon"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-hydrogen"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-neon"
   },
   {
    "context": 1050000,
@@ -111,6 +131,18 @@
    "id": "openai/gpt-6.1-sol"
   },
   {
+   "context": 1050000,
+   "id": "openai/gpt-6.1-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.2-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.2-sol"
+  },
+  {
    "context": 1000000,
    "id": "perplexity/deepseek-v4-pro-0813"
   },
@@ -133,6 +165,22 @@
   {
    "context": 128000,
    "id": "perplexity/sonar"
+  },
+  {
+   "context": 1000000,
+   "id": "xai/grok-4.20-multi-agent"
+  },
+  {
+   "context": 1000000,
+   "id": "xai/grok-4.20-non-reasoning"
+  },
+  {
+   "context": 1000000,
+   "id": "xai/grok-4.20-reasoning"
+  },
+  {
+   "context": 1000000,
+   "id": "xai/grok-4.3"
   },
   {
    "context": 500000,

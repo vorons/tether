@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "kilo",
  "models": [
   {
@@ -256,6 +256,10 @@
   },
   {
    "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee"
+  },
+  {
+   "context": 1048576,
    "id": "deepseek/deepseek-v4.1-flash-fast"
   },
   {
@@ -459,10 +463,6 @@
    "id": "inclusionai/ling-3.2-air"
   },
   {
-   "context": 1048576,
-   "id": "inclusionai/ling-3.2-flash"
-  },
-  {
    "context": 131072,
    "id": "inclusionai/lingsante-3.1-air-vl"
   },
@@ -603,7 +603,7 @@
    "id": "minimax/minimax-m2.7"
   },
   {
-   "context": 262144,
+   "context": 524288,
    "id": "minimax/minimax-m3"
   },
   {
@@ -716,10 +716,6 @@
   },
   {
    "context": 262144,
-   "id": "moonshotai/kimi-k2-0905"
-  },
-  {
-   "context": 262144,
    "id": "moonshotai/kimi-k2.5"
   },
   {
@@ -787,7 +783,7 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "nvidia/nemotron-3.5-lightning"
   },
   {
@@ -1188,10 +1184,6 @@
   },
   {
    "context": 1048576,
-   "id": "particle-ai/particle-1:free"
-  },
-  {
-   "context": 1048576,
    "id": "particle/particle-1"
   },
   {
@@ -1416,7 +1408,11 @@
   },
   {
    "context": 262144,
-   "id": "recursive/flint-v1.0:free"
+   "id": "recursive/flint-v1.1"
+  },
+  {
+   "context": 262144,
+   "id": "recursive/flint-v1.1:free"
   },
   {
    "context": 1048576,
@@ -1424,7 +1420,7 @@
   },
   {
    "context": 1048576,
-   "id": "reflection/beam-free"
+   "id": "reflection/beam-contributor"
   },
   {
    "context": 16384,
@@ -1505,6 +1501,10 @@
   {
    "context": 262144,
    "id": "stepfun/step-5-preview"
+  },
+  {
+   "context": 4194304,
+   "id": "subquadratic/subq-savant-1.4"
   },
   {
    "context": 8192,
@@ -1728,6 +1728,10 @@
   },
   {
    "context": 1048576,
+   "id": "z-ai/glm-5.3-flash:tee"
+  },
+  {
+   "context": 1048576,
    "id": "z-ai/glm-5.3-flashx"
   },
   {
@@ -1737,6 +1741,10 @@
   {
    "context": 1000000,
    "id": "z-ai/glm-5.3-prime"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.4"
   },
   {
    "context": 202752,
@@ -1761,6 +1769,10 @@
   {
    "context": 1048576,
    "id": "~deepseek/deepseek-flash-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~deepseek/deepseek-flash-latest:tee"
   },
   {
    "context": 1048576,
@@ -1825,6 +1837,10 @@
   {
    "context": 1048576,
    "id": "~z-ai/glm-flash-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~z-ai/glm-flash-latest:tee"
   },
   {
    "context": 1048576,

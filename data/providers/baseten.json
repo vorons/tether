@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "baseten",
  "models": [
   {
@@ -73,6 +73,10 @@
   {
    "context": 1048576,
    "id": "zai-org/GLM-5.3-Flash"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.4"
   }
  ],
  "schema": 1

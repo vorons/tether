@@ -1,11 +1,7 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "kenari",
  "models": [
-  {
-   "context": 262144,
-   "id": "beam-1-0:free"
-  },
   {
    "context": 1000000,
    "id": "claude-fable-5"
@@ -95,11 +91,11 @@
    "id": "gemini-4-neon"
   },
   {
-   "context": 128000,
+   "context": 131072,
    "id": "glm-4-6v-flash:free"
   },
   {
-   "context": 200000,
+   "context": 202752,
    "id": "glm-4-7-flash:free"
   },
   {
@@ -309,10 +305,6 @@
   {
    "context": 1000000,
    "id": "nemotron-3-ultra-550b-a55b:free"
-  },
-  {
-   "context": 1048576,
-   "id": "particle-1:free"
   },
   {
    "context": 1000000,

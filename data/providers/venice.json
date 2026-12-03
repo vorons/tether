@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "venice",
  "models": [
   {
@@ -25,6 +25,10 @@
   {
    "context": 262144,
    "id": "aion-labs-aion-3-5-mini"
+  },
+  {
+   "context": 1048568,
+   "id": "amazon-ergo-1-0"
   },
   {
    "context": 1000000,
@@ -219,10 +223,6 @@
    "id": "hy4"
   },
   {
-   "context": 1048576,
-   "id": "hy4-preview"
-  },
-  {
    "context": 524288,
    "id": "inkling-2-mini"
   },
@@ -255,14 +255,6 @@
    "id": "llama-3.3-70b"
   },
   {
-   "context": 198000,
-   "id": "minimax-m25"
-  },
-  {
-   "context": 198000,
-   "id": "minimax-m27"
-  },
-  {
    "context": 1000000,
    "id": "minimax-m3-1-flash"
   },
@@ -289,10 +281,6 @@
   {
    "context": 262144,
    "id": "nvidia-nemotron-3-5-super-vl-120b-a12b"
-  },
-  {
-   "context": 128000,
-   "id": "nvidia-nemotron-3-nano-30b-a3b"
   },
   {
    "context": 256000,
@@ -447,10 +435,6 @@
    "id": "qwen3-235b-a22b-instruct-2507"
   },
   {
-   "context": 128000,
-   "id": "qwen3-235b-a22b-thinking-2507"
-  },
-  {
    "context": 256000,
    "id": "qwen3-5-35b-a3b"
   },
@@ -489,10 +473,6 @@
   {
    "context": 128000,
    "id": "venice-uncensored-role-play"
-  },
-  {
-   "context": 1000000,
-   "id": "xiaomi-mimo-v2-5"
   },
   {
    "context": 1000000,

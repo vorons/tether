@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "nano-gpt",
  "models": [
   {
@@ -183,6 +183,10 @@
    "id": "TEE/gemma4-31b"
   },
   {
+   "context": 131072,
+   "id": "TEE/gemma4-31b-heretic"
+  },
+  {
    "context": 262144,
    "id": "TEE/gemma4-31b:thinking"
   },
@@ -219,6 +223,10 @@
    "id": "TEE/gpt-oss-120b"
   },
   {
+   "context": 262144,
+   "id": "TEE/inkling-2-mini-uncensored"
+  },
+  {
    "context": 524288,
    "id": "TEE/inkling-2-small"
   },
@@ -249,6 +257,10 @@
   {
    "context": 262144,
    "id": "TEE/qwen3.8-27b"
+  },
+  {
+   "context": 262144,
+   "id": "TEE/qwen3.8-27b-uncensored-fp8"
   },
   {
    "context": 262144,
@@ -995,10 +1007,6 @@
    "id": "inclusionai/ling-3.1-flash"
   },
   {
-   "context": 1048576,
-   "id": "inclusionai/ling-3.2-flash"
-  },
-  {
    "context": 131072,
    "id": "inclusionai/lingsante-3.1-air-vl"
   },
@@ -1025,10 +1033,6 @@
   {
    "context": 200000,
    "id": "kitani/clover-2:thinking"
-  },
-  {
-   "context": 200000,
-   "id": "kitani/evolve-beta"
   },
   {
    "context": 32768,

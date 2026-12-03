@@ -1,5 +1,5 @@
 {
- "generated_at": 1796164553,
+ "generated_at": 1796269624,
  "id": "edenai",
  "models": [
   {
@@ -312,7 +312,15 @@
   },
   {
    "context": 1048576,
+   "id": "glm-5.3-flashx"
+  },
+  {
+   "context": 1048576,
    "id": "glm-5.3-flashx-legal"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.4"
   },
   {
    "context": 202752,
@@ -941,6 +949,10 @@
   {
    "context": 262144,
    "id": "step-3.7-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "step-5"
   },
   {
    "context": 1048576,
