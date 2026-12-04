@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "nvidia",
  "models": [
   {
@@ -117,6 +117,10 @@
   {
    "context": 1048576,
    "id": "stepfun-ai/step-5-preview"
+  },
+  {
+   "context": 1048576,
+   "id": "thinkingmachines/inkling-2-small"
   },
   {
    "context": 1000000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "kilo",
  "models": [
   {
@@ -611,6 +611,10 @@
    "id": "minimax/minimax-m3.1-flash"
   },
   {
+   "context": 1000000,
+   "id": "minimax/minimax-m4"
+  },
+  {
    "context": 128000,
    "id": "mistralai/codestral"
   },
@@ -783,7 +787,7 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "nvidia/nemotron-3.5-lightning"
   },
   {
@@ -1184,6 +1188,10 @@
   },
   {
    "context": 1048576,
+   "id": "particle-ai/particle-1:free"
+  },
+  {
+   "context": 1048576,
    "id": "particle/particle-1"
   },
   {
@@ -1404,10 +1412,6 @@
   },
   {
    "context": 262144,
-   "id": "recursive/flint-v1.0"
-  },
-  {
-   "context": 262144,
    "id": "recursive/flint-v1.1"
   },
   {
@@ -1499,7 +1503,7 @@
    "id": "stepfun/step-5"
   },
   {
-   "context": 262144,
+   "context": 1000000,
    "id": "stepfun/step-5-preview"
   },
   {
@@ -1575,20 +1579,12 @@
    "id": "thinkingmachines/inkling-small"
   },
   {
-   "context": 131072,
-   "id": "tngtech/deepseek-r1t2-chimera"
-  },
-  {
    "context": 6144,
    "id": "undi95/remm-slerp-l2-13b"
   },
   {
    "context": 524288,
    "id": "upstage/solar-mini-4-5"
-  },
-  {
-   "context": 524288,
-   "id": "upstage/solar-mini4"
   },
   {
    "context": 524288,

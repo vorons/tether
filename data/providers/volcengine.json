@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "volcengine",
  "models": [
   {
@@ -69,6 +69,10 @@
   {
    "context": 1000000,
    "id": "glm-5-3-flash-260828"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5-4-261123"
   },
   {
    "context": 1048576,

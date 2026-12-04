@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "llmgateway",
  "models": [
   {
@@ -119,6 +119,10 @@
    "id": "deepseek-v4.1-flash-1017"
   },
   {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1017-ultrafast"
+  },
+  {
    "context": 1040000,
    "id": "deepseek-v4.1-flash-cyber"
   },
@@ -135,7 +139,7 @@
    "id": "devstral-2512"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "ergo-1.0"
   },
   {
@@ -239,7 +243,7 @@
    "id": "glm-4.6"
   },
   {
-   "context": 131072,
+   "context": 128000,
    "id": "glm-4.6v"
   },
   {
@@ -495,10 +499,6 @@
    "id": "grok-4-7"
   },
   {
-   "context": 256000,
-   "id": "grok-build-0-1"
-  },
-  {
    "context": 8192,
    "id": "hy-mt2-plus"
   },
@@ -551,7 +551,7 @@
    "id": "kimi-k3"
   },
   {
-   "context": 1040384,
+   "context": 1048576,
    "id": "kimi-k3-fast"
   },
   {
@@ -577,22 +577,6 @@
   {
    "context": 1000000,
    "id": "ling-3.1-flash"
-  },
-  {
-   "context": 128000,
-   "id": "llama-3.1-70b-instruct"
-  },
-  {
-   "context": 128000,
-   "id": "llama-3.2-11b-instruct"
-  },
-  {
-   "context": 1048576,
-   "id": "llama-4-maverick-17b-instruct"
-  },
-  {
-   "context": 131072,
-   "id": "llama-4-scout-17b-instruct"
   },
   {
    "context": 1048576,
@@ -641,10 +625,6 @@
   {
    "context": 1048576,
    "id": "minimax-m3.1-flash"
-  },
-  {
-   "context": 1000000,
-   "id": "minimax-text-01"
   },
   {
    "context": 262144,
@@ -811,7 +791,7 @@
    "id": "qwen3.7-flash"
   },
   {
-   "context": 1000000,
+   "context": 983616,
    "id": "qwen3.7-max"
   },
   {

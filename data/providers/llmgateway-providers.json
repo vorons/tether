@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -297,18 +297,6 @@
   {
    "context": 1048576,
    "id": "aws-bedrock/kimi-k3"
-  },
-  {
-   "context": 128000,
-   "id": "aws-bedrock/llama-3.1-70b-instruct"
-  },
-  {
-   "context": 8192,
-   "id": "aws-bedrock/llama-4-maverick-17b-instruct"
-  },
-  {
-   "context": 8192,
-   "id": "aws-bedrock/llama-4-scout-17b-instruct"
   },
   {
    "context": 131072,
@@ -852,6 +840,10 @@
   },
   {
    "context": 1048576,
+   "id": "fireworks/deepseek-v4.1-flash-1017-ultrafast"
+  },
+  {
+   "context": 1048576,
    "id": "fireworks/deepseek-v4.1-flash-latest"
   },
   {
@@ -1068,6 +1060,10 @@
   },
   {
    "context": 1048576,
+   "id": "inference.net/ergo-1.0"
+  },
+  {
+   "context": 1048576,
    "id": "inference.net/glm-5.3"
   },
   {
@@ -1077,10 +1073,6 @@
   {
    "context": 1048576,
    "id": "inference.net/kimi-k3.1-pro"
-  },
-  {
-   "context": 128000,
-   "id": "inference.net/llama-3.2-11b-instruct"
   },
   {
    "context": 1000000,
@@ -1153,10 +1145,6 @@
   {
    "context": 1048576,
    "id": "minimax/minimax-m3.1-flash"
-  },
-  {
-   "context": 1000000,
-   "id": "minimax/minimax-text-01"
   },
   {
    "context": 256000,
@@ -1247,6 +1235,50 @@
    "id": "moonshot/kimi-k3.1-pro-highspeed"
   },
   {
+   "context": 1048576,
+   "id": "morph/deepseek-v4-flash-0731"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/deepseek-v4.1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/deepseek-v4.1-flash-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/ergo-1.0"
+  },
+  {
+   "context": 945000,
+   "id": "morph/glm-5.2"
+  },
+  {
+   "context": 945000,
+   "id": "morph/glm-5.3"
+  },
+  {
+   "context": 945000,
+   "id": "morph/glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/kimi-k3"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/kimi-k3-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/kimi-k3.1-pro"
+  },
+  {
    "context": 1050000,
    "id": "novita/deepseek-v4-flash-0731"
   },
@@ -1263,16 +1295,8 @@
    "id": "novita/deepseek-v4.1-flash-latest"
   },
   {
-   "context": 65536,
-   "id": "novita/glm-4.5v"
-  },
-  {
    "context": 204800,
    "id": "novita/glm-4.6"
-  },
-  {
-   "context": 131072,
-   "id": "novita/glm-4.6v"
   },
   {
    "context": 204800,
@@ -1303,20 +1327,12 @@
    "id": "novita/hy3"
   },
   {
-   "context": 1000000,
-   "id": "novita/hy4-preview"
-  },
-  {
    "context": 131072,
    "id": "novita/kimi-k2"
   },
   {
    "context": 262144,
    "id": "novita/kimi-k2.6"
-  },
-  {
-   "context": 262144,
-   "id": "novita/kimi-k2.7-code"
   },
   {
    "context": 1048576,
@@ -1331,44 +1347,8 @@
    "id": "novita/ling-3.1-flash"
   },
   {
-   "context": 1048576,
-   "id": "novita/llama-4-maverick-17b-instruct"
-  },
-  {
-   "context": 131072,
-   "id": "novita/llama-4-scout-17b-instruct"
-  },
-  {
-   "context": 204800,
-   "id": "novita/minimax-m2.5"
-  },
-  {
-   "context": 204800,
-   "id": "novita/minimax-m2.7"
-  },
-  {
-   "context": 1000000,
-   "id": "novita/minimax-m3"
-  },
-  {
-   "context": 1000000,
-   "id": "novita/minimax-m3.1-flash"
-  },
-  {
    "context": 131072,
    "id": "novita/qwen3-vl-30b-a3b-instruct"
-  },
-  {
-   "context": 262144,
-   "id": "novita/qwen3.5-122b-a10b"
-  },
-  {
-   "context": 262144,
-   "id": "novita/qwen3.6-35b-a3b"
-  },
-  {
-   "context": 1000000,
-   "id": "novita/qwen3.7-max"
   },
   {
    "context": 1000000,
@@ -1385,10 +1365,6 @@
   {
    "context": 1000000,
    "id": "novita/qwen3.8-max"
-  },
-  {
-   "context": 262144,
-   "id": "novita/qwen35-397b-a17b"
   },
   {
    "context": 262144,
@@ -1548,6 +1524,10 @@
   },
   {
    "context": 1048576,
+   "id": "reka-ai/ergo-1.0"
+  },
+  {
+   "context": 1048576,
    "id": "reka-ai/glm-5.3"
   },
   {
@@ -1679,7 +1659,7 @@
    "id": "scx-ai-gp/glm-5.3-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "scx-ai-gp/glm-5.4"
   },
   {
@@ -1985,10 +1965,6 @@
   {
    "context": 500000,
    "id": "xai/grok-4-7"
-  },
-  {
-   "context": 256000,
-   "id": "xai/grok-build-0-1"
   },
   {
    "context": 1000000,

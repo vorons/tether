@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "google-vertex",
  "models": [
   {
@@ -77,6 +77,10 @@
   {
    "context": 1000000,
    "id": "deepseek-ai/deepseek-v4.1-flash-1017-maas"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-ai/deepseek-v4.1-flash-maas"
   },
   {
    "context": 65536,

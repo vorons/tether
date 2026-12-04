@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "kenari",
  "models": [
   {
@@ -259,6 +259,10 @@
    "id": "minimax-m3-1-flash"
   },
   {
+   "context": 1000000,
+   "id": "minimax-m4"
+  },
+  {
    "context": 1048576,
    "id": "muse-ember-1-0"
   },
@@ -313,10 +317,6 @@
   {
    "context": 1000000,
    "id": "qwen3-8-max"
-  },
-  {
-   "context": 524288,
-   "id": "solar-mini4:free"
   },
   {
    "context": 256000,

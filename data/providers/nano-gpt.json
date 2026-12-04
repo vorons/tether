@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "nano-gpt",
  "models": [
   {
@@ -128,10 +128,6 @@
   },
   {
    "context": 262144,
-   "id": "Qwen3.5-27B-BlueStar-v3-Derestricted"
-  },
-  {
-   "context": 262144,
    "id": "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted"
   },
   {
@@ -163,7 +159,7 @@
    "id": "Steelskull/L3.3-Nevoria-R1-70b"
   },
   {
-   "context": 164000,
+   "context": 128000,
    "id": "TEE/deepseek-v3.2"
   },
   {
@@ -263,10 +259,6 @@
    "id": "TEE/qwen3.8-27b-uncensored-fp8"
   },
   {
-   "context": 262144,
-   "id": "TheDrummer/Artemis-v1.1"
-  },
-  {
    "context": 65536,
    "id": "TheDrummer/artemis-31b-v1.2"
   },
@@ -325,6 +317,10 @@
   {
    "context": 1048576,
    "id": "aleph-alpha/kolibri-1"
+  },
+  {
+   "context": 1000000,
+   "id": "amazon/ergo-1.0"
   },
   {
    "context": 1000000,
@@ -1169,10 +1165,6 @@
   {
    "context": 204800,
    "id": "minimax/minimax-m2.7"
-  },
-  {
-   "context": 204800,
-   "id": "minimax/minimax-m2.7-turbo"
   },
   {
    "context": 512000,
@@ -2160,14 +2152,6 @@
   },
   {
    "context": 524288,
-   "id": "upstage/solar-mini4"
-  },
-  {
-   "context": 524288,
-   "id": "upstage/solar-mini4:thinking"
-  },
-  {
-   "context": 524288,
    "id": "upstage/solar-pro-4-contributor"
   },
   {
@@ -2413,6 +2397,14 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.3:thinking"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.4"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.4:thinking"
   },
   {
    "context": 200000,

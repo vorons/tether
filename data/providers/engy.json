@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "engy",
  "models": [
   {
@@ -15,7 +15,7 @@
    "id": "deepseek-v4.1-flash-1017"
   },
   {
-   "context": 1178624,
+   "context": 1048576,
    "id": "ergo-1.0"
   },
   {
@@ -31,11 +31,11 @@
    "id": "glm-5.3-flash"
   },
   {
-   "context": 1113088,
+   "context": 1048576,
    "id": "kimi-k3"
   },
   {
-   "context": 1113088,
+   "context": 1048576,
    "id": "kimi-k3.1-pro"
   },
   {

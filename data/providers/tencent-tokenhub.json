@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "tencent-tokenhub",
  "models": [
   {
@@ -37,6 +37,26 @@
   {
    "context": 1000000,
    "id": "glm-5.3-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.3-flashx"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.4"
+  },
+  {
+   "context": 8192,
+   "id": "hy-mt3-lite"
+  },
+  {
+   "context": 8192,
+   "id": "hy-mt3-plus"
+  },
+  {
+   "context": 8192,
+   "id": "hy-mt3-pro"
   },
   {
    "context": 256000,
@@ -101,6 +121,14 @@
   {
    "context": 1000000,
    "id": "minimax-m3.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4"
+  },
+  {
+   "context": 1000000,
+   "id": "step-5"
   },
   {
    "context": 1000000,

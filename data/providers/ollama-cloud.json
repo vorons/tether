@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "ollama-cloud",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 1000000,
    "id": "glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.4"
   },
   {
    "context": 131072,

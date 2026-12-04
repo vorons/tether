@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "concentrate",
  "models": [
   {
@@ -409,6 +409,10 @@
   {
    "context": 1000000,
    "id": "minimax-m3-1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4"
   },
   {
    "context": 256000,

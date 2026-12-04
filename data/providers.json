@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -1700,10 +1700,6 @@
     {
      "context": 8192,
      "id": "sao10k/l3-lunaris-8b"
-    },
-    {
-     "context": 1000000,
-     "id": "stepfun/step-5-preview"
     },
     {
      "context": 8192,
@@ -5676,7 +5672,7 @@
     "CHUTES_API_KEY"
    ],
    "base_url": "https://llm.chutes.ai/v1",
-   "model": "Amazon-FMR/Ergo-TEE",
+   "model": "zai-org/GLM-5.2-TEE-H200",
    "models": [
     {
      "context": 1048576,
@@ -5777,6 +5773,10 @@
     {
      "context": 1048576,
      "id": "zai-org/GLM-5.2-TEE"
+    },
+    {
+     "context": 262144,
+     "id": "zai-org/GLM-5.2-TEE-H200"
     },
     {
      "context": 1048576,
@@ -6853,7 +6853,7 @@
     "CONCENTRATE_API_KEY"
    ],
    "base_url": "https://api.concentrate.ai/v1",
-   "model": "glm-5.4",
+   "model": "minimax-m4",
    "models": [
     {
      "context": 1048576,
@@ -7264,6 +7264,10 @@
      "id": "minimax-m3-1-flash"
     },
     {
+     "context": 1000000,
+     "id": "minimax-m4"
+    },
+    {
      "context": 256000,
      "id": "ministral-3-3b"
     },
@@ -7527,7 +7531,7 @@
     "CORTECS_API_KEY"
    ],
    "base_url": "https://api.cortecs.ai/v1",
-   "model": "gemini-4-neon",
+   "model": "glm-5.4",
    "models": [
     {
      "context": 200000,
@@ -7684,6 +7688,10 @@
     {
      "context": 1048576,
      "id": "glm-5.3-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "glm-5.4"
     },
     {
      "context": 1047576,
@@ -9616,7 +9624,7 @@
     "EDENAI_API_KEY"
    ],
    "base_url": "https://api.edenai.run/v3",
-   "model": "step-5",
+   "model": "minimax-m4",
    "models": [
     {
      "context": 1048576,
@@ -10303,6 +10311,10 @@
      "id": "minimax-m3.1-flash"
     },
     {
+     "context": 1000000,
+     "id": "minimax-m4"
+    },
+    {
      "context": 32768,
      "id": "ministral-14b"
     },
@@ -10670,7 +10682,7 @@
     "EMPIRIOLABS_API_KEY"
    ],
    "base_url": "https://api.empiriolabs.ai/v1",
-   "model": "step-5",
+   "model": "minimax-m4",
    "models": [
     {
      "context": 1000000,
@@ -10741,6 +10753,10 @@
      "id": "glm-5-3-flash"
     },
     {
+     "context": 1048576,
+     "id": "glm-5-4"
+    },
+    {
      "context": 262144,
      "id": "kimi-k2-6"
     },
@@ -10779,6 +10795,10 @@
     {
      "context": 1048576,
      "id": "minimax-m3-1-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "minimax-m4"
     },
     {
      "context": 262144,
@@ -10955,7 +10975,7 @@
      "id": "deepseek-v4.1-flash-1017"
     },
     {
-     "context": 1178624,
+     "context": 1048576,
      "id": "ergo-1.0"
     },
     {
@@ -10971,11 +10991,11 @@
      "id": "glm-5.3-flash"
     },
     {
-     "context": 1113088,
+     "context": 1048576,
      "id": "kimi-k3"
     },
     {
-     "context": 1113088,
+     "context": 1048576,
      "id": "kimi-k3.1-pro"
     },
     {
@@ -12689,6 +12709,10 @@
      "id": "deepseek-ai/deepseek-v4.1-flash-1017-maas"
     },
     {
+     "context": 1000000,
+     "id": "deepseek-ai/deepseek-v4.1-flash-maas"
+    },
+    {
      "context": 65536,
      "id": "gemini-2.5-flash-image"
     },
@@ -14047,7 +14071,7 @@
      "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
     },
     {
-     "context": 1048576,
+     "context": 262144,
      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
     },
     {
@@ -15491,7 +15515,7 @@
     "KELN_API_KEY"
    ],
    "base_url": "https://api.keln.ai/v1",
-   "model": "moonshotai/kimi-k3.1-pro",
+   "model": "zai-org/glm-5.4",
    "models": [
     {
      "context": 1048576,
@@ -15540,6 +15564,10 @@
     {
      "context": 1048576,
      "id": "zai-org/glm-5.3-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "zai-org/glm-5.4"
     }
    ],
    "wire": "openai"
@@ -15549,7 +15577,7 @@
     "KENARI_API_KEY"
    ],
    "base_url": "https://kenari.id/v1",
-   "model": "glm-5-4",
+   "model": "minimax-m4",
    "models": [
     {
      "context": 1000000,
@@ -15808,6 +15836,10 @@
      "id": "minimax-m3-1-flash"
     },
     {
+     "context": 1000000,
+     "id": "minimax-m4"
+    },
+    {
      "context": 1048576,
      "id": "muse-ember-1-0"
     },
@@ -15864,10 +15896,6 @@
      "id": "qwen3-8-max"
     },
     {
-     "context": 524288,
-     "id": "solar-mini4:free"
-    },
-    {
      "context": 256000,
      "id": "step-3-7-flash"
     },
@@ -15891,7 +15919,7 @@
     "KILO_API_KEY"
    ],
    "base_url": "https://api.kilo.ai/api/gateway",
-   "model": "subquadratic/subq-savant-1.4",
+   "model": "minimax/minimax-m4",
    "models": [
     {
      "context": 131072,
@@ -16502,6 +16530,10 @@
      "id": "minimax/minimax-m3.1-flash"
     },
     {
+     "context": 1000000,
+     "id": "minimax/minimax-m4"
+    },
+    {
      "context": 128000,
      "id": "mistralai/codestral"
     },
@@ -16674,7 +16706,7 @@
      "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
     },
     {
-     "context": 1048576,
+     "context": 262144,
      "id": "nvidia/nemotron-3.5-lightning"
     },
     {
@@ -17075,6 +17107,10 @@
     },
     {
      "context": 1048576,
+     "id": "particle-ai/particle-1:free"
+    },
+    {
+     "context": 1048576,
      "id": "particle/particle-1"
     },
     {
@@ -17295,10 +17331,6 @@
     },
     {
      "context": 262144,
-     "id": "recursive/flint-v1.0"
-    },
-    {
-     "context": 262144,
      "id": "recursive/flint-v1.1"
     },
     {
@@ -17390,7 +17422,7 @@
      "id": "stepfun/step-5"
     },
     {
-     "context": 262144,
+     "context": 1000000,
      "id": "stepfun/step-5-preview"
     },
     {
@@ -17466,20 +17498,12 @@
      "id": "thinkingmachines/inkling-small"
     },
     {
-     "context": 131072,
-     "id": "tngtech/deepseek-r1t2-chimera"
-    },
-    {
      "context": 6144,
      "id": "undi95/remm-slerp-l2-13b"
     },
     {
      "context": 524288,
      "id": "upstage/solar-mini-4-5"
-    },
-    {
-     "context": 524288,
-     "id": "upstage/solar-mini4"
     },
     {
      "context": 524288,
@@ -17745,7 +17769,7 @@
     "KIMCHI_API_KEY"
    ],
    "base_url": "https://llm.kimchi.dev/openai/v1",
-   "model": "kimi-k3.1-pro",
+   "model": "ergo-1.0",
    "models": [
     {
      "context": 1000000,
@@ -17758,6 +17782,10 @@
     {
      "context": 1000000,
      "id": "deepseek-v4.1-flash-1017"
+    },
+    {
+     "context": 1048576,
+     "id": "ergo-1.0"
     },
     {
      "context": 262144,
@@ -18267,7 +18295,7 @@
     "LLMGATEWAY_API_KEY"
    ],
    "base_url": "https://api.llmgateway.io/v1",
-   "model": "ergo-1.0",
+   "model": "deepseek-v4.1-flash-1017-ultrafast",
    "models": [
     {
      "context": 128000,
@@ -18386,6 +18414,10 @@
      "id": "deepseek-v4.1-flash-1017"
     },
     {
+     "context": 1048576,
+     "id": "deepseek-v4.1-flash-1017-ultrafast"
+    },
+    {
      "context": 1040000,
      "id": "deepseek-v4.1-flash-cyber"
     },
@@ -18402,7 +18434,7 @@
      "id": "devstral-2512"
     },
     {
-     "context": 1000000,
+     "context": 1048576,
      "id": "ergo-1.0"
     },
     {
@@ -18506,7 +18538,7 @@
      "id": "glm-4.6"
     },
     {
-     "context": 131072,
+     "context": 128000,
      "id": "glm-4.6v"
     },
     {
@@ -18762,10 +18794,6 @@
      "id": "grok-4-7"
     },
     {
-     "context": 256000,
-     "id": "grok-build-0-1"
-    },
-    {
      "context": 8192,
      "id": "hy-mt2-plus"
     },
@@ -18818,7 +18846,7 @@
      "id": "kimi-k3"
     },
     {
-     "context": 1040384,
+     "context": 1048576,
      "id": "kimi-k3-fast"
     },
     {
@@ -18844,22 +18872,6 @@
     {
      "context": 1000000,
      "id": "ling-3.1-flash"
-    },
-    {
-     "context": 128000,
-     "id": "llama-3.1-70b-instruct"
-    },
-    {
-     "context": 128000,
-     "id": "llama-3.2-11b-instruct"
-    },
-    {
-     "context": 1048576,
-     "id": "llama-4-maverick-17b-instruct"
-    },
-    {
-     "context": 131072,
-     "id": "llama-4-scout-17b-instruct"
     },
     {
      "context": 1048576,
@@ -18908,10 +18920,6 @@
     {
      "context": 1048576,
      "id": "minimax-m3.1-flash"
-    },
-    {
-     "context": 1000000,
-     "id": "minimax-text-01"
     },
     {
      "context": 262144,
@@ -19078,7 +19086,7 @@
      "id": "qwen3.7-flash"
     },
     {
-     "context": 1000000,
+     "context": 983616,
      "id": "qwen3.7-max"
     },
     {
@@ -19157,7 +19165,7 @@
     "LLMGATEWAY_API_KEY"
    ],
    "base_url": "https://api.llmgateway.io/v1",
-   "model": "aws-bedrock/ergo-1.0",
+   "model": "fireworks/deepseek-v4.1-flash-1017-ultrafast",
    "models": [
     {
      "context": 1000000,
@@ -19454,18 +19462,6 @@
     {
      "context": 1048576,
      "id": "aws-bedrock/kimi-k3"
-    },
-    {
-     "context": 128000,
-     "id": "aws-bedrock/llama-3.1-70b-instruct"
-    },
-    {
-     "context": 8192,
-     "id": "aws-bedrock/llama-4-maverick-17b-instruct"
-    },
-    {
-     "context": 8192,
-     "id": "aws-bedrock/llama-4-scout-17b-instruct"
     },
     {
      "context": 131072,
@@ -20009,6 +20005,10 @@
     },
     {
      "context": 1048576,
+     "id": "fireworks/deepseek-v4.1-flash-1017-ultrafast"
+    },
+    {
+     "context": 1048576,
      "id": "fireworks/deepseek-v4.1-flash-latest"
     },
     {
@@ -20225,6 +20225,10 @@
     },
     {
      "context": 1048576,
+     "id": "inference.net/ergo-1.0"
+    },
+    {
+     "context": 1048576,
      "id": "inference.net/glm-5.3"
     },
     {
@@ -20234,10 +20238,6 @@
     {
      "context": 1048576,
      "id": "inference.net/kimi-k3.1-pro"
-    },
-    {
-     "context": 128000,
-     "id": "inference.net/llama-3.2-11b-instruct"
     },
     {
      "context": 1000000,
@@ -20310,10 +20310,6 @@
     {
      "context": 1048576,
      "id": "minimax/minimax-m3.1-flash"
-    },
-    {
-     "context": 1000000,
-     "id": "minimax/minimax-text-01"
     },
     {
      "context": 256000,
@@ -20404,6 +20400,50 @@
      "id": "moonshot/kimi-k3.1-pro-highspeed"
     },
     {
+     "context": 1048576,
+     "id": "morph/deepseek-v4-flash-0731"
+    },
+    {
+     "context": 1048576,
+     "id": "morph/deepseek-v4.1-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "morph/deepseek-v4.1-flash-1017"
+    },
+    {
+     "context": 1048576,
+     "id": "morph/deepseek-v4.1-flash-latest"
+    },
+    {
+     "context": 1048576,
+     "id": "morph/ergo-1.0"
+    },
+    {
+     "context": 945000,
+     "id": "morph/glm-5.2"
+    },
+    {
+     "context": 945000,
+     "id": "morph/glm-5.3"
+    },
+    {
+     "context": 945000,
+     "id": "morph/glm-5.3-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "morph/kimi-k3"
+    },
+    {
+     "context": 1048576,
+     "id": "morph/kimi-k3-fast"
+    },
+    {
+     "context": 1048576,
+     "id": "morph/kimi-k3.1-pro"
+    },
+    {
      "context": 1050000,
      "id": "novita/deepseek-v4-flash-0731"
     },
@@ -20420,16 +20460,8 @@
      "id": "novita/deepseek-v4.1-flash-latest"
     },
     {
-     "context": 65536,
-     "id": "novita/glm-4.5v"
-    },
-    {
      "context": 204800,
      "id": "novita/glm-4.6"
-    },
-    {
-     "context": 131072,
-     "id": "novita/glm-4.6v"
     },
     {
      "context": 204800,
@@ -20460,20 +20492,12 @@
      "id": "novita/hy3"
     },
     {
-     "context": 1000000,
-     "id": "novita/hy4-preview"
-    },
-    {
      "context": 131072,
      "id": "novita/kimi-k2"
     },
     {
      "context": 262144,
      "id": "novita/kimi-k2.6"
-    },
-    {
-     "context": 262144,
-     "id": "novita/kimi-k2.7-code"
     },
     {
      "context": 1048576,
@@ -20488,44 +20512,8 @@
      "id": "novita/ling-3.1-flash"
     },
     {
-     "context": 1048576,
-     "id": "novita/llama-4-maverick-17b-instruct"
-    },
-    {
-     "context": 131072,
-     "id": "novita/llama-4-scout-17b-instruct"
-    },
-    {
-     "context": 204800,
-     "id": "novita/minimax-m2.5"
-    },
-    {
-     "context": 204800,
-     "id": "novita/minimax-m2.7"
-    },
-    {
-     "context": 1000000,
-     "id": "novita/minimax-m3"
-    },
-    {
-     "context": 1000000,
-     "id": "novita/minimax-m3.1-flash"
-    },
-    {
      "context": 131072,
      "id": "novita/qwen3-vl-30b-a3b-instruct"
-    },
-    {
-     "context": 262144,
-     "id": "novita/qwen3.5-122b-a10b"
-    },
-    {
-     "context": 262144,
-     "id": "novita/qwen3.6-35b-a3b"
-    },
-    {
-     "context": 1000000,
-     "id": "novita/qwen3.7-max"
     },
     {
      "context": 1000000,
@@ -20542,10 +20530,6 @@
     {
      "context": 1000000,
      "id": "novita/qwen3.8-max"
-    },
-    {
-     "context": 262144,
-     "id": "novita/qwen35-397b-a17b"
     },
     {
      "context": 262144,
@@ -20705,6 +20689,10 @@
     },
     {
      "context": 1048576,
+     "id": "reka-ai/ergo-1.0"
+    },
+    {
+     "context": 1048576,
      "id": "reka-ai/glm-5.3"
     },
     {
@@ -20836,7 +20824,7 @@
      "id": "scx-ai-gp/glm-5.3-flash"
     },
     {
-     "context": 1000000,
+     "context": 1048576,
      "id": "scx-ai-gp/glm-5.4"
     },
     {
@@ -21142,10 +21130,6 @@
     {
      "context": 500000,
      "id": "xai/grok-4-7"
-    },
-    {
-     "context": 256000,
-     "id": "xai/grok-build-0-1"
     },
     {
      "context": 1000000,
@@ -21898,6 +21882,10 @@
     {
      "context": 1000000,
      "id": "MiniMax-M3.1-Flash"
+    },
+    {
+     "context": 1000000,
+     "id": "MiniMax-M4"
     }
    ],
    "wire": "anthropic"
@@ -21907,7 +21895,7 @@
     "MINIMAX_API_KEY"
    ],
    "base_url": "https://api.minimax.cn/anthropic",
-   "model": "MiniMax-M3.1-Flash",
+   "model": "MiniMax-M4",
    "models": [
     {
      "context": 204800,
@@ -21940,6 +21928,10 @@
     {
      "context": 1000000,
      "id": "MiniMax-M3.1-Flash"
+    },
+    {
+     "context": 1000000,
+     "id": "MiniMax-M4"
     }
    ],
    "wire": "anthropic"
@@ -21949,7 +21941,7 @@
     "MINIMAX_API_KEY"
    ],
    "base_url": "https://api.minimax.cn/anthropic/v1",
-   "model": "MiniMax-M3.1-Flash",
+   "model": "MiniMax-M4",
    "models": [
     {
      "context": 204800,
@@ -21986,6 +21978,10 @@
     {
      "context": 1000000,
      "id": "MiniMax-M3.1-Flash-Preview"
+    },
+    {
+     "context": 1000000,
+     "id": "MiniMax-M4"
     }
    ],
    "wire": "anthropic"
@@ -21995,7 +21991,7 @@
     "MINIMAX_API_KEY"
    ],
    "base_url": "https://api.minimax.io/anthropic/v1",
-   "model": "MiniMax-M3.1-Flash",
+   "model": "MiniMax-M4",
    "models": [
     {
      "context": 204800,
@@ -22032,6 +22028,10 @@
     {
      "context": 1000000,
      "id": "MiniMax-M3.1-Flash-Preview"
+    },
+    {
+     "context": 1000000,
+     "id": "MiniMax-M4"
     }
    ],
    "wire": "anthropic"
@@ -22751,7 +22751,7 @@
     "NANO_GPT_API_KEY"
    ],
    "base_url": "https://nano-gpt.com/api/v1",
-   "model": "TEE/qwen3.8-27b-uncensored-fp8",
+   "model": "amazon/ergo-1.0",
    "models": [
     {
      "context": 32768,
@@ -22879,10 +22879,6 @@
     },
     {
      "context": 262144,
-     "id": "Qwen3.5-27B-BlueStar-v3-Derestricted"
-    },
-    {
-     "context": 262144,
      "id": "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted"
     },
     {
@@ -22914,7 +22910,7 @@
      "id": "Steelskull/L3.3-Nevoria-R1-70b"
     },
     {
-     "context": 164000,
+     "context": 128000,
      "id": "TEE/deepseek-v3.2"
     },
     {
@@ -23014,10 +23010,6 @@
      "id": "TEE/qwen3.8-27b-uncensored-fp8"
     },
     {
-     "context": 262144,
-     "id": "TheDrummer/Artemis-v1.1"
-    },
-    {
      "context": 65536,
      "id": "TheDrummer/artemis-31b-v1.2"
     },
@@ -23076,6 +23068,10 @@
     {
      "context": 1048576,
      "id": "aleph-alpha/kolibri-1"
+    },
+    {
+     "context": 1000000,
+     "id": "amazon/ergo-1.0"
     },
     {
      "context": 1000000,
@@ -23920,10 +23916,6 @@
     {
      "context": 204800,
      "id": "minimax/minimax-m2.7"
-    },
-    {
-     "context": 204800,
-     "id": "minimax/minimax-m2.7-turbo"
     },
     {
      "context": 512000,
@@ -24911,14 +24903,6 @@
     },
     {
      "context": 524288,
-     "id": "upstage/solar-mini4"
-    },
-    {
-     "context": 524288,
-     "id": "upstage/solar-mini4:thinking"
-    },
-    {
-     "context": 524288,
      "id": "upstage/solar-pro-4-contributor"
     },
     {
@@ -25164,6 +25148,14 @@
     {
      "context": 1048576,
      "id": "z-ai/glm-5.3:thinking"
+    },
+    {
+     "context": 1048576,
+     "id": "z-ai/glm-5.4"
+    },
+    {
+     "context": 1048576,
+     "id": "z-ai/glm-5.4:thinking"
     },
     {
      "context": 200000,
@@ -26395,6 +26387,10 @@
      "id": "stepfun-ai/step-5-preview"
     },
     {
+     "context": 1048576,
+     "id": "thinkingmachines/inkling-2-small"
+    },
+    {
      "context": 1000000,
      "id": "z-ai/glm-5.3-flash"
     }
@@ -26979,7 +26975,7 @@
     "OLLAMA_API_KEY"
    ],
    "base_url": "https://ollama.com/v1",
-   "model": "inkling-2-small",
+   "model": "glm-5.4",
    "models": [
     {
      "context": 1048576,
@@ -27016,6 +27012,10 @@
     {
      "context": 1000000,
      "id": "glm-5.3-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "glm-5.4"
     },
     {
      "context": 131072,
@@ -27935,6 +27935,10 @@
      "id": "glm-5.3-flash"
     },
     {
+     "context": 1000000,
+     "id": "glm-5.4"
+    },
+    {
      "context": 1050000,
      "id": "gpt-5.6-luna"
     },
@@ -28025,6 +28029,10 @@
     {
      "context": 1000000,
      "id": "minimax-m3.1-flash-free"
+    },
+    {
+     "context": 1000000,
+     "id": "minimax-m4"
     },
     {
      "context": 1048576,
@@ -30723,6 +30731,22 @@
     {
      "context": 1048576,
      "id": "google/gemini-4-neon"
+    },
+    {
+     "context": 400000,
+     "id": "openai/gpt-5-mini"
+    },
+    {
+     "context": 400000,
+     "id": "openai/gpt-5.1"
+    },
+    {
+     "context": 400000,
+     "id": "openai/gpt-5.2"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-5.4"
     },
     {
      "context": 1050000,
@@ -35050,6 +35074,20 @@
    ],
    "wire": "openai"
   },
+  "subq": {
+   "api_key_env": [
+    "SUBQ_API_KEY"
+   ],
+   "base_url": "https://api.subq.ai/v1",
+   "model": "subq-savant-1.4",
+   "models": [
+    {
+     "context": 4194304,
+     "id": "subq-savant-1.4"
+    }
+   ],
+   "wire": "openai"
+  },
   "superbot-gg": {
    "api_key_env": [
     "SUPERBOT_API_KEY"
@@ -35431,7 +35469,7 @@
     "TENCENT_TOKENHUB_API_KEY"
    ],
    "base_url": "https://tokenhub.tencentmaas.com/v1",
-   "model": "hy4-flash",
+   "model": "minimax-m4",
    "models": [
     {
      "context": 1000000,
@@ -35468,6 +35506,26 @@
     {
      "context": 1000000,
      "id": "glm-5.3-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "glm-5.3-flashx"
+    },
+    {
+     "context": 1000000,
+     "id": "glm-5.4"
+    },
+    {
+     "context": 8192,
+     "id": "hy-mt3-lite"
+    },
+    {
+     "context": 8192,
+     "id": "hy-mt3-plus"
+    },
+    {
+     "context": 8192,
+     "id": "hy-mt3-pro"
     },
     {
      "context": 256000,
@@ -35532,6 +35590,14 @@
     {
      "context": 1000000,
      "id": "minimax-m3.1-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "minimax-m4"
+    },
+    {
+     "context": 1000000,
+     "id": "step-5"
     },
     {
      "context": 1000000,
@@ -35970,7 +36036,7 @@
      "id": "inkling-2-small"
     },
     {
-     "context": 262144,
+     "context": 1048576,
      "id": "kimi-k3-1-pro"
     },
     {
@@ -37436,6 +37502,10 @@
      "id": "minimax-m3-preview"
     },
     {
+     "context": 1000000,
+     "id": "minimax-m4"
+    },
+    {
      "context": 256000,
      "id": "mistral-small-3-2-24b-instruct"
     },
@@ -37878,7 +37948,7 @@
     "ARK_API_KEY"
    ],
    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
-   "model": "kimi-k3-1-pro-261024",
+   "model": "glm-5-4-261123",
    "models": [
     {
      "context": 1000000,
@@ -37947,6 +38017,10 @@
     {
      "context": 1000000,
      "id": "glm-5-3-flash-260828"
+    },
+    {
+     "context": 1000000,
+     "id": "glm-5-4-261123"
     },
     {
      "context": 1048576,

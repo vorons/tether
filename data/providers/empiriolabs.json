@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "empiriolabs",
  "models": [
   {
@@ -71,6 +71,10 @@
    "id": "glm-5-3-flash"
   },
   {
+   "context": 1048576,
+   "id": "glm-5-4"
+  },
+  {
    "context": 262144,
    "id": "kimi-k2-6"
   },
@@ -109,6 +113,10 @@
   {
    "context": 1048576,
    "id": "minimax-m3-1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "minimax-m4"
   },
   {
    "context": 262144,

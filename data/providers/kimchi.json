@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "kimchi",
  "models": [
   {
@@ -13,6 +13,10 @@
   {
    "context": 1000000,
    "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "ergo-1.0"
   },
   {
    "context": 262144,

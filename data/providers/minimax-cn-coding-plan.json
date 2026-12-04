@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "minimax-cn-coding-plan",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 1000000,
    "id": "MiniMax-M3.1-Flash-Preview"
+  },
+  {
+   "context": 1000000,
+   "id": "MiniMax-M4"
   }
  ],
  "schema": 1

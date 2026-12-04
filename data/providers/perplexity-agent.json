@@ -1,5 +1,5 @@
 {
- "generated_at": 1796269624,
+ "generated_at": 1796361096,
  "id": "perplexity-agent",
  "models": [
   {
@@ -97,6 +97,22 @@
   {
    "context": 1048576,
    "id": "google/gemini-4-neon"
+  },
+  {
+   "context": 400000,
+   "id": "openai/gpt-5-mini"
+  },
+  {
+   "context": 400000,
+   "id": "openai/gpt-5.1"
+  },
+  {
+   "context": 400000,
+   "id": "openai/gpt-5.2"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-5.4"
   },
   {
    "context": 1050000,
