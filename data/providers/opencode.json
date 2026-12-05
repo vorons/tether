@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "opencode",
  "models": [
   {
@@ -575,8 +575,16 @@
    "id": "step-5-preview-free"
   },
   {
+   "context": 4194304,
+   "id": "subq-savant-1.4-free"
+  },
+  {
    "context": 1048576,
    "id": "tidepool-alpha-free"
+  },
+  {
+   "context": 1048576,
+   "id": "tinsel-alpha-free"
   },
   {
    "context": 131072,

@@ -1,10 +1,14 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "ambient",
  "models": [
   {
    "context": 1048576,
    "id": "ambient/large"
+  },
+  {
+   "context": 262144,
+   "id": "ambient/small"
   },
   {
    "context": 1048576,

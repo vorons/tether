@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "empiriolabs",
  "models": [
   {
@@ -225,6 +225,10 @@
   {
    "context": 1006592,
    "id": "qwen3-8-omni-flash"
+  },
+  {
+   "context": 131072,
+   "id": "qwen4-35b-a3b"
   },
   {
    "context": 983616,

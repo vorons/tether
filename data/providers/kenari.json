@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "kenari",
  "models": [
   {
@@ -321,10 +321,6 @@
   {
    "context": 256000,
    "id": "step-3-7-flash"
-  },
-  {
-   "context": 262144,
-   "id": "step-5-preview"
   },
   {
    "context": 0,

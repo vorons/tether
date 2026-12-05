@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "requesty",
  "models": [
   {
@@ -231,6 +231,14 @@
    "id": "devstral-latest@eu"
   },
   {
+   "context": 1048568,
+   "id": "ergo-1.0"
+  },
+  {
+   "context": 1048568,
+   "id": "ergo-1.0@us"
+  },
+  {
    "context": 1048576,
    "id": "fugu-ultra"
   },
@@ -389,6 +397,14 @@
   {
    "context": 1048576,
    "id": "glm-5.3@us"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.4"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.4@eu"
   },
   {
    "context": 1047576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "prime",
  "models": [
   {
@@ -273,6 +273,14 @@
   {
    "context": 262144,
    "id": "qwen/qwen3.8-27b-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b-fast"
   },
   {
    "context": 1048576,

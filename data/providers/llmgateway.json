@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "llmgateway",
  "models": [
   {
@@ -568,6 +568,10 @@
   },
   {
    "context": 262144,
+   "id": "kolibri-1"
+  },
+  {
+   "context": 262144,
    "id": "ling-3.0-flash"
   },
   {
@@ -823,6 +827,10 @@
    "id": "qwen35-397b-a17b"
   },
   {
+   "context": 991808,
+   "id": "qwen4-35b-a3b"
+  },
+  {
    "context": 1000000,
    "id": "qwen4-max"
   },
@@ -857,6 +865,10 @@
   {
    "context": 262144,
    "id": "step-3.7-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "step-5"
   },
   {
    "context": 1000000,

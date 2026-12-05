@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "kilo",
  "models": [
   {
@@ -63,10 +63,6 @@
    "id": "amazon/nova-pro-v1"
   },
   {
-   "context": 32768,
-   "id": "anthracite-org/magnum-v4-72b"
-  },
-  {
    "context": 1000000,
    "id": "anthropic/claude-fable-5"
   },
@@ -85,6 +81,18 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-haiku-5.5"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-mythos-5"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-mythos-5.1"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-mythos-5.2"
   },
   {
    "context": 200000,
@@ -423,7 +431,7 @@
    "id": "google/lyria-3-pro-preview"
   },
   {
-   "context": 8192,
+   "context": 4096,
    "id": "gryphe/mythomax-l2-13b"
   },
   {
@@ -513,10 +521,6 @@
   {
    "context": 262144,
    "id": "liquid/lfm-3-1.7b:free"
-  },
-  {
-   "context": 8000,
-   "id": "mancer/weaver"
   },
   {
    "context": 1048576,
@@ -1403,6 +1407,10 @@
    "id": "qwen/qwen3.8-omni-flash"
   },
   {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b"
+  },
+  {
    "context": 1000000,
    "id": "qwen/qwen4-max"
   },
@@ -1443,7 +1451,7 @@
    "id": "relace/relace-search"
   },
   {
-   "context": 1048576,
+   "context": 131072,
    "id": "ricursiveai/ripple-65b-preview"
   },
   {
@@ -1495,11 +1503,15 @@
    "id": "stealth/glyph-cluster"
   },
   {
+   "context": 1048576,
+   "id": "stealth/tinsel-alpha"
+  },
+  {
    "context": 256000,
    "id": "stepfun/step-3.7-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "stepfun/step-5"
   },
   {
@@ -1579,8 +1591,8 @@
    "id": "thinkingmachines/inkling-small"
   },
   {
-   "context": 6144,
-   "id": "undi95/remm-slerp-l2-13b"
+   "context": 131072,
+   "id": "tngtech/deepseek-r1t2-chimera"
   },
   {
    "context": 524288,
@@ -1645,10 +1657,6 @@
   {
    "context": 1048576,
    "id": "xiaomi/mimo-v2.6-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "xiaomi/mimo-v2.6-flash-mopd"
   },
   {
    "context": 1048576,

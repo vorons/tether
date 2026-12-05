@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "huggingface",
  "models": [
   {
@@ -15,7 +15,7 @@
    "id": "CohereLabs/command-a-plus-05-2026-bf16"
   },
   {
-   "context": 8192,
+   "context": 4096,
    "id": "Gryphe/MythoMax-L2-13b"
   },
   {
@@ -145,6 +145,10 @@
   {
    "context": 262144,
    "id": "Qwen/Qwen3.8-Flash-Next"
+  },
+  {
+   "context": 1048576,
+   "id": "Qwen/Qwen4-35B-A3B"
   },
   {
    "context": 262144,

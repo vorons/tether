@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -147,6 +147,10 @@
    "id": "alibaba/qwen35-397b-a17b"
   },
   {
+   "context": 991808,
+   "id": "alibaba/qwen4-35b-a3b"
+  },
+  {
    "context": 983616,
    "id": "alibaba/qwen4-max"
   },
@@ -209,6 +213,10 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-5-5"
+  },
+  {
+   "context": 500000,
+   "id": "atlascloud/grok-4-5"
   },
   {
    "context": 1000000,
@@ -1037,6 +1045,18 @@
   {
    "context": 131072,
    "id": "groq/gpt-oss-20b"
+  },
+  {
+   "context": 1048576,
+   "id": "hetzner/glm-5.3"
+  },
+  {
+   "context": 1048576,
+   "id": "hetzner/glm-5.3-flash"
+  },
+  {
+   "context": 262144,
+   "id": "hetzner/kolibri-1"
   },
   {
    "context": 1000000,
@@ -1869,6 +1889,10 @@
   {
    "context": 1048576,
    "id": "together-ai/muse-spark-open"
+  },
+  {
+   "context": 1048576,
+   "id": "together-ai/step-5"
   },
   {
    "context": 1000000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "tencent-token-plan",
  "models": [
   {
@@ -89,6 +89,14 @@
   {
    "context": 1000000,
    "id": "minimax-m3.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4"
+  },
+  {
+   "context": 1000000,
+   "id": "step-5"
   }
  ],
  "schema": 1

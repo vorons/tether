@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "nano-gpt",
  "models": [
   {
@@ -165,6 +165,18 @@
   {
    "context": 1048576,
    "id": "TEE/deepseek-v4.1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "TEE/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "TEE/deepseek-v4.1-flash-1017-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "TEE/ergo-1.0"
   },
   {
    "context": 65536,
@@ -469,6 +481,18 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-latest"
+  },
+  {
+   "context": 131072,
+   "id": "arnict/sillying-beta"
+  },
+  {
+   "context": 131072,
+   "id": "arnict/sillying-beta:thinking"
+  },
+  {
+   "context": 1048576,
+   "id": "astorias/kimi-k3.1-pro-uncensored"
   },
   {
    "context": 1000000,
@@ -1003,6 +1027,10 @@
    "id": "inclusionai/ling-3.1-flash"
   },
   {
+   "context": 262144,
+   "id": "inclusionai/ling-3.2-air"
+  },
+  {
    "context": 131072,
    "id": "inclusionai/lingsante-3.1-air-vl"
   },
@@ -1057,6 +1085,10 @@
   {
    "context": 1048576,
    "id": "lyber/kimi-k3.1-pro-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "lyber/ling-3.1-flash-abliterated"
   },
   {
    "context": 16384,
@@ -1179,6 +1211,10 @@
    "id": "minimax/minimax-m3:thinking"
   },
   {
+   "context": 1000000,
+   "id": "minimax/minimax-m4"
+  },
+  {
    "context": 262144,
    "id": "mistral-code-agent-latest"
   },
@@ -1277,6 +1313,10 @@
   {
    "context": 32000,
    "id": "moondream/moondream3.1-9b-a2b"
+  },
+  {
+   "context": 262144,
+   "id": "moonshotai/Kimi-K2-Instruct-0905"
   },
   {
    "context": 256000,
@@ -2003,6 +2043,18 @@
    "id": "qwen/qwen3.8-omni-flash"
   },
   {
+   "context": 262144,
+   "id": "qwen/qwen4-35b-a3b"
+  },
+  {
+   "context": 524288,
+   "id": "qwen/qwen4-35b-a3b-abliterated"
+  },
+  {
+   "context": 262144,
+   "id": "qwen/qwen4-35b-a3b-uncensored"
+  },
+  {
    "context": 1000000,
    "id": "qwen/qwen4-max"
   },
@@ -2077,6 +2129,10 @@
   {
    "context": 262144,
    "id": "stepfun/step-3.7-flash:thinking"
+  },
+  {
+   "context": 1000000,
+   "id": "stepfun/step-5"
   },
   {
    "context": 1048576,

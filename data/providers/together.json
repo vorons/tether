@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "together",
  "models": [
   {
@@ -81,6 +81,10 @@
   {
    "context": 131072,
    "id": "ricursive-ai/Ripple-65B-Preview"
+  },
+  {
+   "context": 1048576,
+   "id": "stepfun-ai/Step-5"
   },
   {
    "context": 1048576,

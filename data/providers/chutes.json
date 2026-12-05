@@ -1,5 +1,5 @@
 {
- "generated_at": 1796361096,
+ "generated_at": 1796476703,
  "id": "chutes",
  "models": [
   {
@@ -103,8 +103,8 @@
    "id": "zai-org/GLM-5.2-TEE"
   },
   {
-   "context": 262144,
-   "id": "zai-org/GLM-5.2-TEE-H200"
+   "context": 1048576,
+   "id": "zai-org/GLM-5.2-W4AFP8-TEE"
   },
   {
    "context": 1048576,
