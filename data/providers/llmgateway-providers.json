@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -1268,11 +1268,19 @@
   },
   {
    "context": 1048576,
+   "id": "morph/deepseek-v4.1-flash-abliterated"
+  },
+  {
+   "context": 1048576,
    "id": "morph/deepseek-v4.1-flash-latest"
   },
   {
    "context": 1048576,
    "id": "morph/ergo-1.0"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/ergo-1.0-abliterated"
   },
   {
    "context": 945000,
@@ -1297,6 +1305,10 @@
   {
    "context": 1048576,
    "id": "morph/kimi-k3.1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/kimi-k3.1-pro-abliterated"
   },
   {
    "context": 1050000,

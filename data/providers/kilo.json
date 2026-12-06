@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "kilo",
  "models": [
   {
@@ -191,7 +191,7 @@
    "id": "cohere/command-r7b-12-2024"
   },
   {
-   "context": 128000,
+   "context": 163840,
    "id": "deepseek/deepseek-chat"
   },
   {
@@ -215,7 +215,7 @@
    "id": "deepseek/deepseek-v3.1-terminus"
   },
   {
-   "context": 163840,
+   "context": 131072,
    "id": "deepseek/deepseek-v3.2"
   },
   {
@@ -628,10 +628,6 @@
   },
   {
    "context": 262144,
-   "id": "mistralai/devstral-2512"
-  },
-  {
-   "context": 262144,
    "id": "mistralai/ministral-14b"
   },
   {
@@ -655,14 +651,6 @@
    "id": "mistralai/ministral-8b-2512"
   },
   {
-   "context": 128000,
-   "id": "mistralai/mistral-large"
-  },
-  {
-   "context": 131072,
-   "id": "mistralai/mistral-large-2407"
-  },
-  {
    "context": 262144,
    "id": "mistralai/mistral-large-2512"
   },
@@ -677,10 +665,6 @@
   {
    "context": 131072,
    "id": "mistralai/mistral-nemo"
-  },
-  {
-   "context": 32768,
-   "id": "mistralai/mistral-saba"
   },
   {
    "context": 262144,
@@ -701,10 +685,6 @@
   {
    "context": 128000,
    "id": "mistralai/mistral-small-3.2-24b-instruct"
-  },
-  {
-   "context": 65536,
-   "id": "mistralai/mixtral-8x22b-instruct"
   },
   {
    "context": 128000,
@@ -813,18 +793,6 @@
   {
    "context": 131072,
    "id": "nvidia/nemotron-nano-9b-v2"
-  },
-  {
-   "context": 4095,
-   "id": "openai/gpt-3.5-turbo-0613"
-  },
-  {
-   "context": 16385,
-   "id": "openai/gpt-3.5-turbo-16k"
-  },
-  {
-   "context": 8191,
-   "id": "openai/gpt-4"
   },
   {
    "context": 1047576,
@@ -1657,6 +1625,10 @@
   {
    "context": 1048576,
    "id": "xiaomi/mimo-v2.6-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "xiaomi/mimo-v2.6-flash-mopd"
   },
   {
    "context": 1048576,

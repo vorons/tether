@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "openrouter",
  "models": [
   {
@@ -516,10 +516,6 @@
   },
   {
    "context": 262144,
-   "id": "mistralai/devstral-2512"
-  },
-  {
-   "context": 262144,
    "id": "mistralai/ministral-14b-2512"
   },
   {
@@ -529,14 +525,6 @@
   {
    "context": 262144,
    "id": "mistralai/ministral-8b-2512"
-  },
-  {
-   "context": 128000,
-   "id": "mistralai/mistral-large"
-  },
-  {
-   "context": 131072,
-   "id": "mistralai/mistral-large-2407"
   },
   {
    "context": 262144,
@@ -556,10 +544,6 @@
   },
   {
    "context": 32768,
-   "id": "mistralai/mistral-saba"
-  },
-  {
-   "context": 32768,
    "id": "mistralai/mistral-small-24b-instruct-2501"
   },
   {
@@ -573,10 +557,6 @@
   {
    "context": 256000,
    "id": "mistralai/mistral-small-3.2-24b-instruct"
-  },
-  {
-   "context": 65536,
-   "id": "mistralai/mixtral-8x22b-instruct"
   },
   {
    "context": 128000,
@@ -657,18 +637,6 @@
   {
    "context": 1000000,
    "id": "nvidia/nemotron-3.5-super-vl:free"
-  },
-  {
-   "context": 4095,
-   "id": "openai/gpt-3.5-turbo-0613"
-  },
-  {
-   "context": 16385,
-   "id": "openai/gpt-3.5-turbo-16k"
-  },
-  {
-   "context": 8191,
-   "id": "openai/gpt-4"
   },
   {
    "context": 1047576,
@@ -1297,6 +1265,10 @@
   {
    "context": 1048576,
    "id": "xiaomi/mimo-v2.6-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "xiaomi/mimo-v2.6-flash-mopd"
   },
   {
    "context": 1048576,

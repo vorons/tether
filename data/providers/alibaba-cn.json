@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "alibaba-cn",
  "models": [
   {
@@ -24,7 +24,19 @@
   },
   {
    "context": 1048576,
+   "id": "MiniMax/MiniMax-M4"
+  },
+  {
+   "context": 1048576,
+   "id": "ZHIPU/GLM-5.3"
+  },
+  {
+   "context": 1048576,
    "id": "ZHIPU/GLM-5.3-Flash"
+  },
+  {
+   "context": 1048576,
+   "id": "ZHIPU/GLM-5.3-FlashX"
   },
   {
    "context": 1048576,
@@ -85,6 +97,14 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro-prime"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi/kimi-k3"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi/kimi-k3.1-pro"
   },
   {
    "context": 1048576,
@@ -233,6 +253,10 @@
   {
    "context": 262144,
    "id": "stepfun/step-3.7-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "stepfun/step-5"
   },
   {
    "context": 8192,

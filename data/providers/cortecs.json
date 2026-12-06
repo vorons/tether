@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "cortecs",
  "models": [
   {
@@ -449,6 +449,10 @@
   {
    "context": 32000,
    "id": "qwen3guard-gen-8b"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b"
   },
   {
    "context": 32000,

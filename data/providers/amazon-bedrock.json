@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -351,7 +351,7 @@
    "id": "global.xai.grok-4.6"
   },
   {
-   "context": 500000,
+   "context": 524288,
    "id": "global.xai.grok-4.7"
   },
   {
@@ -815,7 +815,7 @@
    "id": "us.xai.grok-4.6"
   },
   {
-   "context": 500000,
+   "context": 524288,
    "id": "us.xai.grok-4.7"
   },
   {

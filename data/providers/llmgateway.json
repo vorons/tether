@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "llmgateway",
  "models": [
   {
@@ -123,6 +123,10 @@
    "id": "deepseek-v4.1-flash-1017-ultrafast"
   },
   {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-abliterated"
+  },
+  {
    "context": 1040000,
    "id": "deepseek-v4.1-flash-cyber"
   },
@@ -141,6 +145,10 @@
   {
    "context": 1048576,
    "id": "ergo-1.0"
+  },
+  {
+   "context": 1048576,
+   "id": "ergo-1.0-abliterated"
   },
   {
    "context": 1000000,
@@ -557,6 +565,10 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro-abliterated"
   },
   {
    "context": 1048576,

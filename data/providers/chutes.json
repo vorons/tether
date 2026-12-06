@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "chutes",
  "models": [
   {
@@ -35,6 +35,10 @@
    "id": "Qwen/Qwen3.8-Max-0902"
   },
   {
+   "context": 1048576,
+   "id": "Qwen/Qwen4-35B-A3B-TEE"
+  },
+  {
    "context": 1000000,
    "id": "Qwen/Qwen4-Max"
   },
@@ -67,8 +71,8 @@
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   {
-   "context": 1048576,
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE"
+   "context": 262144,
+   "id": "google/gemma-4-26B-A4B-it-TEE"
   },
   {
    "context": 131072,
@@ -89,6 +93,10 @@
   {
    "context": 262144,
    "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE"
+  },
+  {
+   "context": 262144,
+   "id": "thinkingmachines/Inkling-2-Mini-TEE"
   },
   {
    "context": 202752,

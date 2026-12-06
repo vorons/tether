@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "nano-gpt",
  "models": [
   {
@@ -493,6 +493,10 @@
   {
    "context": 1048576,
    "id": "astorias/kimi-k3.1-pro-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr"
   },
   {
    "context": 1000000,
@@ -1016,14 +1020,6 @@
   },
   {
    "context": 262144,
-   "id": "inclusionai/ling-3.0-tiny"
-  },
-  {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-tiny:thinking"
-  },
-  {
-   "context": 262144,
    "id": "inclusionai/ling-3.1-flash"
   },
   {
@@ -1327,11 +1323,11 @@
    "id": "moonshotai/kimi-k2.5:thinking"
   },
   {
-   "context": 262144,
+   "context": 256000,
    "id": "moonshotai/kimi-k2.6"
   },
   {
-   "context": 262144,
+   "context": 256000,
    "id": "moonshotai/kimi-k2.6:thinking"
   },
   {
@@ -1649,6 +1645,10 @@
   {
    "context": 200000,
    "id": "openai/o3"
+  },
+  {
+   "context": 1048064,
+   "id": "orca/orcacyber-ergo-1.0"
   },
   {
    "context": 1048064,

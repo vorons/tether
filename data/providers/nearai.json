@@ -1,5 +1,5 @@
 {
- "generated_at": 1796476703,
+ "generated_at": 1796563676,
  "id": "nearai",
  "models": [
   {
@@ -115,6 +115,14 @@
    "id": "google/gemini-4-carbon"
   },
   {
+   "context": 1048576,
+   "id": "google/gemini-4-hydrogen"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-neon"
+  },
+  {
    "context": 262144,
    "id": "moonshotai/kimi-k2.6"
   },
@@ -177,6 +185,10 @@
   {
    "context": 1050000,
    "id": "openai/gpt-5.6-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-5.6-terra"
   },
   {
    "context": 1050000,
