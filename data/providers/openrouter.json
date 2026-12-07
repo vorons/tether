@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "openrouter",
  "models": [
   {
@@ -116,7 +116,7 @@
   },
   {
    "context": 1024000,
-   "id": "baidu/ernie-5.5-flash-preview:free"
+   "id": "baidu/ernie-5.5-flash-preview"
   },
   {
    "context": 1024000,

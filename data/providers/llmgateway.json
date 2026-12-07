@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "llmgateway",
  "models": [
   {
@@ -839,7 +839,7 @@
    "id": "qwen35-397b-a17b"
   },
   {
-   "context": 991808,
+   "context": 1048576,
    "id": "qwen4-35b-a3b"
   },
   {

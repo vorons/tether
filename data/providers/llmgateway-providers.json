@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -709,6 +709,10 @@
   {
    "context": 262000,
    "id": "consensusprotocol/qwen3.8-27b"
+  },
+  {
+   "context": 1048576,
+   "id": "consensusprotocol/qwen4-35b-a3b"
   },
   {
    "context": 160000,

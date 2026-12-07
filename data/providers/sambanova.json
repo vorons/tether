@@ -1,9 +1,9 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "sambanova",
  "models": [
   {
-   "context": 131072,
+   "context": 1048576,
    "id": "GLM-5.3"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "crossmodel",
  "models": [
   {
@@ -121,6 +121,10 @@
   {
    "context": 1024000,
    "id": "minimax/minimax-m3"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax/minimax-m4"
   },
   {
    "context": 262000,
@@ -305,6 +309,10 @@
   {
    "context": 1000000,
    "id": "z-ai/glm-5.3-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "z-ai/glm-5.4"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "opencode",
  "models": [
   {
@@ -113,6 +113,10 @@
   {
    "context": 200000,
    "id": "deepseek-v4.1-flash-free"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-ultra-fast"
   },
   {
    "context": 1048576,

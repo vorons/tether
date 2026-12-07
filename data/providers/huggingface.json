@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "huggingface",
  "models": [
   {
@@ -21,6 +21,10 @@
   {
    "context": 128000,
    "id": "LiquidAI/LFM2.5-24B-A2B"
+  },
+  {
+   "context": 262144,
+   "id": "LiquidAI/LFM3-1.7B"
   },
   {
    "context": 65536,
@@ -189,6 +193,10 @@
   {
    "context": 163840,
    "id": "deepseek-ai/DeepSeek-V3"
+  },
+  {
+   "context": 131072,
+   "id": "deepseek-ai/DeepSeek-V3-0324"
   },
   {
    "context": 163840,

@@ -1,14 +1,10 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "chutes",
  "models": [
   {
    "context": 1048576,
    "id": "Amazon-FMR/Ergo-TEE"
-  },
-  {
-   "context": 262144,
-   "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE"
   },
   {
    "context": 262144,

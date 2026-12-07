@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -5732,10 +5732,6 @@
     },
     {
      "context": 262144,
-     "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE"
-    },
-    {
-     "context": 262144,
      "id": "Qwen/Qwen3.5-27B-TEE"
     },
     {
@@ -8061,7 +8057,7 @@
     "CROSSMODEL_API_KEY"
    ],
    "base_url": "https://api.crossmodel.ai/v1",
-   "model": "gemini/gemini-4-neon",
+   "model": "minimax/minimax-m4",
    "models": [
     {
      "context": 1000000,
@@ -8182,6 +8178,10 @@
     {
      "context": 1024000,
      "id": "minimax/minimax-m3"
+    },
+    {
+     "context": 1000000,
+     "id": "minimax/minimax-m4"
     },
     {
      "context": 262000,
@@ -8366,6 +8366,10 @@
     {
      "context": 1000000,
      "id": "z-ai/glm-5.3-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "z-ai/glm-5.4"
     }
    ],
    "wire": "openai"
@@ -13847,6 +13851,10 @@
      "id": "LiquidAI/LFM2.5-24B-A2B"
     },
     {
+     "context": 262144,
+     "id": "LiquidAI/LFM3-1.7B"
+    },
+    {
      "context": 65536,
      "id": "MiniMaxAI/MiniMax-M2.5"
     },
@@ -14013,6 +14021,10 @@
     {
      "context": 163840,
      "id": "deepseek-ai/DeepSeek-V3"
+    },
+    {
+     "context": 131072,
+     "id": "deepseek-ai/DeepSeek-V3-0324"
     },
     {
      "context": 163840,
@@ -16163,7 +16175,7 @@
     },
     {
      "context": 1024000,
-     "id": "baidu/ernie-5.5-flash-preview:free"
+     "id": "baidu/ernie-5.5-flash-preview"
     },
     {
      "context": 1024000,
@@ -19218,7 +19230,7 @@
      "id": "qwen35-397b-a17b"
     },
     {
-     "context": 991808,
+     "context": 1048576,
      "id": "qwen4-35b-a3b"
     },
     {
@@ -19982,6 +19994,10 @@
     {
      "context": 262000,
      "id": "consensusprotocol/qwen3.8-27b"
+    },
+    {
+     "context": 1048576,
+     "id": "consensusprotocol/qwen4-35b-a3b"
     },
     {
      "context": 160000,
@@ -22899,7 +22915,7 @@
     "NANO_GPT_API_KEY"
    ],
    "base_url": "https://nano-gpt.com/api/v1",
-   "model": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+   "model": "routerhub/qwen4-uncensored-roleplay",
    "models": [
     {
      "context": 32768,
@@ -23170,6 +23186,10 @@
      "id": "TEE/qwen3.8-27b-uncensored-fp8"
     },
     {
+     "context": 1048576,
+     "id": "TEE/qwen4-35b-a3b-uncensored"
+    },
+    {
      "context": 65536,
      "id": "TheDrummer/artemis-31b-v1.2"
     },
@@ -23228,6 +23248,10 @@
     {
      "context": 1048576,
      "id": "aleph-alpha/kolibri-1"
+    },
+    {
+     "context": 995904,
+     "id": "alibaba/qwen-flash"
     },
     {
      "context": 1000000,
@@ -23380,14 +23404,6 @@
     {
      "context": 1000000,
      "id": "anthropic/claude-sonnet-latest"
-    },
-    {
-     "context": 131072,
-     "id": "arnict/sillying-beta"
-    },
-    {
-     "context": 131072,
-     "id": "arnict/sillying-beta:thinking"
     },
     {
      "context": 1048576,
@@ -23840,6 +23856,10 @@
     {
      "context": 1048576,
      "id": "heabsy/qwen3.8-27b-uncensored-fast"
+    },
+    {
+     "context": 1048576,
+     "id": "heabsy/qwen4-35b-a3b-unc-fast"
     },
     {
      "context": 262144,
@@ -24814,11 +24834,11 @@
      "id": "qwen/qwen3.6-27b:thinking"
     },
     {
-     "context": 1048576,
+     "context": 262144,
      "id": "qwen/qwen3.6-35b-a3b"
     },
     {
-     "context": 1048576,
+     "context": 262144,
      "id": "qwen/qwen3.6-35b-a3b:thinking"
     },
     {
@@ -24986,6 +25006,22 @@
      "id": "ricursiveai/ripple-65b-preview"
     },
     {
+     "context": 262144,
+     "id": "routerhub/gemma-4-26b-uncensored"
+    },
+    {
+     "context": 524288,
+     "id": "routerhub/glm-5.3-flash-uncensored-roleplay"
+    },
+    {
+     "context": 1000000,
+     "id": "routerhub/qwen4-abliterated"
+    },
+    {
+     "context": 1000000,
+     "id": "routerhub/qwen4-uncensored-roleplay"
+    },
+    {
      "context": 1000000,
      "id": "sakana/fugu-max"
     },
@@ -25000,6 +25036,10 @@
     {
      "context": 131072,
      "id": "sarvam-105b"
+    },
+    {
+     "context": 1000000,
+     "id": "scaledown/toolcall"
     },
     {
      "context": 128000,
@@ -25056,10 +25096,6 @@
     {
      "context": 1048576,
      "id": "tencent/hy4-flash"
-    },
-    {
-     "context": 1048576,
-     "id": "tencent/hy4-preview"
     },
     {
      "context": 524288,
@@ -27609,6 +27645,10 @@
      "id": "deepseek-v4.1-flash-free"
     },
     {
+     "context": 1000000,
+     "id": "deepseek-v4.1-flash-ultra-fast"
+    },
+    {
      "context": 1048576,
      "id": "exo-free"
     },
@@ -28436,7 +28476,7 @@
     },
     {
      "context": 1024000,
-     "id": "baidu/ernie-5.5-flash-preview:free"
+     "id": "baidu/ernie-5.5-flash-preview"
     },
     {
      "context": 1024000,
@@ -33721,7 +33761,7 @@
    "model": "MiniMax-M3.1-Flash",
    "models": [
     {
-     "context": 131072,
+     "context": 1048576,
      "id": "GLM-5.3"
     },
     {

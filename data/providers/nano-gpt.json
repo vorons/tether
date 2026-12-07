@@ -1,5 +1,5 @@
 {
- "generated_at": 1796563676,
+ "generated_at": 1796656626,
  "id": "nano-gpt",
  "models": [
   {
@@ -271,6 +271,10 @@
    "id": "TEE/qwen3.8-27b-uncensored-fp8"
   },
   {
+   "context": 1048576,
+   "id": "TEE/qwen4-35b-a3b-uncensored"
+  },
+  {
    "context": 65536,
    "id": "TheDrummer/artemis-31b-v1.2"
   },
@@ -329,6 +333,10 @@
   {
    "context": 1048576,
    "id": "aleph-alpha/kolibri-1"
+  },
+  {
+   "context": 995904,
+   "id": "alibaba/qwen-flash"
   },
   {
    "context": 1000000,
@@ -481,14 +489,6 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-latest"
-  },
-  {
-   "context": 131072,
-   "id": "arnict/sillying-beta"
-  },
-  {
-   "context": 131072,
-   "id": "arnict/sillying-beta:thinking"
   },
   {
    "context": 1048576,
@@ -941,6 +941,10 @@
   {
    "context": 1048576,
    "id": "heabsy/qwen3.8-27b-uncensored-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "heabsy/qwen4-35b-a3b-unc-fast"
   },
   {
    "context": 262144,
@@ -1915,11 +1919,11 @@
    "id": "qwen/qwen3.6-27b:thinking"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "qwen/qwen3.6-35b-a3b"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "qwen/qwen3.6-35b-a3b:thinking"
   },
   {
@@ -2087,6 +2091,22 @@
    "id": "ricursiveai/ripple-65b-preview"
   },
   {
+   "context": 262144,
+   "id": "routerhub/gemma-4-26b-uncensored"
+  },
+  {
+   "context": 524288,
+   "id": "routerhub/glm-5.3-flash-uncensored-roleplay"
+  },
+  {
+   "context": 1000000,
+   "id": "routerhub/qwen4-abliterated"
+  },
+  {
+   "context": 1000000,
+   "id": "routerhub/qwen4-uncensored-roleplay"
+  },
+  {
    "context": 1000000,
    "id": "sakana/fugu-max"
   },
@@ -2101,6 +2121,10 @@
   {
    "context": 131072,
    "id": "sarvam-105b"
+  },
+  {
+   "context": 1000000,
+   "id": "scaledown/toolcall"
   },
   {
    "context": 128000,
@@ -2157,10 +2181,6 @@
   {
    "context": 1048576,
    "id": "tencent/hy4-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "tencent/hy4-preview"
   },
   {
    "context": 524288,
