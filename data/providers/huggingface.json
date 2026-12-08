@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "huggingface",
  "models": [
   {
@@ -355,7 +355,7 @@
    "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
   },
   {

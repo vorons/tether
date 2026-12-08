@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "kunavo",
  "models": [
   {
@@ -65,6 +65,22 @@
   {
    "context": 1050000,
    "id": "gpt-5-6-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-1-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-1-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-2-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-2-sol"
   },
   {
    "context": 1050000,

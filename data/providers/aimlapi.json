@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "aimlapi",
  "models": [
   {
@@ -49,10 +49,6 @@
   {
    "context": 300000,
    "id": "amazon/nova-pro-v1"
-  },
-  {
-   "context": 32000,
-   "id": "anthracite-org/magnum-v4-72b"
   },
   {
    "context": 1000000,
@@ -311,10 +307,6 @@
    "id": "mistralai/mistral-small-3.2-24b-instruct"
   },
   {
-   "context": 65536,
-   "id": "mistralai/mixtral-8x22b-instruct"
-  },
-  {
    "context": 32000,
    "id": "mistralai/voxtral-small-24b-2507"
   },
@@ -565,10 +557,6 @@
   {
    "context": 262144,
    "id": "unbiased/pareto"
-  },
-  {
-   "context": 6144,
-   "id": "undi95/remm-slerp-l2-13b"
   },
   {
    "context": 524288,

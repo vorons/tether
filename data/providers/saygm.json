@@ -1,0 +1,223 @@
+{
+ "generated_at": 1796743739,
+ "id": "saygm",
+ "models": [
+  {
+   "context": 1000000,
+   "id": "claude-fable-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-fable-5-1"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-fable-5-2"
+  },
+  {
+   "context": 200000,
+   "id": "claude-haiku-4-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-haiku-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-opus-4-7"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-opus-4-8"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-opus-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-opus-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-4-6"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5-5"
+  },
+  {
+   "context": 131072,
+   "id": "deepseek-v3.2-tee"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4-flash-0731"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4-flash-0731-tee"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 131072,
+   "id": "gemini-3.1-flash-image"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-3.1-flash-lite"
+  },
+  {
+   "context": 65536,
+   "id": "gemini-3.1-flash-lite-image"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-3.1-pro-preview"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-3.5-flash-lite"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-3.6-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-3.8-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-argon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-carbon"
+  },
+  {
+   "context": 131072,
+   "id": "gemma-4-31b-turbo-tee"
+  },
+  {
+   "context": 202752,
+   "id": "glm-5.1-tee"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.2"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.2-tee"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.3"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.3-flash"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.4"
+  },
+  {
+   "context": 400000,
+   "id": "gpt-5.4-mini"
+  },
+  {
+   "context": 400000,
+   "id": "gpt-5.4-nano"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.5"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.5-pro"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.6-luna"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.6-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.6-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-luna"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.1-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.1-terra"
+  },
+  {
+   "context": 131072,
+   "id": "gpt-oss-20b"
+  },
+  {
+   "context": 262144,
+   "id": "kimi-k2.6-tee"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3-tee"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro"
+  },
+  {
+   "context": 200000,
+   "id": "o3"
+  },
+  {
+   "context": 262144,
+   "id": "qwen3.6-27b-tee"
+  },
+  {
+   "context": 262144,
+   "id": "qwen3.6-35b-a3b"
+  },
+  {
+   "context": 262144,
+   "id": "qwen3.8-27b"
+  }
+ ],
+ "schema": 1
+}

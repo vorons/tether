@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "ofox",
  "models": [
   {
@@ -171,6 +171,10 @@
    "id": "minimax/minimax-m3"
   },
   {
+   "context": 1000000,
+   "id": "minimax/minimax-m4"
+  },
+  {
    "context": 262144,
    "id": "moonshotai/kimi-k2.6"
   },
@@ -331,7 +335,7 @@
    "id": "volcengine/doubao-seed-2.0-pro"
   },
   {
-   "context": 1024000,
+   "context": 1048576,
    "id": "volcengine/doubao-seed-2.1-pro"
   },
   {
@@ -339,11 +343,11 @@
    "id": "volcengine/doubao-seed-2.1-turbo"
   },
   {
-   "context": 128000,
+   "context": 131072,
    "id": "volcengine/doubao-seed-character"
   },
   {
-   "context": 1024000,
+   "context": 1048576,
    "id": "volcengine/doubao-seed-evolving"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "volcengine-coding-plan",
  "models": [
   {
@@ -23,15 +23,15 @@
    "id": "doubao-seed-2.0-mini"
   },
   {
-   "context": 1024000,
+   "context": 1048576,
    "id": "doubao-seed-2.1-lite"
   },
   {
-   "context": 1024000,
+   "context": 1048576,
    "id": "doubao-seed-2.1-pro"
   },
   {
-   "context": 1024000,
+   "context": 1048576,
    "id": "doubao-seed-evolving"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "lithosai",
  "models": [
   {
@@ -13,6 +13,18 @@
   {
    "context": 1048576,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-ultra"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.3"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.3-Flash"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.3-Flash-ultra"
   }
  ],
  "schema": 1

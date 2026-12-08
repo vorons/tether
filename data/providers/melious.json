@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "melious",
  "models": [
   {
@@ -29,10 +29,6 @@
   {
    "context": 262144,
    "id": "kimi-k2.7-code"
-  },
-  {
-   "context": 1000000,
-   "id": "kimi-k3"
   }
  ],
  "schema": 1

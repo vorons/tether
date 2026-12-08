@@ -1,7 +1,11 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "opencode",
  "models": [
+  {
+   "context": 1048576,
+   "id": "amazon-ergo-1.0"
+  },
   {
    "context": 1048576,
    "id": "beam-free"

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "alibaba-cn",
  "models": [
   {
@@ -183,6 +183,14 @@
    "id": "qwen3.5-flash"
   },
   {
+   "context": 262144,
+   "id": "qwen3.5-omni-flash"
+  },
+  {
+   "context": 262144,
+   "id": "qwen3.5-omni-plus"
+  },
+  {
    "context": 1000000,
    "id": "qwen3.5-plus"
   },
@@ -261,6 +269,18 @@
   {
    "context": 8192,
    "id": "tongyi-intent-detect-v3"
+  },
+  {
+   "context": 1048576,
+   "id": "vanchin/deepseek-v4-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "vanchin/deepseek-v4-pro-0813"
+  },
+  {
+   "context": 1048576,
+   "id": "vanchin/deepseek-v4.1-flash"
   },
   {
    "context": 1048576,

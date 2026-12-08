@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "openrouter",
  "models": [
   {
@@ -31,6 +31,10 @@
    "id": "amazon/ergo-1.0"
   },
   {
+   "context": 1048576,
+   "id": "amazon/ergo-1.0:tee"
+  },
+  {
    "context": 1000000,
    "id": "amazon/nova-2-lite-v1"
   },
@@ -41,10 +45,6 @@
   {
    "context": 128000,
    "id": "amazon/nova-micro-v1"
-  },
-  {
-   "context": 1000000,
-   "id": "amazon/nova-premier-v1"
   },
   {
    "context": 300000,
@@ -356,11 +356,19 @@
   },
   {
    "context": 262144,
+   "id": "google/gemma-4-26b-a4b-it:tee"
+  },
+  {
+   "context": 262144,
    "id": "google/gemma-4-31b-it"
   },
   {
    "context": 262144,
    "id": "google/gemma-4-31b-it:free"
+  },
+  {
+   "context": 131072,
+   "id": "google/gemma-4-31b-it:tee"
   },
   {
    "context": 1048576,
@@ -393,6 +401,10 @@
   {
    "context": 262144,
    "id": "inclusionai/ling-3.2-air"
+  },
+  {
+   "context": 262144,
+   "id": "inclusionai/ling-3.2-flash"
   },
   {
    "context": 131072,
@@ -555,7 +567,7 @@
    "id": "mistralai/mistral-small-3.1-24b-instruct"
   },
   {
-   "context": 256000,
+   "context": 131072,
    "id": "mistralai/mistral-small-3.2-24b-instruct"
   },
   {
@@ -623,7 +635,7 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "nvidia/nemotron-3.5-lightning"
   },
   {
@@ -1083,6 +1095,10 @@
    "id": "qwen/qwen4-35b-a3b"
   },
   {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b:tee"
+  },
+  {
    "context": 1000000,
    "id": "qwen/qwen4-max"
   },
@@ -1211,6 +1227,10 @@
    "id": "thinkingmachines/inkling-2-mini"
   },
   {
+   "context": 262144,
+   "id": "thinkingmachines/inkling-2-mini:tee"
+  },
+  {
    "context": 1048576,
    "id": "thinkingmachines/inkling-2-small"
   },
@@ -1317,6 +1337,10 @@
   {
    "context": 204800,
    "id": "z-ai/glm-5.1"
+  },
+  {
+   "context": 202752,
+   "id": "z-ai/glm-5.1:tee"
   },
   {
    "context": 1048576,

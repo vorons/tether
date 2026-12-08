@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "greenpt",
  "models": [
   {
@@ -127,15 +127,23 @@
    "id": "kimi-k3"
   },
   {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro"
+  },
+  {
    "context": 100000,
    "id": "llama-3.3-70b-instruct"
   },
   {
-   "context": 204800,
+   "context": 1048576,
    "id": "minimax-m2.5"
   },
   {
-   "context": 262144,
+   "context": 1048576,
+   "id": "minimax-m3"
+  },
+  {
+   "context": 180000,
    "id": "mistral-medium-3.5-128b"
   },
   {

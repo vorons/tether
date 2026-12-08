@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "nano-gpt",
  "models": [
   {
@@ -229,10 +229,6 @@
   {
    "context": 131072,
    "id": "TEE/gpt-oss-120b"
-  },
-  {
-   "context": 262144,
-   "id": "TEE/inkling-2-mini-uncensored"
   },
   {
    "context": 524288,
@@ -1029,6 +1025,10 @@
   {
    "context": 262144,
    "id": "inclusionai/ling-3.2-air"
+  },
+  {
+   "context": 1048576,
+   "id": "inclusionai/ling-3.2-flash"
   },
   {
    "context": 131072,

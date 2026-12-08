@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "deepinfra",
  "models": [
   {
@@ -201,6 +201,10 @@
   {
    "context": 131072,
    "id": "inclusionAI/Ling-3.0-flash-VL"
+  },
+  {
+   "context": 262144,
+   "id": "inclusionAI/Ling-3.2-flash"
   },
   {
    "context": 131072,

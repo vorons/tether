@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "orcarouter",
  "models": [
   {
@@ -237,6 +237,10 @@
   {
    "context": 1000000,
    "id": "minimax/minimax-m3.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax/minimax-m4"
   },
   {
    "context": 16385,

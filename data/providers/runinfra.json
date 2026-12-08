@@ -1,22 +1,10 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "runinfra",
  "models": [
   {
    "context": 262144,
-   "id": "Inferact/Qwen3.8-2.4T-A95B-NVFP4"
-  },
-  {
-   "context": 262144,
    "id": "Qwen/Qwen3.8-27B"
-  },
-  {
-   "context": 1048576,
-   "id": "deepseek-ai/DeepSeek-V4-Flash-0731"
-  },
-  {
-   "context": 1048576,
-   "id": "deepseek-ai/DeepSeek-V4-Pro-0813"
   },
   {
    "context": 262144,
@@ -25,10 +13,6 @@
   {
    "context": 262144,
    "id": "ornith-ai/Ornith-1.5-35B-A3B"
-  },
-  {
-   "context": 1048576,
-   "id": "stepfun-ai/Step-5-Preview"
   },
   {
    "context": 1048576,

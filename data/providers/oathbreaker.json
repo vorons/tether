@@ -1,13 +1,13 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "oathbreaker",
  "models": [
   {
-   "context": 32768,
+   "context": 65536,
    "id": "oathbreaker-deepseek-v4.1-flash"
   },
   {
-   "context": 32768,
+   "context": 65536,
    "id": "oathbreaker-deepseek-v4.1-flash-fast"
   },
   {
@@ -19,7 +19,7 @@
    "id": "oathbreaker-glm-5.3-flash"
   },
   {
-   "context": 32768,
+   "context": 524288,
    "id": "oathbreaker-kimi-k3.1-pro"
   }
  ],

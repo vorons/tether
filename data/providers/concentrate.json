@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "concentrate",
  "models": [
   {
@@ -117,6 +117,10 @@
   {
    "context": 1000000,
    "id": "deepseek-v4-pro-0813"
+  },
+  {
+   "context": 1048568,
+   "id": "ergo-1.0"
   },
   {
    "context": 1048576,
@@ -347,10 +351,6 @@
    "id": "ibm-granite-micro"
   },
   {
-   "context": 1048576,
-   "id": "inkling"
-  },
-  {
    "context": 262144,
    "id": "kimi-k2-5"
   },
@@ -377,6 +377,10 @@
   {
    "context": 262144,
    "id": "ling-3.1-flash"
+  },
+  {
+   "context": 262144,
+   "id": "ling-3.2-flash"
   },
   {
    "context": 1000000,
@@ -629,6 +633,10 @@
   {
    "context": 1000000,
    "id": "qwen3.8-omni-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b"
   },
   {
    "context": 1000000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796656626,
+ "generated_at": 1796743739,
  "id": "novita-ai",
  "models": [
   {
@@ -224,11 +224,19 @@
   },
   {
    "context": 1000000,
+   "id": "qwen/qwen4-35b-a3b"
+  },
+  {
+   "context": 1000000,
    "id": "qwen/qwen4-max"
   },
   {
    "context": 262144,
    "id": "stepfun/step-3.7-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "stepfun/step-5"
   },
   {
    "context": 1000000,
