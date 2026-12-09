@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "openrouter",
  "models": [
   {
@@ -324,6 +324,10 @@
   },
   {
    "context": 131072,
+   "id": "google/gemini-nano-banana-3"
+  },
+  {
+   "context": 131072,
    "id": "google/gemini-omni-1.1-flash"
   },
   {
@@ -465,6 +469,10 @@
   {
    "context": 1048576,
    "id": "meta/muse-ember"
+  },
+  {
+   "context": 1048576,
+   "id": "meta/muse-ember-1.1:free"
   },
   {
    "context": 131072,
@@ -1016,6 +1024,10 @@
   },
   {
    "context": 262144,
+   "id": "qwen/qwen3.5-27b:tee"
+  },
+  {
+   "context": 262144,
    "id": "qwen/qwen3.5-35b-a3b"
   },
   {
@@ -1041,6 +1053,10 @@
   {
    "context": 262144,
    "id": "qwen/qwen3.6-27b"
+  },
+  {
+   "context": 262144,
+   "id": "qwen/qwen3.6-27b:tee"
   },
   {
    "context": 262144,
@@ -1073,6 +1089,10 @@
   {
    "context": 1024000,
    "id": "qwen/qwen3.8-27b"
+  },
+  {
+   "context": 262144,
+   "id": "qwen/qwen3.8-27b:tee"
   },
   {
    "context": 1000000,
@@ -1167,10 +1187,6 @@
    "id": "scaledown/toolcall:free"
   },
   {
-   "context": 1048576,
-   "id": "stealth/tinsel-alpha"
-  },
-  {
    "context": 256000,
    "id": "stepfun/step-3.7-flash"
   },
@@ -1201,10 +1217,6 @@
   {
    "context": 1048576,
    "id": "tencent/hy4-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "tencent/hy4-preview"
   },
   {
    "context": 131072,

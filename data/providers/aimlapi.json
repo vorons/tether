@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "aimlapi",
  "models": [
   {
@@ -285,10 +285,6 @@
   {
    "context": 128000,
    "id": "mistralai/mistral-nemo"
-  },
-  {
-   "context": 32768,
-   "id": "mistralai/mistral-saba"
   },
   {
    "context": 32768,

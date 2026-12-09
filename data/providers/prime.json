@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "prime",
  "models": [
   {
@@ -119,16 +119,8 @@
    "id": "mistralai/mistral-large-2512"
   },
   {
-   "context": 131072,
-   "id": "mistralai/mistral-nemo"
-  },
-  {
    "context": 262144,
    "id": "mistralai/mistral-small-2603"
-  },
-  {
-   "context": 65536,
-   "id": "mistralai/mixtral-8x22b-instruct"
   },
   {
    "context": 1048576,

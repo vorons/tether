@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "alibaba-token-plan-cn",
  "models": [
   {
@@ -69,6 +69,10 @@
   {
    "context": 262144,
    "id": "kimi-k2.7-code"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro"
   },
   {
    "context": 8192,

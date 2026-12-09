@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "llmgateway",
  "models": [
   {
@@ -300,6 +300,10 @@
   },
   {
    "context": 1048576,
+   "id": "glm-5.3-flash-cybersecurity"
+  },
+  {
+   "context": 1048576,
    "id": "glm-5.3-flashx"
   },
   {
@@ -523,7 +527,7 @@
    "id": "hy4-flash"
   },
   {
-   "context": 1048576,
+   "context": 1000000,
    "id": "hy4-preview"
   },
   {
@@ -569,6 +573,10 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro-cyber"
   },
   {
    "context": 1048576,
@@ -663,7 +671,7 @@
    "id": "mistral-large-4"
   },
   {
-   "context": 128000,
+   "context": 1000000,
    "id": "mistral-large-latest"
   },
   {
@@ -735,7 +743,7 @@
    "id": "qwen-max"
   },
   {
-   "context": 131072,
+   "context": 1000000,
    "id": "qwen-plus"
   },
   {

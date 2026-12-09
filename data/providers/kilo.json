@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "kilo",
  "models": [
   {
@@ -404,6 +404,10 @@
   },
   {
    "context": 131072,
+   "id": "google/gemini-nano-banana-3"
+  },
+  {
+   "context": 131072,
    "id": "google/gemini-omni-1.1-flash"
   },
   {
@@ -591,6 +595,14 @@
    "id": "meta/muse-ember"
   },
   {
+   "context": 1048576,
+   "id": "meta/muse-ember-1.1"
+  },
+  {
+   "context": 1048576,
+   "id": "meta/muse-ember-1.1:free"
+  },
+  {
    "context": 131072,
    "id": "meta/muse-glimmer-30b"
   },
@@ -759,7 +771,7 @@
    "id": "moonshotai/kimi-k3-fast"
   },
   {
-   "context": 1048576,
+   "context": 770000,
    "id": "moonshotai/kimi-k3.1-pro"
   },
   {
@@ -1263,7 +1275,7 @@
    "id": "qwen/qwen3-14b"
   },
   {
-   "context": 131072,
+   "context": 262144,
    "id": "qwen/qwen3-235b-a22b-2507"
   },
   {
@@ -1320,6 +1332,10 @@
   },
   {
    "context": 262144,
+   "id": "qwen/qwen3.5-27b:tee"
+  },
+  {
+   "context": 262144,
    "id": "qwen/qwen3.5-35b-a3b"
   },
   {
@@ -1356,6 +1372,10 @@
   },
   {
    "context": 262144,
+   "id": "qwen/qwen3.6-27b:tee"
+  },
+  {
+   "context": 262144,
    "id": "qwen/qwen3.6-35b-a3b"
   },
   {
@@ -1385,6 +1405,10 @@
   {
    "context": 262144,
    "id": "qwen/qwen3.8-27b"
+  },
+  {
+   "context": 262144,
+   "id": "qwen/qwen3.8-27b:tee"
   },
   {
    "context": 1000000,
@@ -1507,10 +1531,6 @@
    "id": "stealth/glyph-cluster"
   },
   {
-   "context": 1048576,
-   "id": "stealth/tinsel-alpha"
-  },
-  {
    "context": 256000,
    "id": "stepfun/step-3.7-flash"
   },
@@ -1563,7 +1583,7 @@
    "id": "tencent/hy4-flash"
   },
   {
-   "context": 1048576,
+   "context": 1024000,
    "id": "tencent/hy4-preview"
   },
   {

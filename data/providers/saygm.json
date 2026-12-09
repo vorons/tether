@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "saygm",
  "models": [
   {
@@ -71,6 +71,14 @@
    "id": "deepseek-v4.1-flash-1017"
   },
   {
+   "context": 1048576,
+   "id": "ergo-1.0"
+  },
+  {
+   "context": 65536,
+   "id": "gemini-3-pro-image"
+  },
+  {
    "context": 131072,
    "id": "gemini-3.1-flash-image"
   },
@@ -107,6 +115,18 @@
    "id": "gemini-4-carbon"
   },
   {
+   "context": 1048576,
+   "id": "gemini-4-hydrogen"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-neon"
+  },
+  {
+   "context": 131072,
+   "id": "gemini-nano-banana-2.1"
+  },
+  {
    "context": 131072,
    "id": "gemma-4-31b-turbo-tee"
   },
@@ -129,6 +149,10 @@
   {
    "context": 1000000,
    "id": "glm-5.3-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.3-flash-tee"
   },
   {
    "context": 1050000,
@@ -183,6 +207,14 @@
    "id": "gpt-6.1-terra"
   },
   {
+   "context": 1050000,
+   "id": "gpt-6.2-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.2-sol"
+  },
+  {
    "context": 131072,
    "id": "gpt-oss-20b"
   },
@@ -217,6 +249,10 @@
   {
    "context": 262144,
    "id": "qwen3.8-27b"
+  },
+  {
+   "context": 262144,
+   "id": "qwen3.8-27b-tee"
   }
  ],
  "schema": 1

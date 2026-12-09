@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "empiriolabs",
  "models": [
   {
@@ -121,6 +121,10 @@
   {
    "context": 262144,
    "id": "mistral-small-4"
+  },
+  {
+   "context": 1048576,
+   "id": "muse-ember-1-1"
   },
   {
    "context": 131072,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "alibaba-cn",
  "models": [
   {
@@ -77,6 +77,10 @@
   {
    "context": 1000000,
    "id": "glm-5.3-prime"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.4"
   },
   {
    "context": 262144,

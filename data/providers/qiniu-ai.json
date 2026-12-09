@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "qiniu-ai",
  "models": [
   {
@@ -47,15 +47,15 @@
    "id": "doubao-seed-2.0-code"
   },
   {
-   "context": 256000,
+   "context": 262144,
    "id": "doubao-seed-2.0-lite"
   },
   {
-   "context": 256000,
+   "context": 262144,
    "id": "doubao-seed-2.0-mini"
   },
   {
-   "context": 256000,
+   "context": 262144,
    "id": "doubao-seed-2.0-pro"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -71,7 +71,7 @@
    "id": "alibaba/qwen-max"
   },
   {
-   "context": 131072,
+   "context": 1000000,
    "id": "alibaba/qwen-plus"
   },
   {
@@ -692,6 +692,10 @@
   },
   {
    "context": 1048576,
+   "id": "consensusprotocol/deepseek-v4.1-flash"
+  },
+  {
+   "context": 1048576,
    "id": "consensusprotocol/deepseek-v4.1-flash-uncensored"
   },
   {
@@ -701,6 +705,10 @@
   {
    "context": 1048576,
    "id": "consensusprotocol/glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "consensusprotocol/glm-5.3-flash-cybersecurity"
   },
   {
    "context": 128000,
@@ -765,10 +773,6 @@
   {
    "context": 1048576,
    "id": "deepinfra/hy4-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "deepinfra/hy4-preview"
   },
   {
    "context": 1048576,
@@ -936,6 +940,10 @@
   },
   {
    "context": 1048576,
+   "id": "flexai/qwen4-35b-a3b"
+  },
+  {
+   "context": 1048576,
    "id": "google-ai-studio/gemini-3-flash-preview"
   },
   {
@@ -1099,6 +1107,10 @@
    "id": "inference.net/kimi-k3.1-pro"
   },
   {
+   "context": 1048576,
+   "id": "inference.net/kimi-k3.1-pro-cyber"
+  },
+  {
    "context": 1000000,
    "id": "inference.net/minimax-m3.1-flash"
   },
@@ -1163,7 +1175,7 @@
    "id": "minimax/minimax-m2.7-highspeed"
   },
   {
-   "context": 512000,
+   "context": 1000000,
    "id": "minimax/minimax-m3"
   },
   {
@@ -1215,7 +1227,7 @@
    "id": "mistral/mistral-large-4"
   },
   {
-   "context": 128000,
+   "context": 1000000,
    "id": "mistral/mistral-large-latest"
   },
   {
@@ -1852,10 +1864,6 @@
   },
   {
    "context": 1048576,
-   "id": "together-ai/deepseek-v4-pro"
-  },
-  {
-   "context": 1048576,
    "id": "together-ai/deepseek-v4.1-flash"
   },
   {
@@ -1877,10 +1885,6 @@
   {
    "context": 1048576,
    "id": "together-ai/glm-5.3-flash"
-  },
-  {
-   "context": 131072,
-   "id": "together-ai/gpt-oss-120b"
   },
   {
    "context": 1048576,

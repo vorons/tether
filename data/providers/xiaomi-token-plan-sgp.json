@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "xiaomi-token-plan-sgp",
  "models": [
   {
@@ -9,6 +9,10 @@
   {
    "context": 1048576,
    "id": "mimo-v2.6-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "mimo-v2.6-pro-ultraspeed"
   }
  ],
  "schema": 1

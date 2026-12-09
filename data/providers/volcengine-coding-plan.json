@@ -1,25 +1,25 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "volcengine-coding-plan",
  "models": [
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "deepseek-v4-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "deepseek-v4-pro"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "deepseek-v4.1-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "deepseek-v4.1-flash-economy"
   },
   {
-   "context": 256000,
+   "context": 262144,
    "id": "doubao-seed-2.0-mini"
   },
   {
@@ -39,11 +39,11 @@
    "id": "glm-5.3"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "glm-5.3-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "glm-5.4"
   },
   {

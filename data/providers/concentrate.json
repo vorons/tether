@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "concentrate",
  "models": [
   {
@@ -351,6 +351,14 @@
    "id": "ibm-granite-micro"
   },
   {
+   "context": 1048576,
+   "id": "inkling-2-mini"
+  },
+  {
+   "context": 1048576,
+   "id": "inkling-2-small"
+  },
+  {
    "context": 262144,
    "id": "kimi-k2-5"
   },
@@ -441,6 +449,10 @@
   {
    "context": 1048576,
    "id": "muse-ember"
+  },
+  {
+   "context": 1048576,
+   "id": "muse-ember-1.1"
   },
   {
    "context": 1048576,

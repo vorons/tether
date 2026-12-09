@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "cortecs",
  "models": [
   {
@@ -349,6 +349,10 @@
   {
    "context": 32000,
    "id": "mixtral-8x7B-instruct-v0.1"
+  },
+  {
+   "context": 1048576,
+   "id": "nemotron-3.5-lightning-30b-a3b"
   },
   {
    "context": 1000000,

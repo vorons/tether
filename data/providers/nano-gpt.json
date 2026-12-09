@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "nano-gpt",
  "models": [
   {
@@ -189,10 +189,6 @@
   {
    "context": 262144,
    "id": "TEE/gemma4-31b"
-  },
-  {
-   "context": 131072,
-   "id": "TEE/gemma4-31b-heretic"
   },
   {
    "context": 262144,
@@ -939,10 +935,6 @@
    "id": "heabsy/qwen3.8-27b-uncensored-fast"
   },
   {
-   "context": 1048576,
-   "id": "heabsy/qwen4-35b-a3b-unc-fast"
-  },
-  {
    "context": 262144,
    "id": "hemmingway/hemmingway-1"
   },
@@ -1089,6 +1081,10 @@
   {
    "context": 1048576,
    "id": "lyber/ling-3.1-flash-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "lyber/ling-3.2-flash-abliterated"
   },
   {
    "context": 16384,
@@ -1703,6 +1699,10 @@
    "id": "orca/orcacyber-qwen3.8-flash-next"
   },
   {
+   "context": 1048064,
+   "id": "orca/orcacyber-qwen4-35b-a3b"
+  },
+  {
    "context": 999488,
    "id": "orca/orcacyber-step-5-preview"
   },
@@ -2047,7 +2047,7 @@
    "id": "qwen/qwen3.8-omni-flash"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "qwen/qwen4-35b-a3b"
   },
   {

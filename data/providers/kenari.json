@@ -1,5 +1,5 @@
 {
- "generated_at": 1796743739,
+ "generated_at": 1796838853,
  "id": "kenari",
  "models": [
   {
@@ -265,6 +265,10 @@
   {
    "context": 1048576,
    "id": "muse-ember-1-0"
+  },
+  {
+   "context": 1048576,
+   "id": "muse-ember-1-1"
   },
   {
    "context": 1048576,
