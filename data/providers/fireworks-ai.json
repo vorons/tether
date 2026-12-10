@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "fireworks-ai",
  "models": [
   {
@@ -87,6 +87,10 @@
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex"
   },
   {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot"
+  },
+  {
    "context": 1000000,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot"
   },
@@ -99,12 +103,24 @@
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us"
   },
   {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot"
+  },
+  {
    "context": 1000000,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot"
   },
   {
    "context": 1048576,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-us"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/deepseek-v4p1-flash-us-spot"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/ember-1-spot"
   },
   {
    "context": 1048572,
@@ -116,7 +132,19 @@
   },
   {
    "context": 1048573,
+   "id": "accounts/fireworks/routers/glm-5p3-flash-flex-spot"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/routers/glm-5p3-flash-spot"
+  },
+  {
+   "context": 1048573,
    "id": "accounts/fireworks/routers/glm-5p3-flash-us"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/routers/glm-5p3-flash-us-spot"
   },
   {
    "context": 1048573,
@@ -135,6 +163,10 @@
    "id": "accounts/fireworks/routers/glm-5p3-us"
   },
   {
+   "context": 1048573,
+   "id": "accounts/fireworks/routers/glm-5p3-us-spot"
+  },
+  {
    "context": 1048572,
    "id": "accounts/fireworks/routers/glm-fast-latest"
   },
@@ -145,6 +177,14 @@
   {
    "context": 1048573,
    "id": "accounts/fireworks/routers/glm-latest"
+  },
+  {
+   "context": 524288,
+   "id": "accounts/fireworks/routers/hy4-flash-spot"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/inkling-2-mini-spot"
   },
   {
    "context": 1048576,
@@ -164,11 +204,23 @@
   },
   {
    "context": 1048576,
+   "id": "accounts/fireworks/routers/kimi-k3-us-spot"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/kimi-k3p1-pro-spot"
+  },
+  {
+   "context": 1048576,
    "id": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast"
   },
   {
    "context": 1048576,
    "id": "accounts/fireworks/routers/kimi-k3p1-pro-us"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/kimi-k3p1-pro-us-spot"
   },
   {
    "context": 1048576,
@@ -179,8 +231,24 @@
    "id": "accounts/fireworks/routers/minimax-latest"
   },
   {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/muse-spark-open-spot"
+  },
+  {
+   "context": 262144,
+   "id": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot"
+  },
+  {
+   "context": 262144,
+   "id": "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot"
+  },
+  {
    "context": 262144,
    "id": "accounts/fireworks/routers/qwen-max-latest"
+  },
+  {
+   "context": 262144,
+   "id": "accounts/fireworks/routers/qwen4-max-spot"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "kilo",
  "models": [
   {
@@ -1201,10 +1201,6 @@
   {
    "context": 1048576,
    "id": "particle-ai/particle-1"
-  },
-  {
-   "context": 1048576,
-   "id": "particle-ai/particle-1:free"
   },
   {
    "context": 1048576,

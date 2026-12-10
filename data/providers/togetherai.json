@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "togetherai",
  "models": [
   {
@@ -29,10 +29,6 @@
   {
    "context": 1000000,
    "id": "Qwen/Qwen4-Max"
-  },
-  {
-   "context": 1048576,
-   "id": "deepseek-ai/DeepSeek-V4-Pro-0813"
   },
   {
    "context": 1048576,
@@ -71,10 +67,6 @@
    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL"
   },
   {
-   "context": 131072,
-   "id": "openai/gpt-oss-120b"
-  },
-  {
    "context": 1048576,
    "id": "reflection/Beam-1.0-501B-A23B"
   },
@@ -89,10 +81,6 @@
   {
    "context": 1048576,
    "id": "tencent/Hy4"
-  },
-  {
-   "context": 524288,
-   "id": "thinkingmachines/Inkling"
   },
   {
    "context": 1048576,

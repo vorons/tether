@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "orcarouter",
  "models": [
   {
@@ -153,6 +153,10 @@
   {
    "context": 1048576,
    "id": "google/gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-hydrogen"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "alibaba-cn",
  "models": [
   {
@@ -45,6 +45,10 @@
   {
    "context": 1048576,
    "id": "antdigital/Ling-3.1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "antdigital/ling-3.2-air"
   },
   {
    "context": 1000000,

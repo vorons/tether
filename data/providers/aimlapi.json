@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "aimlapi",
  "models": [
   {
@@ -525,10 +525,6 @@
   {
    "context": 262144,
    "id": "tencent/hy3"
-  },
-  {
-   "context": 1048576,
-   "id": "tencent/hy4-preview"
   },
   {
    "context": 131072,

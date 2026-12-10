@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "kenari",
  "models": [
   {
@@ -52,31 +52,11 @@
   },
   {
    "context": 1048576,
-   "id": "gemini-3-1-flash-lite"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-3-1-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-3-6-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-3-7-flash"
-  },
-  {
-   "context": 1048576,
    "id": "gemini-3-8-flash"
   },
   {
    "context": 8192,
    "id": "gemini-3-8-flash-lite-tts"
-  },
-  {
-   "context": 1048576,
-   "id": "gemini-4-argon"
   },
   {
    "context": 1048576,
@@ -97,10 +77,6 @@
   {
    "context": 202752,
    "id": "glm-4-7-flash:free"
-  },
-  {
-   "context": 1000000,
-   "id": "glm-5-2"
   },
   {
    "context": 1000000,
@@ -207,20 +183,12 @@
    "id": "grok-imagine-image-quality"
   },
   {
-   "context": 196608,
-   "id": "hy3"
-  },
-  {
    "context": 1048576,
    "id": "hy4"
   },
   {
    "context": 1048576,
    "id": "hy4-flash"
-  },
-  {
-   "context": 262144,
-   "id": "inkling-2-mini-uncensored"
   },
   {
    "context": 262144,
@@ -241,6 +209,10 @@
   {
    "context": 131072,
    "id": "lyria-3-5"
+  },
+  {
+   "context": 1048576,
+   "id": "mimo-v2-6-flash"
   },
   {
    "context": 204800,
@@ -269,6 +241,10 @@
   {
    "context": 1048576,
    "id": "muse-ember-1-1"
+  },
+  {
+   "context": 1048576,
+   "id": "muse-ember-1-1:free"
   },
   {
    "context": 1048576,

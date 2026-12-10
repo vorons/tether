@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "opencode",
  "models": [
   {
@@ -133,6 +133,10 @@
   {
    "context": 262144,
    "id": "flint-40b-free"
+  },
+  {
+   "context": 262144,
+   "id": "flint-v1.1-free"
   },
   {
    "context": 1048576,

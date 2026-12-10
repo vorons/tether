@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "llmgateway",
  "models": [
   {
@@ -297,10 +297,6 @@
   {
    "context": 1048576,
    "id": "glm-5.3-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "glm-5.3-flash-cybersecurity"
   },
   {
    "context": 1048576,
@@ -725,10 +721,6 @@
   {
    "context": 262144,
    "id": "nemotron-3-ultra-550b"
-  },
-  {
-   "context": 200000,
-   "id": "o3"
   },
   {
    "context": 131072,

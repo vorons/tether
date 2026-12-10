@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "tensorx",
  "models": [
   {
@@ -73,6 +73,10 @@
   {
    "context": 262144,
    "id": "qwen/qwen3.8-flash-next"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b"
   },
   {
    "context": 202752,

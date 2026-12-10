@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "xai",
  "models": [
   {
@@ -35,7 +35,7 @@
    "id": "grok-imagine-image"
   },
   {
-   "context": 1024,
+   "context": 0,
    "id": "grok-imagine-video"
   },
   {

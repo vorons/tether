@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "tencent-tokenhub",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1000000,
    "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-economy"
   },
   {
    "context": 1000000,

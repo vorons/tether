@@ -1,5 +1,5 @@
 {
- "generated_at": 1796838853,
+ "generated_at": 1796931585,
  "id": "nano-gpt",
  "models": [
   {
@@ -327,6 +327,10 @@
    "id": "aleph-alpha/kolibri-1"
   },
   {
+   "context": 64000,
+   "id": "alibaba/qwen-audio-3.1-understanding"
+  },
+  {
    "context": 995904,
    "id": "alibaba/qwen-flash"
   },
@@ -508,6 +512,10 @@
   },
   {
    "context": 1024000,
+   "id": "baidu/ernie-5.5-flash-preview"
+  },
+  {
+   "context": 1024000,
    "id": "baidu/ernie-light-dt-1.0-intl"
   },
   {
@@ -545,6 +553,18 @@
   {
    "context": 256000,
    "id": "command-a-reasoning-08-2025"
+  },
+  {
+   "context": 1048576,
+   "id": "coralbricks/deepseek-v4.1-flash-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "creekside/qwen4-35b-a3b-uncensored"
+  },
+  {
+   "context": 262144,
+   "id": "dealignai/qwen4-35b-a3b-abliterated"
   },
   {
    "context": 163840,
@@ -1076,6 +1096,10 @@
   },
   {
    "context": 1048576,
+   "id": "lyber/ergo-abliterated"
+  },
+  {
+   "context": 1048576,
    "id": "lyber/kimi-k3.1-pro-abliterated"
   },
   {
@@ -1099,8 +1123,8 @@
    "id": "meganova-ai/manta-pro-1.0"
   },
   {
-   "context": 1000000,
-   "id": "meituan/longcat-2.5-preview"
+   "context": 1048576,
+   "id": "meituan/longcat-2.5"
   },
   {
    "context": 128000,
@@ -1133,6 +1157,10 @@
   {
    "context": 1048576,
    "id": "meta/muse-ember"
+  },
+  {
+   "context": 1048576,
+   "id": "meta/muse-ember-1.1"
   },
   {
    "context": 131072,
@@ -1380,15 +1408,11 @@
   },
   {
    "context": 262144,
-   "id": "nex-agi/nex-n2.5-mini"
-  },
-  {
-   "context": 262144,
-   "id": "nex-agi/nex-n2.5-pro"
-  },
-  {
-   "context": 262144,
    "id": "nex-agi/nex-n2.6"
+  },
+  {
+   "context": 1048576,
+   "id": "nodecode/cyber-v1"
   },
   {
    "context": 32768,
@@ -1851,6 +1875,10 @@
    "id": "qwen/qwen3-vl-235b-a22b-instruct"
   },
   {
+   "context": 32768,
+   "id": "qwen/qwen3-vl-8b-instruct"
+  },
+  {
    "context": 131072,
    "id": "qwen/qwen3.5-122b-a10b"
   },
@@ -2087,6 +2115,14 @@
    "id": "reka/reka-flash-3"
   },
   {
+   "context": 256000,
+   "id": "relace/relace-apply-3"
+  },
+  {
+   "context": 256000,
+   "id": "relace/relace-search"
+  },
+  {
    "context": 16384,
    "id": "ricursiveai/ripple-65b-preview"
   },
@@ -2199,6 +2235,10 @@
    "id": "thinkingmachines/inkling-2-mini"
   },
   {
+   "context": 1048576,
+   "id": "thinkingmachines/inkling-2-small"
+  },
+  {
    "context": 1040000,
    "id": "thinkingmachines/inkling:thinking"
   },
@@ -2277,14 +2317,6 @@
   {
    "context": 1048576,
    "id": "xiaomi/mimo-v2.5"
-  },
-  {
-   "context": 262144,
-   "id": "xiaomi/mimo-v2.5-pro"
-  },
-  {
-   "context": 262144,
-   "id": "xiaomi/mimo-v2.5-pro:thinking"
   },
   {
    "context": 1048576,
