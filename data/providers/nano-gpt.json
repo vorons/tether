@@ -1,5 +1,5 @@
 {
- "generated_at": 1796931585,
+ "generated_at": 1797022191,
  "id": "nano-gpt",
  "models": [
   {
@@ -159,10 +159,6 @@
    "id": "Steelskull/L3.3-Nevoria-R1-70b"
   },
   {
-   "context": 128000,
-   "id": "TEE/deepseek-v3.2"
-  },
-  {
    "context": 1048576,
    "id": "TEE/deepseek-v4.1-flash"
   },
@@ -195,14 +191,6 @@
    "id": "TEE/gemma4-31b:thinking"
   },
   {
-   "context": 202752,
-   "id": "TEE/glm-5.1"
-  },
-  {
-   "context": 202752,
-   "id": "TEE/glm-5.1-thinking"
-  },
-  {
    "context": 1048576,
    "id": "TEE/glm-5.2"
   },
@@ -229,10 +217,6 @@
   {
    "context": 524288,
    "id": "TEE/inkling-2-small"
-  },
-  {
-   "context": 262144,
-   "id": "TEE/kimi-k2.6"
   },
   {
    "context": 1048576,

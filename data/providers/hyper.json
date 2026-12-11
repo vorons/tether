@@ -1,5 +1,5 @@
 {
- "generated_at": 1796931585,
+ "generated_at": 1797022191,
  "id": "hyper",
  "models": [
   {
@@ -15,6 +15,10 @@
    "id": "deepseek-v4.1-flash-1017-economy"
   },
   {
+   "context": 1048576,
+   "id": "ergo-1.0"
+  },
+  {
    "context": 256000,
    "id": "gemma-4-26b-a4b-it"
   },
@@ -25,6 +29,10 @@
   {
    "context": 1048576,
    "id": "glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.3-flash-economy"
   },
   {
    "context": 1048576,
@@ -41,6 +49,10 @@
   {
    "context": 1000000,
    "id": "kimi-k3.1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro-economy"
   },
   {
    "context": 512000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1796931585,
+ "generated_at": 1797022191,
  "id": "azure-cognitive-services",
  "models": [
   {
@@ -45,10 +45,6 @@
   {
    "context": 1000000,
    "id": "claude-opus-5-5"
-  },
-  {
-   "context": 200000,
-   "id": "claude-sonnet-4-5"
   },
   {
    "context": 1000000,
@@ -357,14 +353,6 @@
   {
    "context": 128000,
    "id": "llama-4-scout-17b-16e-instruct"
-  },
-  {
-   "context": 128000,
-   "id": "ministral-3b"
-  },
-  {
-   "context": 128000,
-   "id": "mistral-medium-2505"
   },
   {
    "context": 128000,

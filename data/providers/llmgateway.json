@@ -1,5 +1,5 @@
 {
- "generated_at": 1796931585,
+ "generated_at": 1797022191,
  "id": "llmgateway",
  "models": [
   {
@@ -149,6 +149,10 @@
   {
    "context": 1048576,
    "id": "ergo-1.0-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "ernie-5.5-flash-preview"
   },
   {
    "context": 1000000,
@@ -531,6 +535,10 @@
    "id": "inkling-2-mini"
   },
   {
+   "context": 1048576,
+   "id": "inkling-2-small"
+  },
+  {
    "context": 131072,
    "id": "kimi-k2"
   },
@@ -597,6 +605,10 @@
   {
    "context": 1000000,
    "id": "ling-3.1-flash"
+  },
+  {
+   "context": 262144,
+   "id": "ling-3.2-flash"
   },
   {
    "context": 1048576,
@@ -721,6 +733,10 @@
   {
    "context": 262144,
    "id": "nemotron-3-ultra-550b"
+  },
+  {
+   "context": 262144,
+   "id": "nemotron-3.5-super-vl"
   },
   {
    "context": 131072,

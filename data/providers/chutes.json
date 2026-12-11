@@ -1,5 +1,5 @@
 {
- "generated_at": 1796931585,
+ "generated_at": 1797022191,
  "id": "chutes",
  "models": [
   {
@@ -9,10 +9,6 @@
   {
    "context": 262144,
    "id": "Qwen/Qwen3.5-27B-TEE"
-  },
-  {
-   "context": 262144,
-   "id": "Qwen/Qwen3.5-397B-A17B-TEE"
   },
   {
    "context": 262144,
@@ -51,14 +47,6 @@
    "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE"
   },
   {
-   "context": 131072,
-   "id": "deepseek-ai/DeepSeek-V3.2-TEE"
-  },
-  {
-   "context": 1048576,
-   "id": "deepseek-ai/DeepSeek-V4-Flash-0731-TEE"
-  },
-  {
    "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4-Pro-0813"
   },
@@ -73,10 +61,6 @@
   {
    "context": 131072,
    "id": "google/gemma-4-31B-turbo-TEE"
-  },
-  {
-   "context": 262144,
-   "id": "moonshotai/Kimi-K2.6-TEE"
   },
   {
    "context": 262144,

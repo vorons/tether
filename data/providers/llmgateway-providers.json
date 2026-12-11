@@ -1,5 +1,5 @@
 {
- "generated_at": 1796931585,
+ "generated_at": 1797022191,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -307,6 +307,10 @@
    "id": "aws-bedrock/kimi-k3"
   },
   {
+   "context": 262144,
+   "id": "aws-bedrock/mistral-large-2512"
+  },
+  {
    "context": 131072,
    "id": "aws-bedrock/pixtral-large-2502"
   },
@@ -571,6 +575,10 @@
    "id": "baidu/deepseek-v4.1-flash-latest"
   },
   {
+   "context": 1048576,
+   "id": "baidu/ernie-5.5-flash-preview"
+  },
+  {
    "context": 202752,
    "id": "baidu/glm-5.1"
   },
@@ -687,6 +695,10 @@
    "id": "cloudflare/glm-5.3"
   },
   {
+   "context": 1048576,
+   "id": "cloudflare/inkling-2-small"
+  },
+  {
    "context": 1000000,
    "id": "consensusprotocol/deepseek-v4-flash"
   },
@@ -725,6 +737,14 @@
   {
    "context": 1048576,
    "id": "consensusprotocol/qwen4-35b-a3b"
+  },
+  {
+   "context": 1048576,
+   "id": "corvex-ai/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "corvex-ai/deepseek-v4.1-flash-latest"
   },
   {
    "context": 160000,
@@ -783,12 +803,20 @@
    "id": "deepinfra/inkling-2-mini"
   },
   {
+   "context": 1048576,
+   "id": "deepinfra/inkling-2-small"
+  },
+  {
    "context": 262144,
    "id": "deepinfra/ling-3.0-flash"
   },
   {
    "context": 131072,
    "id": "deepinfra/ling-3.0-flash-vl"
+  },
+  {
+   "context": 262144,
+   "id": "deepinfra/ling-3.2-flash"
   },
   {
    "context": 1048576,
@@ -809,6 +837,10 @@
   {
    "context": 262144,
    "id": "deepinfra/nemotron-3-ultra-550b"
+  },
+  {
+   "context": 262144,
+   "id": "deepinfra/nemotron-3.5-super-vl"
   },
   {
    "context": 262144,
@@ -879,6 +911,10 @@
    "id": "fireworks/hy4-flash"
   },
   {
+   "context": 1048576,
+   "id": "fireworks/inkling-2-small"
+  },
+  {
    "context": 1040384,
    "id": "fireworks/kimi-k3"
   },
@@ -919,6 +955,10 @@
    "id": "flexai/deepseek-v4.1-flash-latest"
   },
   {
+   "context": 1048576,
+   "id": "flexai/ergo-1.0"
+  },
+  {
    "context": 262144,
    "id": "flexai/gemma-4-26b-a4b-it"
   },
@@ -941,6 +981,10 @@
   {
    "context": 1048576,
    "id": "flexai/minimax-m3.1-flash"
+  },
+  {
+   "context": 262144,
+   "id": "flexai/qwen3.5-9b"
   },
   {
    "context": 1048576,
@@ -1568,6 +1612,10 @@
   },
   {
    "context": 1048576,
+   "id": "reka-ai/inkling-2-small"
+  },
+  {
+   "context": 1048576,
    "id": "reka-ai/kimi-k3.1-pro"
   },
   {
@@ -1871,6 +1919,10 @@
    "id": "together-ai/hy4"
   },
   {
+   "context": 1048576,
+   "id": "together-ai/inkling-2-small"
+  },
+  {
    "context": 1000000,
    "id": "together-ai/kimi-k3"
   },
@@ -1889,6 +1941,10 @@
   {
    "context": 1048576,
    "id": "together-ai/muse-spark-open"
+  },
+  {
+   "context": 262144,
+   "id": "together-ai/nemotron-3.5-super-vl"
   },
   {
    "context": 1048576,
