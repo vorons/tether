@@ -1,5 +1,5 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "umans-ai",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1048576,
    "id": "umans-deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "umans-ergo"
   },
   {
    "context": 262144,

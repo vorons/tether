@@ -1,5 +1,5 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -347,6 +347,10 @@
    "id": "global.openai.gpt-6.2-sol"
   },
   {
+   "context": 1050000,
+   "id": "global.openai.gpt-6.3-astra"
+  },
+  {
    "context": 500000,
    "id": "global.xai.grok-4.6"
   },
@@ -591,6 +595,10 @@
    "id": "openai.gpt-6.2-sol"
   },
   {
+   "context": 1050000,
+   "id": "openai.gpt-6.3-astra"
+  },
+  {
    "context": 131072,
    "id": "openai.gpt-oss-120b"
   },
@@ -817,6 +825,10 @@
   {
    "context": 1050000,
    "id": "us.openai.gpt-6.2-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "us.openai.gpt-6.3-astra"
   },
   {
    "context": 122880,

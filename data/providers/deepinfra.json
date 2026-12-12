@@ -1,5 +1,5 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "deepinfra",
  "models": [
   {
@@ -103,14 +103,6 @@
    "id": "RadixArk/DaisyRose-27B"
   },
   {
-   "context": 8192,
-   "id": "Sao10K/L3-8B-Lunaris-v1-Turbo"
-  },
-  {
-   "context": 131072,
-   "id": "Sao10K/L3.1-70B-Euryale-v2.2"
-  },
-  {
    "context": 1048576,
    "id": "XiaomiMiMo/MiMo-V2.6-Flash"
   },
@@ -193,10 +185,6 @@
   {
    "context": 262144,
    "id": "google/gemma-4-31B-it-turbo"
-  },
-  {
-   "context": 131072,
-   "id": "ibm-granite/granite-4.2-8b"
   },
   {
    "context": 131072,

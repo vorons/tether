@@ -1,5 +1,5 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "kilo",
  "models": [
   {
@@ -807,7 +807,7 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "nvidia/nemotron-3.5-lightning"
   },
   {
@@ -1105,6 +1105,14 @@
   {
    "context": 1050000,
    "id": "openai/gpt-6.2-sol-pro"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.3-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "openai/gpt-6.3-astra-fast"
   },
   {
    "context": 128000,
@@ -1547,7 +1555,7 @@
    "id": "thedrummer/unslopnemo-12b"
   },
   {
-   "context": 524288,
+   "context": 1048576,
    "id": "thinkingmachines/inkling"
   },
   {

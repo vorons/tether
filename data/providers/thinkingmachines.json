@@ -1,5 +1,5 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "thinkingmachines",
  "models": [
   {
@@ -129,6 +129,14 @@
   {
    "context": 1048576,
    "id": "thinkingmachines/Inkling-2-Mini"
+  },
+  {
+   "context": 524288,
+   "id": "thinkingmachines/Inkling-2-Mini-Base"
+  },
+  {
+   "context": 524288,
+   "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144"
   },
   {
    "context": 1048576,

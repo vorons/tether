@@ -1,7 +1,23 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "aixy",
  "models": [
+  {
+   "context": 1000000,
+   "id": "alibaba/qwen3.8-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "alibaba/qwen3.8-max"
+  },
+  {
+   "context": 1000000,
+   "id": "alibaba/qwen4-35b-a3b"
+  },
+  {
+   "context": 1000000,
+   "id": "alibaba/qwen4-max"
+  },
   {
    "context": 1000000,
    "id": "anthropic/claude-fable-5-1"
@@ -17,6 +33,14 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-5-5"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4-pro"
   },
   {
    "context": 1048576,

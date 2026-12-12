@@ -1,23 +1,7 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "zai-coding-plan",
  "models": [
-  {
-   "context": 202752,
-   "id": "glm-4.7"
-  },
-  {
-   "context": 202752,
-   "id": "glm-5-turbo"
-  },
-  {
-   "context": 1000000,
-   "id": "glm-5.2"
-  },
-  {
-   "context": 1000000,
-   "id": "glm-5.2-highspeed"
-  },
   {
    "context": 1000000,
    "id": "glm-5.3"
@@ -25,10 +9,6 @@
   {
    "context": 1000000,
    "id": "glm-5.3-flash"
-  },
-  {
-   "context": 1000000,
-   "id": "glm-5.3-highspeed"
   },
   {
    "context": 1000000,

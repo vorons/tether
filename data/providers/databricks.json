@@ -1,5 +1,5 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "id": "databricks",
  "models": [
   {
@@ -67,6 +67,10 @@
    "id": "databricks-deepseek-v4-1-flash-1017"
   },
   {
+   "context": 1000000,
+   "id": "databricks-deepseek-v4-1-flash-1017-fast"
+  },
+  {
    "context": 1048576,
    "id": "databricks-gemini-3-1-flash-lite"
   },
@@ -115,8 +119,8 @@
    "id": "databricks-glm-5-3-flash"
   },
   {
-   "context": 400000,
-   "id": "databricks-gpt-5"
+   "context": 1048576,
+   "id": "databricks-glm-5-4"
   },
   {
    "context": 400000,
@@ -163,14 +167,6 @@
    "id": "databricks-gpt-5-6-terra"
   },
   {
-   "context": 400000,
-   "id": "databricks-gpt-5-mini"
-  },
-  {
-   "context": 400000,
-   "id": "databricks-gpt-5-nano"
-  },
-  {
    "context": 1050000,
    "id": "databricks-gpt-6-1-sol"
   },
@@ -213,6 +209,10 @@
   {
    "context": 1048576,
    "id": "databricks-kimi-k3-1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "databricks-kimi-k3-1-pro-fast"
   },
   {
    "context": 1000000,

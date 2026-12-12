@@ -1,5 +1,5 @@
 {
- "generated_at": 1797022191,
+ "generated_at": 1797104255,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -1563,10 +1563,6 @@
     },
     {
      "context": 400000,
-     "id": "openai/gpt-5"
-    },
-    {
-     "context": 400000,
      "id": "openai/gpt-5-1"
     },
     {
@@ -1580,18 +1576,6 @@
     {
      "context": 1050000,
      "id": "openai/gpt-5-5"
-    },
-    {
-     "context": 400000,
-     "id": "openai/gpt-5-mini"
-    },
-    {
-     "context": 400000,
-     "id": "openai/gpt-5-nano"
-    },
-    {
-     "context": 400000,
-     "id": "openai/gpt-5-pro"
     },
     {
      "context": 400000,
@@ -1903,8 +1887,24 @@
     "AIXY_API_KEY"
    ],
    "base_url": "https://api.aixy-gateway.com/v1",
-   "model": "gemini/gemini-4-argon",
+   "model": "alibaba/qwen4-35b-a3b",
    "models": [
+    {
+     "context": 1000000,
+     "id": "alibaba/qwen3.8-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "alibaba/qwen3.8-max"
+    },
+    {
+     "context": 1000000,
+     "id": "alibaba/qwen4-35b-a3b"
+    },
+    {
+     "context": 1000000,
+     "id": "alibaba/qwen4-max"
+    },
     {
      "context": 1000000,
      "id": "anthropic/claude-fable-5-1"
@@ -1920,6 +1920,14 @@
     {
      "context": 1000000,
      "id": "anthropic/claude-sonnet-5-5"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek/deepseek-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek/deepseek-v4-pro"
     },
     {
      "context": 1048576,
@@ -2838,7 +2846,7 @@
     "AWS_BEARER_TOKEN_BEDROCK"
    ],
    "base_url": "",
-   "model": "us.amazon.ergo-1.0",
+   "model": "us.openai.gpt-6.3-astra",
    "models": [
     {
      "context": 1000000,
@@ -3185,6 +3193,10 @@
      "id": "global.openai.gpt-6.2-sol"
     },
     {
+     "context": 1050000,
+     "id": "global.openai.gpt-6.3-astra"
+    },
+    {
      "context": 500000,
      "id": "global.xai.grok-4.6"
     },
@@ -3429,6 +3441,10 @@
      "id": "openai.gpt-6.2-sol"
     },
     {
+     "context": 1050000,
+     "id": "openai.gpt-6.3-astra"
+    },
+    {
      "context": 131072,
      "id": "openai.gpt-oss-120b"
     },
@@ -3657,6 +3673,10 @@
      "id": "us.openai.gpt-6.2-sol"
     },
     {
+     "context": 1050000,
+     "id": "us.openai.gpt-6.3-astra"
+    },
+    {
      "context": 122880,
      "id": "us.writer.palmyra-x4-v1:0"
     },
@@ -3766,7 +3786,7 @@
     "AMD_API_KEY"
    ],
    "base_url": "https://developer.amd.com.cn/radeon/api/v1",
-   "model": "DeepSeek-V4.1-Flash",
+   "model": "Hy4-flash",
    "models": [
     {
      "context": 1048576,
@@ -3787,6 +3807,10 @@
     {
      "context": 262144,
      "id": "Gemma-4-31B-IT"
+    },
+    {
+     "context": 1048320,
+     "id": "Hy4-flash"
     },
     {
      "context": 1048576,
@@ -6043,7 +6067,7 @@
     "CLOUDFLARE_ACCOUNT_ID",
     "CLOUDFLARE_GATEWAY_ID"
    ],
-   "model": "meta/muse-ember-1.1",
+   "model": "openai/gpt-6.3-astra",
    "models": [
     {
      "context": 262144,
@@ -6344,6 +6368,10 @@
     {
      "context": 1050000,
      "id": "openai/gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra"
     },
     {
      "context": 200000,
@@ -6886,6 +6914,14 @@
      "id": "tencent/hy3-paid"
     },
     {
+     "context": 1024000,
+     "id": "tencent/hy4"
+    },
+    {
+     "context": 1024000,
+     "id": "tencent/hy4-flash"
+    },
+    {
      "context": 1048576,
      "id": "tencent/hy4-preview"
     },
@@ -6953,7 +6989,7 @@
     "CONCENTRATE_API_KEY"
    ],
    "base_url": "https://api.concentrate.ai/v1",
-   "model": "muse-ember-1.1",
+   "model": "gpt-6.3-astra",
    "models": [
     {
      "context": 1048576,
@@ -7258,6 +7294,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
     },
     {
      "context": 131072,
@@ -8576,7 +8616,7 @@
     "DATABRICKS_TOKEN"
    ],
    "base_url": "https://{DATABRICKS_HOST}/ai-gateway/mlflow/v1",
-   "model": "system.ai.gemini-4-neon",
+   "model": "databricks-glm-5-4",
    "models": [
     {
      "context": 1000000,
@@ -8643,6 +8683,10 @@
      "id": "databricks-deepseek-v4-1-flash-1017"
     },
     {
+     "context": 1000000,
+     "id": "databricks-deepseek-v4-1-flash-1017-fast"
+    },
+    {
      "context": 1048576,
      "id": "databricks-gemini-3-1-flash-lite"
     },
@@ -8691,8 +8735,8 @@
      "id": "databricks-glm-5-3-flash"
     },
     {
-     "context": 400000,
-     "id": "databricks-gpt-5"
+     "context": 1048576,
+     "id": "databricks-glm-5-4"
     },
     {
      "context": 400000,
@@ -8739,14 +8783,6 @@
      "id": "databricks-gpt-5-6-terra"
     },
     {
-     "context": 400000,
-     "id": "databricks-gpt-5-mini"
-    },
-    {
-     "context": 400000,
-     "id": "databricks-gpt-5-nano"
-    },
-    {
      "context": 1050000,
      "id": "databricks-gpt-6-1-sol"
     },
@@ -8789,6 +8825,10 @@
     {
      "context": 1048576,
      "id": "databricks-kimi-k3-1-pro"
+    },
+    {
+     "context": 1048576,
+     "id": "databricks-kimi-k3-1-pro-fast"
     },
     {
      "context": 1000000,
@@ -8937,14 +8977,6 @@
      "id": "RadixArk/DaisyRose-27B"
     },
     {
-     "context": 8192,
-     "id": "Sao10K/L3-8B-Lunaris-v1-Turbo"
-    },
-    {
-     "context": 131072,
-     "id": "Sao10K/L3.1-70B-Euryale-v2.2"
-    },
-    {
      "context": 1048576,
      "id": "XiaomiMiMo/MiMo-V2.6-Flash"
     },
@@ -9027,10 +9059,6 @@
     {
      "context": 262144,
      "id": "google/gemma-4-31B-it-turbo"
-    },
-    {
-     "context": 131072,
-     "id": "ibm-granite/granite-4.2-8b"
     },
     {
      "context": 131072,
@@ -9198,7 +9226,7 @@
     "DIGITALOCEAN_ACCESS_TOKEN"
    ],
    "base_url": "https://inference.do-ai.run/v1",
-   "model": "openai-gpt-6.2-sol",
+   "model": "openai-gpt-6.3-astra",
    "models": [
     {
      "context": 256,
@@ -9495,6 +9523,10 @@
     {
      "context": 1050000,
      "id": "openai-gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai-gpt-6.3-astra"
     },
     {
      "context": 0,
@@ -9800,7 +9832,7 @@
     "EDENAI_API_KEY"
    ],
    "base_url": "https://api.edenai.run/v3",
-   "model": "qwen4-35b-a3b",
+   "model": "gpt-6.3-astra-healthcare",
    "models": [
     {
      "context": 1048576,
@@ -10175,7 +10207,7 @@
      "id": "gpt-5-nano"
     },
     {
-     "context": 400000,
+     "context": 272000,
      "id": "gpt-5-pro"
     },
     {
@@ -10264,6 +10296,10 @@
     },
     {
      "context": 1050000,
+     "id": "gpt-6-luna-healthcare"
+    },
+    {
+     "context": 1050000,
      "id": "gpt-6-sol"
     },
     {
@@ -10280,6 +10316,10 @@
     },
     {
      "context": 1050000,
+     "id": "gpt-6.1-terra-healthcare"
+    },
+    {
+     "context": 1050000,
      "id": "gpt-6.2-astra"
     },
     {
@@ -10293,6 +10333,14 @@
     {
      "context": 922000,
      "id": "gpt-6.2-sol-healthcare"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra-healthcare"
     },
     {
      "context": 131072,
@@ -10613,14 +10661,6 @@
     {
      "context": 300000,
      "id": "nova-pro"
-    },
-    {
-     "context": 200000,
-     "id": "o3"
-    },
-    {
-     "context": 200000,
-     "id": "o3-pro"
     },
     {
      "context": 4096,
@@ -12737,6 +12777,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
     },
     {
      "context": 500000,
@@ -15987,7 +16031,7 @@
     "KENARI_API_KEY"
    ],
    "base_url": "https://kenari.id/v1",
-   "model": "muse-ember-1-1:free",
+   "model": "gpt-6-3-astra",
    "models": [
     {
      "context": 1000000,
@@ -16100,6 +16144,10 @@
     {
      "context": 920000,
      "id": "gpt-6-2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6-3-astra"
     },
     {
      "context": 1050000,
@@ -16305,7 +16353,7 @@
     "KILO_API_KEY"
    ],
    "base_url": "https://api.kilo.ai/api/gateway",
-   "model": "meta/muse-ember-1.1:free",
+   "model": "openai/gpt-6.3-astra-fast",
    "models": [
     {
      "context": 131072,
@@ -17112,7 +17160,7 @@
      "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
     },
     {
-     "context": 262144,
+     "context": 1048576,
      "id": "nvidia/nemotron-3.5-lightning"
     },
     {
@@ -17410,6 +17458,14 @@
     {
      "context": 1050000,
      "id": "openai/gpt-6.2-sol-pro"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra-fast"
     },
     {
      "context": 128000,
@@ -17852,7 +17908,7 @@
      "id": "thedrummer/unslopnemo-12b"
     },
     {
-     "context": 524288,
+     "context": 1048576,
      "id": "thinkingmachines/inkling"
     },
     {
@@ -18701,7 +18757,7 @@
     "LLMGATEWAY_API_KEY"
    ],
    "base_url": "https://api.llmgateway.io/v1",
-   "model": "kimi-k3.1-pro-cyber",
+   "model": "gpt-6.3-astra",
    "models": [
     {
      "context": 128000,
@@ -19154,6 +19210,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
     },
     {
      "context": 0,
@@ -19611,7 +19671,7 @@
     "LLMGATEWAY_API_KEY"
    ],
    "base_url": "https://api.llmgateway.io/v1",
-   "model": "inference.net/kimi-k3.1-pro-cyber",
+   "model": "openai/gpt-6.3-astra",
    "models": [
     {
      "context": 1000000,
@@ -20866,6 +20926,10 @@
      "id": "mistral/glm-5.3-flash"
     },
     {
+     "context": 1048576,
+     "id": "mistral/glm-5.4"
+    },
+    {
      "context": 262144,
      "id": "mistral/ministral-14b-2512"
     },
@@ -21180,6 +21244,10 @@
     {
      "context": 1050000,
      "id": "openai/gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra"
     },
     {
      "context": 0,
@@ -23281,7 +23349,7 @@
     "NANO_GPT_API_KEY"
    ],
    "base_url": "https://nano-gpt.com/api/v1",
-   "model": "lyber/ergo-abliterated",
+   "model": "openai/gpt-6.3-astra",
    "models": [
     {
      "context": 32768,
@@ -24304,7 +24372,7 @@
      "id": "inclusionai/ling-3.2-air"
     },
     {
-     "context": 1048576,
+     "context": 262144,
      "id": "inclusionai/ling-3.2-flash"
     },
     {
@@ -24473,10 +24541,6 @@
     },
     {
      "context": 200000,
-     "id": "minimax/minimax-m2"
-    },
-    {
-     "context": 200000,
      "id": "minimax/minimax-m2.1"
     },
     {
@@ -24540,16 +24604,8 @@
      "id": "mistralai/ministral-8b-2512"
     },
     {
-     "context": 128000,
-     "id": "mistralai/mistral-large"
-    },
-    {
      "context": 524288,
      "id": "mistralai/mistral-large-4"
-    },
-    {
-     "context": 131072,
-     "id": "mistralai/mistral-medium-3"
     },
     {
      "context": 256000,
@@ -24562,10 +24618,6 @@
     {
      "context": 16384,
      "id": "mistralai/mistral-nemo-instruct-2407"
-    },
-    {
-     "context": 32768,
-     "id": "mistralai/mistral-saba"
     },
     {
      "context": 32768,
@@ -24588,20 +24640,8 @@
      "id": "mistralai/mistral-small-4-119b-2603:thinking"
     },
     {
-     "context": 65536,
-     "id": "mistralai/mixtral-8x22b-instruct-v0.1"
-    },
-    {
      "context": 8192,
      "id": "mlabonne/NeuralDaredevil-8B-abliterated"
-    },
-    {
-     "context": 32000,
-     "id": "moondream/moondream3-preview"
-    },
-    {
-     "context": 32000,
-     "id": "moondream/moondream3.1-9b-a2b"
     },
     {
      "context": 262144,
@@ -24670,10 +24710,6 @@
     {
      "context": 1000000,
      "id": "nanogpt/coding-router:medium"
-    },
-    {
-     "context": 262144,
-     "id": "nex-agi/nex-n2.6"
     },
     {
      "context": 1048576,
@@ -24749,19 +24785,7 @@
     },
     {
      "context": 400000,
-     "id": "openai/gpt-5"
-    },
-    {
-     "context": 400000,
      "id": "openai/gpt-5-mini"
-    },
-    {
-     "context": 400000,
-     "id": "openai/gpt-5-nano"
-    },
-    {
-     "context": 400000,
-     "id": "openai/gpt-5-pro"
     },
     {
      "context": 400000,
@@ -24892,6 +24916,10 @@
      "id": "openai/gpt-6.2-sol-pro"
     },
     {
+     "context": 922000,
+     "id": "openai/gpt-6.3-astra"
+    },
+    {
      "context": 1050000,
      "id": "openai/gpt-astra-latest"
     },
@@ -24930,10 +24958,6 @@
     {
      "context": 200000,
      "id": "openai/o1"
-    },
-    {
-     "context": 200000,
-     "id": "openai/o3"
     },
     {
      "context": 1048064,
@@ -25094,10 +25118,6 @@
     {
      "context": 262144,
      "id": "qwen/qwen3-235b-a22b-instruct-2507"
-    },
-    {
-     "context": 131072,
-     "id": "qwen/qwen3-235b-a22b-thinking-2507"
     },
     {
      "context": 41000,
@@ -25803,7 +25823,7 @@
     "NEARAI_API_KEY"
    ],
    "base_url": "https://cloud-api.near.ai/v1",
-   "model": "google/gemini-4-neon",
+   "model": "openai/gpt-6.3-astra",
    "models": [
     {
      "context": 32768,
@@ -26012,6 +26032,10 @@
     {
      "context": 1050000,
      "id": "openai/gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra"
     },
     {
      "context": 448,
@@ -27020,7 +27044,7 @@
     "OATHBREAKER_API_KEY"
    ],
    "base_url": "https://oathbreaker.ai/v1",
-   "model": "oathbreaker-kimi-k3.1-pro",
+   "model": "oathbreaker-qwen4-35b-a3b",
    "models": [
     {
      "context": 65536,
@@ -27041,6 +27065,10 @@
     {
      "context": 524288,
      "id": "oathbreaker-kimi-k3.1-pro"
+    },
+    {
+     "context": 65536,
+     "id": "oathbreaker-qwen4-35b-a3b"
     }
    ],
    "wire": "openai"
@@ -27170,7 +27198,7 @@
     "OFOX_API_KEY"
    ],
    "base_url": "https://api.ofox.ai/v1",
-   "model": "minimax/minimax-m4",
+   "model": "openai/gpt-6.3-astra",
    "models": [
     {
      "context": 1000000,
@@ -27451,6 +27479,10 @@
     {
      "context": 1050000,
      "id": "openai/gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra"
     },
     {
      "context": 1000000,
@@ -27759,22 +27791,6 @@
     },
     {
      "context": 400000,
-     "id": "gpt-5"
-    },
-    {
-     "context": 400000,
-     "id": "gpt-5-mini"
-    },
-    {
-     "context": 400000,
-     "id": "gpt-5-nano"
-    },
-    {
-     "context": 400000,
-     "id": "gpt-5-pro"
-    },
-    {
-     "context": 400000,
      "id": "gpt-5.1"
     },
     {
@@ -27843,6 +27859,10 @@
     },
     {
      "context": 1050000,
+     "id": "gpt-6-luna-healthcare"
+    },
+    {
+     "context": 1050000,
      "id": "gpt-6-sol"
     },
     {
@@ -27856,6 +27876,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.1-terra"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.1-terra-healthcare"
     },
     {
      "context": 1050000,
@@ -27879,6 +27903,10 @@
     },
     {
      "context": 1050000,
+     "id": "gpt-6.3-astra-healthcare"
+    },
+    {
+     "context": 1050000,
      "id": "gpt-daybreak-blue-latest"
     },
     {
@@ -27888,14 +27916,6 @@
     {
      "context": 0,
      "id": "gpt-image-2"
-    },
-    {
-     "context": 200000,
-     "id": "o3"
-    },
-    {
-     "context": 200000,
-     "id": "o3-pro"
     },
     {
      "context": 8191,
@@ -29623,6 +29643,10 @@
     {
      "context": 1050000,
      "id": "openai/gpt-6.2-sol-pro"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra"
     },
     {
      "context": 128000,
@@ -33118,7 +33142,7 @@
     "REQUESTY_API_KEY"
    ],
    "base_url": "https://router.requesty.ai/v1",
-   "model": "ergo-1.0@us",
+   "model": "gpt-6.3-astra",
    "models": [
     {
      "context": 1000000,
@@ -33719,6 +33743,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.2-sol@us"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
     },
     {
      "context": 2000000,
@@ -35729,7 +35757,7 @@
     "STEADYROUTER_API_KEY"
    ],
    "base_url": "https://api.steadyrouter.com/v1",
-   "model": "gemini-4-argon",
+   "model": "glm-5.4",
    "models": [
     {
      "context": 1048576,
@@ -35738,6 +35766,10 @@
     {
      "context": 1000000,
      "id": "claude-fable-5-1"
+    },
+    {
+     "context": 1000000,
+     "id": "claude-fable-5-2"
     },
     {
      "context": 1000000,
@@ -35760,6 +35792,18 @@
      "id": "deepseek-v4.1-flash"
     },
     {
+     "context": 65536,
+     "id": "gemini-3-pro-image"
+    },
+    {
+     "context": 131072,
+     "id": "gemini-3.1-flash-image"
+    },
+    {
+     "context": 65536,
+     "id": "gemini-3.1-flash-lite-image"
+    },
+    {
      "context": 1048576,
      "id": "gemini-3.8-flash"
     },
@@ -35768,8 +35812,24 @@
      "id": "gemini-4-argon"
     },
     {
+     "context": 1048576,
+     "id": "gemini-4-carbon"
+    },
+    {
+     "context": 1048576,
+     "id": "gemini-4-hydrogen"
+    },
+    {
+     "context": 1000000,
+     "id": "glm-5.2"
+    },
+    {
      "context": 1000000,
      "id": "glm-5.3-flash"
+    },
+    {
+     "context": 1000000,
+     "id": "glm-5.4"
     },
     {
      "context": 1050000,
@@ -35788,8 +35848,24 @@
      "id": "gpt-6.1-sol"
     },
     {
+     "context": 1050000,
+     "id": "gpt-6.2-astra"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.2-sol"
+    },
+    {
      "context": 0,
      "id": "gpt-image-2-c"
+    },
+    {
+     "context": 0,
+     "id": "gpt-image-2.5-flare-c"
+    },
+    {
+     "context": 0,
+     "id": "gpt-image-2.5-sunburst-c"
     },
     {
      "context": 500000,
@@ -35804,12 +35880,20 @@
      "id": "kimi-k3"
     },
     {
+     "context": 1048576,
+     "id": "kimi-k3.1-pro"
+    },
+    {
      "context": 1000000,
      "id": "qwen3.8-flash"
     },
     {
      "context": 1000000,
      "id": "qwen3.8-max"
+    },
+    {
+     "context": 1000000,
+     "id": "qwen4-max"
     }
    ],
    "wire": "openai"
@@ -36363,10 +36447,6 @@
     },
     {
      "context": 1000000,
-     "id": "deepseek/deepseek-v4-pro"
-    },
-    {
-     "context": 1000000,
      "id": "glm-5-2"
     },
     {
@@ -36404,10 +36484,6 @@
     {
      "context": 1048576,
      "id": "hy4-flash"
-    },
-    {
-     "context": 1048576,
-     "id": "hy4-preview"
     },
     {
      "context": 262144,
@@ -36588,10 +36664,6 @@
     {
      "context": 1048576,
      "id": "hy4-flash"
-    },
-    {
-     "context": 1048576,
-     "id": "hy4-preview"
     },
     {
      "context": 262144,
@@ -36893,7 +36965,7 @@
     "TINKER_API_KEY"
    ],
    "base_url": "https://tinker.thinkingmachines.dev/services/tinker-prod/anthropic/api/v1",
-   "model": "Qwen/Qwen4-35B-A3B:peft:262144",
+   "model": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
    "models": [
     {
      "context": 32768,
@@ -37022,6 +37094,14 @@
     {
      "context": 1048576,
      "id": "thinkingmachines/Inkling-2-Mini"
+    },
+    {
+     "context": 524288,
+     "id": "thinkingmachines/Inkling-2-Mini-Base"
+    },
+    {
+     "context": 524288,
+     "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144"
     },
     {
      "context": 1048576,
@@ -37955,7 +38035,7 @@
     "UMANS_AI_API_KEY"
    ],
    "base_url": "https://api.code.umans.ai/v1",
-   "model": "umans-kimi-k3.1-pro",
+   "model": "umans-ergo",
    "models": [
     {
      "context": 1048576,
@@ -37972,6 +38052,10 @@
     {
      "context": 1048576,
      "id": "umans-deepseek-v4.1-flash-1017"
+    },
+    {
+     "context": 1048576,
+     "id": "umans-ergo"
     },
     {
      "context": 262144,
@@ -38001,7 +38085,7 @@
     "UMANS_AI_CODING_PLAN_API_KEY"
    ],
    "base_url": "https://api.code.umans.ai/v1",
-   "model": "umans-kimi-k3.1-pro",
+   "model": "umans-ergo",
    "models": [
     {
      "context": 1048576,
@@ -38018,6 +38102,10 @@
     {
      "context": 1048576,
      "id": "umans-deepseek-v4.1-flash-1017"
+    },
+    {
+     "context": 1048576,
+     "id": "umans-ergo"
     },
     {
      "context": 262144,
@@ -38694,6 +38782,10 @@
     {
      "context": 1050000,
      "id": "openai-gpt-62-sol-pro"
+    },
+    {
+     "context": 1050000,
+     "id": "openai-gpt-63-astra"
     },
     {
      "context": 128000,
@@ -39910,32 +40002,12 @@
    "model": "glm-5.4",
    "models": [
     {
-     "context": 202752,
-     "id": "glm-4.7"
-    },
-    {
-     "context": 202752,
-     "id": "glm-5-turbo"
-    },
-    {
-     "context": 1000000,
-     "id": "glm-5.2"
-    },
-    {
-     "context": 1000000,
-     "id": "glm-5.2-highspeed"
-    },
-    {
      "context": 1000000,
      "id": "glm-5.3"
     },
     {
      "context": 1000000,
      "id": "glm-5.3-flash"
-    },
-    {
-     "context": 1000000,
-     "id": "glm-5.3-highspeed"
     },
     {
      "context": 1000000,
