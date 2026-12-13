@@ -1,5 +1,5 @@
 {
- "generated_at": 1797104255,
+ "generated_at": 1797188596,
  "id": "nano-gpt",
  "models": [
   {
@@ -699,7 +699,7 @@
    "id": "deepseek/deepseek-v4.1-flash:thinking"
   },
   {
-   "context": 256000,
+   "context": 128000,
    "id": "doubao-seed-2-0-code-preview-260215"
   },
   {
@@ -1991,7 +1991,7 @@
    "id": "qwen/qwen3.8-flash"
   },
   {
-   "context": 991000,
+   "context": 1000000,
    "id": "qwen/qwen3.8-max"
   },
   {
@@ -2003,7 +2003,7 @@
    "id": "qwen/qwen3.8-max-prime"
   },
   {
-   "context": 991000,
+   "context": 1000000,
    "id": "qwen/qwen3.8-max:thinking"
   },
   {
@@ -2117,10 +2117,6 @@
   {
    "context": 32768,
    "id": "soob3123/Veiled-Calla-12B"
-  },
-  {
-   "context": 32768,
-   "id": "speakleash/bielik-11b-v3.0-instruct"
   },
   {
    "context": 262144,

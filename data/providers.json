@@ -1,5 +1,5 @@
 {
- "generated_at": 1797104255,
+ "generated_at": 1797188596,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -6444,10 +6444,6 @@
     {
      "context": 65536,
      "id": "@cf/cloudflare/clairic-flash"
-    },
-    {
-     "context": 65536,
-     "id": "@cf/cloudflare/clef-2"
     },
     {
      "context": 262140,
@@ -17632,7 +17628,7 @@
      "id": "qwen/qwen3-next-80b-a3b-instruct"
     },
     {
-     "context": 131072,
+     "context": 262144,
      "id": "qwen/qwen3-vl-235b-a22b-instruct"
     },
     {
@@ -17660,7 +17656,7 @@
      "id": "qwen/qwen3.5-35b-a3b"
     },
     {
-     "context": 262144,
+     "context": 256000,
      "id": "qwen/qwen3.5-397b-a17b"
     },
     {
@@ -18156,7 +18152,7 @@
      "id": "~moonshotai/kimi-latest"
     },
     {
-     "context": 1048576,
+     "context": 770000,
      "id": "~moonshotai/kimi-pro-latest"
     },
     {
@@ -24048,7 +24044,7 @@
      "id": "deepseek/deepseek-v4.1-flash:thinking"
     },
     {
-     "context": 256000,
+     "context": 128000,
      "id": "doubao-seed-2-0-code-preview-260215"
     },
     {
@@ -25340,7 +25336,7 @@
      "id": "qwen/qwen3.8-flash"
     },
     {
-     "context": 991000,
+     "context": 1000000,
      "id": "qwen/qwen3.8-max"
     },
     {
@@ -25352,7 +25348,7 @@
      "id": "qwen/qwen3.8-max-prime"
     },
     {
-     "context": 991000,
+     "context": 1000000,
      "id": "qwen/qwen3.8-max:thinking"
     },
     {
@@ -25466,10 +25462,6 @@
     {
      "context": 32768,
      "id": "soob3123/Veiled-Calla-12B"
-    },
-    {
-     "context": 32768,
-     "id": "speakleash/bielik-11b-v3.0-instruct"
     },
     {
      "context": 262144,
@@ -26949,7 +26941,7 @@
      "id": "nvidia/bevformer"
     },
     {
-     "context": 262144,
+     "context": 131072,
      "id": "nvidia/ising-calibration-1.5-31b"
     },
     {
@@ -26973,7 +26965,7 @@
      "id": "nvidia/nemotron-3.5-bolt-e4b"
     },
     {
-     "context": 128000,
+     "context": 131072,
      "id": "nvidia/nemotron-3.5-content-safety"
     },
     {
@@ -30498,7 +30490,7 @@
     "ORCAROUTER_API_KEY"
    ],
    "base_url": "https://api.orcarouter.ai/v1",
-   "model": "minimax/minimax-m4",
+   "model": "openai/gpt-6.3-astra",
    "models": [
     {
      "context": 1048576,
@@ -30883,6 +30875,10 @@
     {
      "context": 1050000,
      "id": "openai/gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "openai/gpt-6.3-astra"
     },
     {
      "context": 128000,
@@ -34420,7 +34416,7 @@
     "SAYGM_API_KEY"
    ],
    "base_url": "https://api.saygm.com/v1",
-   "model": "ergo-1.0",
+   "model": "gpt-6.3-astra",
    "models": [
     {
      "context": 1000000,
@@ -34633,6 +34629,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
     },
     {
      "context": 131072,

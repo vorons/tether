@@ -1,5 +1,5 @@
 {
- "generated_at": 1797104255,
+ "generated_at": 1797188596,
  "id": "kilo",
  "models": [
   {
@@ -1279,7 +1279,7 @@
    "id": "qwen/qwen3-next-80b-a3b-instruct"
   },
   {
-   "context": 131072,
+   "context": 262144,
    "id": "qwen/qwen3-vl-235b-a22b-instruct"
   },
   {
@@ -1307,7 +1307,7 @@
    "id": "qwen/qwen3.5-35b-a3b"
   },
   {
-   "context": 262144,
+   "context": 256000,
    "id": "qwen/qwen3.5-397b-a17b"
   },
   {
@@ -1803,7 +1803,7 @@
    "id": "~moonshotai/kimi-latest"
   },
   {
-   "context": 1048576,
+   "context": 770000,
    "id": "~moonshotai/kimi-pro-latest"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797104255,
+ "generated_at": 1797188596,
  "id": "cloudflare-workers-ai",
  "models": [
   {
@@ -9,10 +9,6 @@
   {
    "context": 65536,
    "id": "@cf/cloudflare/clairic-flash"
-  },
-  {
-   "context": 65536,
-   "id": "@cf/cloudflare/clef-2"
   },
   {
    "context": 262140,
