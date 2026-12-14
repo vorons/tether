@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "scx-ai",
  "models": [
   {
@@ -25,6 +25,10 @@
   {
    "context": 1000000,
    "id": "GLM-5.3-Flash"
+  },
+  {
+   "context": 1048576,
+   "id": "GLM-5.4"
   },
   {
    "context": 262144,

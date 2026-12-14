@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "tencent-tokenhub",
  "models": [
   {
@@ -104,10 +104,6 @@
   },
   {
    "context": 1048576,
-   "id": "mimo-v2.5-pro"
-  },
-  {
-   "context": 1048576,
    "id": "mimo-v2.6-flash"
   },
   {
@@ -125,6 +121,10 @@
   {
    "context": 1000000,
    "id": "minimax-m4"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4-highspeed"
   },
   {
    "context": 1000000,

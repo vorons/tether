@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "kilo",
  "models": [
   {
@@ -281,6 +281,10 @@
   {
    "context": 1048576,
    "id": "deepseek/deepseek-v4.1-flash-1017:tee"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214"
   },
   {
    "context": 1048576,
@@ -1584,6 +1588,10 @@
   },
   {
    "context": 524288,
+   "id": "upstage/solar-mini-4-5-free"
+  },
+  {
+   "context": 524288,
    "id": "upstage/solar-pro-4-contributor"
   },
   {
@@ -1740,6 +1748,10 @@
   },
   {
    "context": 1048576,
+   "id": "z-ai/glm-5.3:free"
+  },
+  {
+   "context": 1048576,
    "id": "z-ai/glm-5.4"
   },
   {
@@ -1841,6 +1853,10 @@
   {
    "context": 1048576,
    "id": "~z-ai/glm-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~z-ai/glm-latest:free"
   }
  ],
  "schema": 1

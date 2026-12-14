@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "nano-gpt",
  "models": [
   {
@@ -1183,10 +1183,6 @@
    "id": "microsoft/wizardlm-2-8x22b"
   },
   {
-   "context": 1000192,
-   "id": "minimax/minimax-01"
-  },
-  {
    "context": 512000,
    "id": "minimax/minimax-latest"
   },
@@ -1217,6 +1213,10 @@
   {
    "context": 1000000,
    "id": "minimax/minimax-m4"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax/minimax-m4-highspeed"
   },
   {
    "context": 262144,
@@ -1681,18 +1681,6 @@
   {
    "context": 999488,
    "id": "orca/orcacyber-zero-1.5"
-  },
-  {
-   "context": 262144,
-   "id": "ornith-ai/ornith-1.5-122b"
-  },
-  {
-   "context": 262144,
-   "id": "ornith-ai/ornith-1.5-35b-a3b"
-  },
-  {
-   "context": 262144,
-   "id": "ornith-ai/ornith-1.5-35b-a3b:thinking"
   },
   {
    "context": 1048576,
@@ -2245,14 +2233,6 @@
   {
    "context": 500000,
    "id": "x-ai/grok-latest"
-  },
-  {
-   "context": 1048576,
-   "id": "xiaomi/mimo-v2.5"
-  },
-  {
-   "context": 1048576,
-   "id": "xiaomi/mimo-v2.5:thinking"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "venice",
  "models": [
   {
@@ -289,6 +289,10 @@
   {
    "context": 256000,
    "id": "nvidia-nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "context": 1000000,
+   "id": "obliteratus-kimi-k3-1-pro"
   },
   {
    "context": 200000,

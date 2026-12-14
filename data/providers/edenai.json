@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "edenai",
  "models": [
   {
@@ -705,6 +705,10 @@
   {
    "context": 1000000,
    "id": "minimax-m4"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4-highspeed"
   },
   {
    "context": 32768,

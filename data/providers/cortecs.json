@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "cortecs",
  "models": [
   {
@@ -53,10 +53,6 @@
   {
    "context": 256000,
    "id": "codestral-2508"
-  },
-  {
-   "context": 163840,
-   "id": "deepseek-v3.2"
   },
   {
    "context": 1048576,
@@ -263,11 +259,11 @@
    "id": "inkling-2-small"
   },
   {
-   "context": 256000,
+   "context": 262144,
    "id": "kimi-k2.6"
   },
   {
-   "context": 256000,
+   "context": 262144,
    "id": "kimi-k2.7-code"
   },
   {

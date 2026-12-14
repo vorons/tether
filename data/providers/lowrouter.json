@@ -1,5 +1,5 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "lowrouter",
  "models": [
   {
@@ -53,6 +53,42 @@
   {
    "context": 1000000,
    "id": "auto/anthropic/claude-sonnet-5.5"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-2.5-flash-lite"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-3-flash-preview"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-3.1-pro-preview"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-3.5-flash-lite"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-3.6-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-3.8-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-4-hydrogen"
+  },
+  {
+   "context": 1048576,
+   "id": "auto/google/gemini-4-neon"
   },
   {
    "context": 128000,

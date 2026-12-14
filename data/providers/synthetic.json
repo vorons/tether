@@ -1,7 +1,11 @@
 {
- "generated_at": 1797188596,
+ "generated_at": 1797281390,
  "id": "synthetic",
  "models": [
+  {
+   "context": 524288,
+   "id": "hf:Amazon-FMR/Ergo"
+  },
   {
    "context": 262144,
    "id": "hf:Qwen/Qwen3.8-27B"
