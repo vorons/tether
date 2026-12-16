@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "kilo",
  "models": [
   {
@@ -75,10 +75,6 @@
    "id": "anthropic/claude-fable-5.2"
   },
   {
-   "context": 1000000,
-   "id": "anthropic/claude-fable-5.2-fast"
-  },
-  {
    "context": 200000,
    "id": "anthropic/claude-haiku-4.5"
   },
@@ -120,23 +116,11 @@
   },
   {
    "context": 1000000,
-   "id": "anthropic/claude-opus-4.8-fast"
-  },
-  {
-   "context": 1000000,
    "id": "anthropic/claude-opus-5"
   },
   {
    "context": 1000000,
-   "id": "anthropic/claude-opus-5-fast"
-  },
-  {
-   "context": 1000000,
    "id": "anthropic/claude-opus-5.5"
-  },
-  {
-   "context": 1000000,
-   "id": "anthropic/claude-opus-5.5-fast"
   },
   {
    "context": 1000000,
@@ -487,7 +471,7 @@
    "id": "inclusionai/ling-3.0-flash-sante"
   },
   {
-   "context": 131072,
+   "context": 256000,
    "id": "inclusionai/ling-3.0-flash-vl"
   },
   {
@@ -1227,6 +1211,14 @@
    "id": "quiverai/arrow-2-telos"
   },
   {
+   "context": 131072,
+   "id": "quiverai/arrow-2.5"
+  },
+  {
+   "context": 131072,
+   "id": "quiverai/arrow-2.5-telos"
+  },
+  {
    "context": 32768,
    "id": "qwen/qwen-2.5-72b-instruct"
   },
@@ -1429,10 +1421,6 @@
   {
    "context": 1048576,
    "id": "reflection/beam-1.0-501b-a23b"
-  },
-  {
-   "context": 1048576,
-   "id": "reflection/beam-contributor"
   },
   {
    "context": 16384,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "llmgateway",
  "models": [
   {
@@ -605,10 +605,6 @@
   {
    "context": 262144,
    "id": "ling-3.0-flash"
-  },
-  {
-   "context": 131072,
-   "id": "ling-3.0-flash-vl"
   },
   {
    "context": 1000000,

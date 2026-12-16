@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "deepinfra",
  "models": [
   {
@@ -157,6 +157,10 @@
   {
    "context": 1048576,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "context": 131072,

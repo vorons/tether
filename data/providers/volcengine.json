@@ -1,7 +1,15 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "volcengine",
  "models": [
+  {
+   "context": 1048576,
+   "id": "deepseek-v4-1-flash-1214-261214"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4-1-flash-1214-economy-261214"
+  },
   {
    "context": 1048576,
    "id": "deepseek-v4-1-flash-260910"
@@ -49,6 +57,10 @@
   {
    "context": 262144,
    "id": "doubao-seed-2-1-turbo-260628"
+  },
+  {
+   "context": 1048576,
+   "id": "doubao-seed-2-2-turbo-261215"
   },
   {
    "context": 131072,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "huggingface",
  "models": [
   {
@@ -9,6 +9,22 @@
   {
    "context": 128000,
    "id": "ByteDance-Seed/UI-TARS-1.5-7B"
+  },
+  {
+   "context": 256000,
+   "id": "CohereLabs/c4ai-command-a-03-2025"
+  },
+  {
+   "context": 128000,
+   "id": "CohereLabs/c4ai-command-r-08-2024"
+  },
+  {
+   "context": 128000,
+   "id": "CohereLabs/c4ai-command-r-plus-08-2024"
+  },
+  {
+   "context": 128000,
+   "id": "CohereLabs/c4ai-command-r7b-12-2024"
   },
   {
    "context": 192000,

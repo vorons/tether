@@ -1,10 +1,18 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "sakana",
  "models": [
   {
    "context": 1000000,
    "id": "fugu"
+  },
+  {
+   "context": 1000000,
+   "id": "fugu-max"
+  },
+  {
+   "context": 1000000,
+   "id": "fugu-max-v2.0"
   },
   {
    "context": 1000000,

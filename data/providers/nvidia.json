@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "nvidia",
  "models": [
   {
@@ -25,10 +25,6 @@
   {
    "context": 262144,
    "id": "minimaxai/minimax-m3.1-flash"
-  },
-  {
-   "context": 262144,
-   "id": "mistralai/mistral-large-4-1t-a52b"
   },
   {
    "context": 1048576,
@@ -113,6 +109,10 @@
   {
    "context": 0,
    "id": "qwen/qwen-image-edit"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b"
   },
   {
    "context": 1048576,

@@ -1,7 +1,11 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "minimax-coding-plan",
  "models": [
+  {
+   "context": 1000000,
+   "id": "DeepSeek-Flash"
+  },
   {
    "context": 204800,
    "id": "MiniMax-M2"

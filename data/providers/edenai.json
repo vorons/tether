@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "edenai",
  "models": [
   {
@@ -1024,7 +1024,19 @@
   },
   {
    "context": 1048576,
+   "id": "~gemini-carbon-latest"
+  },
+  {
+   "context": 1048576,
    "id": "~gemini-flash-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~gemini-hydrogen-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~gemini-neon-latest"
   },
   {
    "context": 1048576,
@@ -1065,6 +1077,10 @@
   {
    "context": 1048576,
    "id": "~kimi-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~kimi-pro-latest"
   }
  ],
  "schema": 1

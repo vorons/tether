@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "keln",
  "models": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "context": 1048576,
-   "id": "deepseek-ai/deepseek-v4.1-flash"
+   "id": "deepseek-ai/deepseek-v4.1-flash-1017"
   },
   {
    "context": 1048576,
-   "id": "deepseek-ai/deepseek-v4.1-flash-1017"
+   "id": "deepseek-ai/deepseek-v4.1-flash-1214"
   },
   {
    "context": 262144,
@@ -39,20 +39,8 @@
    "id": "openai/gpt-oss-120b"
   },
   {
-   "context": 262144,
-   "id": "qwen/qwen3.8-27b"
-  },
-  {
    "context": 1048576,
    "id": "qwen/qwen4-35b-a3b"
-  },
-  {
-   "context": 1048576,
-   "id": "zai-org/glm-5.2"
-  },
-  {
-   "context": 1048576,
-   "id": "zai-org/glm-5.3"
   },
   {
    "context": 1048576,

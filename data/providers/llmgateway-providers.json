@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -688,6 +688,10 @@
   },
   {
    "context": 1048576,
+   "id": "cloudflare/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
    "id": "cloudflare/deepseek-v4.1-flash-latest"
   },
   {
@@ -709,6 +713,10 @@
   {
    "context": 1048576,
    "id": "consensusprotocol/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "consensusprotocol/deepseek-v4.1-flash-1214"
   },
   {
    "context": 1048576,
@@ -808,14 +816,6 @@
   },
   {
    "context": 262144,
-   "id": "deepinfra/ling-3.0-flash"
-  },
-  {
-   "context": 131072,
-   "id": "deepinfra/ling-3.0-flash-vl"
-  },
-  {
-   "context": 262144,
    "id": "deepinfra/ling-3.2-flash"
   },
   {
@@ -860,15 +860,7 @@
   },
   {
    "context": 1050000,
-   "id": "deepseek/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1050000,
    "id": "deepseek/deepseek-v4.1-flash-1214"
-  },
-  {
-   "context": 1050000,
-   "id": "deepseek/deepseek-v4.1-flash-latest"
   },
   {
    "context": 1048576,
@@ -956,6 +948,10 @@
   },
   {
    "context": 1048576,
+   "id": "flexai/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
    "id": "flexai/deepseek-v4.1-flash-latest"
   },
   {
@@ -1017,10 +1013,6 @@
   {
    "context": 1048576,
    "id": "google-ai-studio/gemini-3.8-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "google-ai-studio/gemini-4-argon"
   },
   {
    "context": 1048576,
@@ -1133,6 +1125,10 @@
   {
    "context": 262144,
    "id": "inference.net/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1040000,
+   "id": "inference.net/deepseek-v4.1-flash-1214"
   },
   {
    "context": 1040000,

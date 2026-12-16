@@ -1,10 +1,14 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "cerebras",
  "models": [
   {
    "context": 131072,
    "id": "gpt-oss-120b"
+  },
+  {
+   "context": 262144,
+   "id": "inkling-2-small"
   },
   {
    "context": 131072,

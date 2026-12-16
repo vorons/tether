@@ -1,5 +1,5 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "kenari",
  "models": [
   {
@@ -40,11 +40,19 @@
   },
   {
    "context": 1000000,
-   "id": "deepseek-v4-1-flash"
+   "id": "deepseek-v4-1-flash-1017"
   },
   {
    "context": 1000000,
-   "id": "deepseek-v4-flash"
+   "id": "deepseek-v4-1-flash-1214"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4-1-flash-1214-fast"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4-flash-0731"
   },
   {
    "context": 1000000,
@@ -215,6 +223,10 @@
    "id": "mimo-v2-6-flash"
   },
   {
+   "context": 1048576,
+   "id": "mimo-v2-6-pro"
+  },
+  {
    "context": 204800,
    "id": "minimax-m2-7"
   },
@@ -280,6 +292,14 @@
   },
   {
    "context": 262144,
+   "id": "nemotron-3-5-lightning:free"
+  },
+  {
+   "context": 256000,
+   "id": "nemotron-3-nano-omni-30b-a3b-reasoning:free"
+  },
+  {
+   "context": 262144,
    "id": "nemotron-3-super-120b-a12b"
   },
   {
@@ -296,6 +316,10 @@
   },
   {
    "context": 1000000,
+   "id": "qwen3-8-flash"
+  },
+  {
+   "context": 1000000,
    "id": "qwen3-8-max"
   },
   {
@@ -305,10 +329,6 @@
   {
    "context": 524288,
    "id": "solar-mini-4-5:free"
-  },
-  {
-   "context": 256000,
-   "id": "step-3-7-flash"
   },
   {
    "context": 448,

@@ -1,10 +1,14 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "empiriolabs",
  "models": [
   {
    "context": 1000000,
    "id": "deepseek-v4-1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4-1-flash-1214"
   },
   {
    "context": 1000000,
@@ -117,6 +121,10 @@
   {
    "context": 1048576,
    "id": "minimax-m4"
+  },
+  {
+   "context": 1048576,
+   "id": "minimax-m4-highspeed"
   },
   {
    "context": 262144,

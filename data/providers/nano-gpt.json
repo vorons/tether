@@ -1,14 +1,10 @@
 {
- "generated_at": 1797281390,
+ "generated_at": 1797380440,
  "id": "nano-gpt",
  "models": [
   {
    "context": 32768,
    "id": "Doctor-Shotgun/MS3.2-24B-Magnum-Diamond"
-  },
-  {
-   "context": 32768,
-   "id": "EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.0"
   },
   {
    "context": 32768,
@@ -127,32 +123,12 @@
    "id": "Meta-Llama-3-1-8B-Instruct-FP8"
   },
   {
-   "context": 262144,
-   "id": "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted"
-  },
-  {
-   "context": 262144,
-   "id": "Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite"
-  },
-  {
    "context": 32768,
    "id": "ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.0"
   },
   {
    "context": 20480,
    "id": "Sao10K/L3.3-70B-Euryale-v2.3"
-  },
-  {
-   "context": 32768,
-   "id": "Steelskull/L3.3-Cu-Mai-R1-70b"
-  },
-  {
-   "context": 32768,
-   "id": "Steelskull/L3.3-Electra-R1-70b"
-  },
-  {
-   "context": 32768,
-   "id": "Steelskull/L3.3-MS-Nevoria-70b"
   },
   {
    "context": 32768,
@@ -164,11 +140,15 @@
   },
   {
    "context": 1048576,
-   "id": "TEE/deepseek-v4.1-flash-1017"
+   "id": "TEE/deepseek-v4.1-flash-1017-uncensored"
   },
   {
    "context": 1048576,
-   "id": "TEE/deepseek-v4.1-flash-1017-uncensored"
+   "id": "TEE/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "TEE/deepseek-v4.1-flash-1214:thinking"
   },
   {
    "context": 1048576,
@@ -253,10 +233,6 @@
   {
    "context": 65536,
    "id": "TheDrummer/artemis-31b-v1.2"
-  },
-  {
-   "context": 32768,
-   "id": "abacusai/Dracarys-72B-Instruct"
   },
   {
    "context": 262144,
@@ -373,10 +349,6 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-haiku-latest"
-  },
-  {
-   "context": 200000,
-   "id": "anthropic/claude-opus-4.1"
   },
   {
    "context": 200000,
@@ -683,6 +655,26 @@
    "id": "deepseek/deepseek-v4.1-flash-1017:thinking"
   },
   {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214-uncensored:thinking"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214:thinking"
+  },
+  {
    "context": 262144,
    "id": "deepseek/deepseek-v4.1-flash-abliterated"
   },
@@ -725,10 +717,6 @@
   {
    "context": 32768,
    "id": "fastgpt"
-  },
-  {
-   "context": 32000,
-   "id": "featherless-ai/Qwerky-72B"
   },
   {
    "context": 1048576,
@@ -903,6 +891,10 @@
    "id": "google/gemini-flash-lite-latest"
   },
   {
+   "context": 65536,
+   "id": "google/gemini-nano-banana-3"
+  },
+  {
    "context": 1048576,
    "id": "google/gemini-pro-latest"
   },
@@ -937,6 +929,10 @@
   {
    "context": 1048576,
    "id": "heabsy/qwen3.8-27b-uncensored-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "heabsy/qwen4-35b-a3b-unc-fast"
   },
   {
    "context": 262144,
@@ -1047,14 +1043,6 @@
    "id": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
   },
   {
-   "context": 200000,
-   "id": "kitani/clover-2"
-  },
-  {
-   "context": 200000,
-   "id": "kitani/clover-2:thinking"
-  },
-  {
    "context": 32768,
    "id": "lightonai/LightOnOCR-2-1B"
   },
@@ -1076,7 +1064,11 @@
   },
   {
    "context": 1048576,
-   "id": "lyber/deepseek-v4.1-flash-1017-abliterated"
+   "id": "lyber/deepseek-v4.1-flash-1214-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "lyber/deepseek-v4.1-flash-1214-abliterated:thinking"
   },
   {
    "context": 1048576,
@@ -1411,6 +1403,10 @@
    "id": "nvidia/nemotron-3.5-super-vl"
   },
   {
+   "context": 1000000,
+   "id": "obliteratus/kimi-k3.1-pro-obliterated"
+  },
+  {
    "context": 1047576,
    "id": "openai/gpt-4.1"
   },
@@ -1611,6 +1607,14 @@
    "id": "openai/o1"
   },
   {
+   "context": 1048576,
+   "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"
+  },
+  {
    "context": 1048064,
    "id": "orca/orcacyber-ergo-1.0"
   },
@@ -1621,6 +1625,10 @@
   {
    "context": 1048064,
    "id": "orca/orcacyber-flash-1.0:thinking"
+  },
+  {
+   "context": 1048064,
+   "id": "orca/orcacyber-flash-1214"
   },
   {
    "context": 999488,
@@ -1711,14 +1719,6 @@
    "id": "pokee-isaac"
   },
   {
-   "context": 512000,
-   "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic"
-  },
-  {
-   "context": 512000,
-   "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic:thinking"
-  },
-  {
    "context": 262144,
    "id": "prism-ml/ternary-bonsai-2-27b"
   },
@@ -1737,10 +1737,6 @@
   {
    "context": 995904,
    "id": "qwen/qwen-plus"
-  },
-  {
-   "context": 1000000,
-   "id": "qwen/qwen-turbo"
   },
   {
    "context": 32000,
@@ -2097,10 +2093,6 @@
   {
    "context": 40960,
    "id": "sicariussicariistuff/assistant-pepe-32b"
-  },
-  {
-   "context": 32768,
-   "id": "soob3123/GrayLine-Qwen3-8B"
   },
   {
    "context": 32768,
