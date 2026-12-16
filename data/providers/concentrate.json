@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "concentrate",
  "models": [
   {
@@ -433,6 +433,10 @@
   {
    "context": 1000000,
    "id": "minimax-m4"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4-highspeed"
   },
   {
    "context": 256000,

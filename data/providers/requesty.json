@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "requesty",
  "models": [
   {
@@ -217,6 +217,14 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-1017@eu"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214@eu"
   },
   {
    "context": 1048576,
@@ -633,14 +641,6 @@
   {
    "context": 1048576,
    "id": "hy4-flash"
-  },
-  {
-   "context": 65536,
-   "id": "inkling"
-  },
-  {
-   "context": 262144,
-   "id": "inkling-256k"
   },
   {
    "context": 128000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "kilo",
  "models": [
   {
@@ -191,7 +191,7 @@
    "id": "cohere/command-r7b-12-2024"
   },
   {
-   "context": 163840,
+   "context": 128000,
    "id": "deepseek/deepseek-chat"
   },
   {
@@ -447,6 +447,10 @@
    "id": "google/lyria-3-pro-preview"
   },
   {
+   "context": 1048576,
+   "id": "google/lyria-4"
+  },
+  {
    "context": 4096,
    "id": "gryphe/mythomax-l2-13b"
   },
@@ -577,10 +581,6 @@
   {
    "context": 1048576,
    "id": "meta/muse-ember-1.1"
-  },
-  {
-   "context": 1048576,
-   "id": "meta/muse-ember-1.1:free"
   },
   {
    "context": 131072,
@@ -1379,6 +1379,10 @@
    "id": "qwen/qwen3.8-flash"
   },
   {
+   "context": 262144,
+   "id": "qwen/qwen3.8-flash-next"
+  },
+  {
    "context": 1000000,
    "id": "qwen/qwen3.8-max"
   },
@@ -1483,6 +1487,10 @@
    "id": "scaledown/toolcall"
   },
   {
+   "context": 100000,
+   "id": "scaledown/toolcall-fast:free"
+  },
+  {
    "context": 1000000,
    "id": "scaledown/toolcall:free"
   },
@@ -1495,7 +1503,7 @@
    "id": "stepfun/step-3.7-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "stepfun/step-5"
   },
   {

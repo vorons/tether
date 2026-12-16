@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "fireworks-ai",
  "models": [
   {
@@ -112,11 +112,19 @@
   },
   {
    "context": 1048576,
+   "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot"
+  },
+  {
+   "context": 1048576,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast"
   },
   {
    "context": 1048576,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot"
   },
   {
    "context": 1000000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1000000,
    "id": "alibaba/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1000000,
+   "id": "alibaba/deepseek-v4.1-flash-1214"
   },
   {
    "context": 1000000,
@@ -572,10 +576,6 @@
   },
   {
    "context": 1048576,
-   "id": "baidu/deepseek-v4.1-flash-latest"
-  },
-  {
-   "context": 1048576,
    "id": "baidu/ernie-5.5-flash-preview"
   },
   {
@@ -641,10 +641,6 @@
   {
    "context": 1000000,
    "id": "canopywave/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1000000,
-   "id": "canopywave/deepseek-v4.1-flash-latest"
   },
   {
    "context": 200000,
@@ -751,10 +747,6 @@
    "id": "corvex-ai/deepseek-v4.1-flash-1017"
   },
   {
-   "context": 1048576,
-   "id": "corvex-ai/deepseek-v4.1-flash-latest"
-  },
-  {
    "context": 160000,
    "id": "deepinfra/deepseek-v3.2"
   },
@@ -781,6 +773,10 @@
   {
    "context": 1048576,
    "id": "deepinfra/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepinfra/deepseek-v4.1-flash-1214"
   },
   {
    "context": 1048576,
@@ -863,12 +859,12 @@
    "id": "deepseek/deepseek-v4.1-flash-1214"
   },
   {
-   "context": 1048576,
-   "id": "entrim/deepseek-v4.1-flash-1017"
+   "context": 1050000,
+   "id": "deepseek/deepseek-v4.1-flash-latest"
   },
   {
    "context": 1048576,
-   "id": "entrim/deepseek-v4.1-flash-latest"
+   "id": "entrim/deepseek-v4.1-flash-1017"
   },
   {
    "context": 1048576,
@@ -889,10 +885,6 @@
   {
    "context": 1048576,
    "id": "fireworks/deepseek-v4.1-flash-1017-ultrafast"
-  },
-  {
-   "context": 1048576,
-   "id": "fireworks/deepseek-v4.1-flash-latest"
   },
   {
    "context": 1048576,
@@ -1135,7 +1127,7 @@
    "id": "inference.net/deepseek-v4.1-flash-cyber"
   },
   {
-   "context": 262144,
+   "context": 1040000,
    "id": "inference.net/deepseek-v4.1-flash-latest"
   },
   {
@@ -1239,10 +1231,6 @@
    "id": "mistral/deepseek-v4.1-flash-1017"
   },
   {
-   "context": 1048576,
-   "id": "mistral/deepseek-v4.1-flash-latest"
-  },
-  {
    "context": 262144,
    "id": "mistral/devstral-2512"
   },
@@ -1340,10 +1328,6 @@
   },
   {
    "context": 1048576,
-   "id": "morph/deepseek-v4.1-flash-latest"
-  },
-  {
-   "context": 1048576,
    "id": "morph/ergo-1.0"
   },
   {
@@ -1389,10 +1373,6 @@
   {
    "context": 1048576,
    "id": "novita/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1048576,
-   "id": "novita/deepseek-v4.1-flash-latest"
   },
   {
    "context": 204800,
@@ -1604,10 +1584,6 @@
   },
   {
    "context": 1048576,
-   "id": "reka-ai/deepseek-v4.1-flash-latest"
-  },
-  {
-   "context": 1048576,
    "id": "reka-ai/ergo-1.0"
   },
   {
@@ -1663,10 +1639,6 @@
    "id": "runware/deepseek-v4.1-flash-1017"
   },
   {
-   "context": 1048576,
-   "id": "runware/deepseek-v4.1-flash-latest"
-  },
-  {
    "context": 262144,
    "id": "runware/gemma-4-31b-it"
   },
@@ -1711,20 +1683,12 @@
    "id": "sciforium/deepseek-v4.1-flash-1017"
   },
   {
-   "context": 1048576,
-   "id": "sciforium/deepseek-v4.1-flash-latest"
-  },
-  {
    "context": 1000000,
    "id": "scx-ai-gp/deepseek-v4.1-flash"
   },
   {
    "context": 1050000,
    "id": "scx-ai-gp/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1050000,
-   "id": "scx-ai-gp/deepseek-v4.1-flash-latest"
   },
   {
    "context": 1000000,
@@ -1797,10 +1761,6 @@
   {
    "context": 1000000,
    "id": "tencent/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1000000,
-   "id": "tencent/deepseek-v4.1-flash-latest"
   },
   {
    "context": 200000,
@@ -1907,10 +1867,6 @@
    "id": "together-ai/deepseek-v4.1-flash-1017"
   },
   {
-   "context": 1048576,
-   "id": "together-ai/deepseek-v4.1-flash-latest"
-  },
-  {
    "context": 202752,
    "id": "together-ai/glm-4.7"
   },
@@ -2005,10 +1961,6 @@
   {
    "context": 1048576,
    "id": "vertex-openai/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1048576,
-   "id": "vertex-openai/deepseek-v4.1-flash-latest"
   },
   {
    "context": 2000000,

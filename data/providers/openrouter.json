@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "openrouter",
  "models": [
   {
@@ -387,6 +387,10 @@
    "id": "google/lyria-3-pro-preview"
   },
   {
+   "context": 1048576,
+   "id": "google/lyria-4"
+  },
+  {
    "context": 4096,
    "id": "gryphe/mythomax-l2-13b"
   },
@@ -472,7 +476,7 @@
   },
   {
    "context": 1048576,
-   "id": "meta/muse-ember-1.1:free"
+   "id": "meta/muse-ember-1.1"
   },
   {
    "context": 131072,
@@ -1083,6 +1087,10 @@
    "id": "qwen/qwen3.8-flash"
   },
   {
+   "context": 262144,
+   "id": "qwen/qwen3.8-flash-next"
+  },
+  {
    "context": 1000000,
    "id": "qwen/qwen3.8-max-0902"
   },
@@ -1165,6 +1173,10 @@
   {
    "context": 1000000,
    "id": "scaledown/summarize"
+  },
+  {
+   "context": 100000,
+   "id": "scaledown/toolcall-fast:free"
   },
   {
    "context": 1000000,

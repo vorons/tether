@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "nano-gpt",
  "models": [
   {
@@ -517,6 +517,14 @@
   {
    "context": 1048576,
    "id": "creekside/qwen4-35b-a3b-uncensored"
+  },
+  {
+   "context": 262144,
+   "id": "dealignai/deepseek-v4.1-flash-1214-uncensored"
+  },
+  {
+   "context": 262144,
+   "id": "dealignai/deepseek-v4.1-flash-1214-uncensored:thinking"
   },
   {
    "context": 262144,

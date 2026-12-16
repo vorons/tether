@@ -1,5 +1,5 @@
 {
- "generated_at": 1797380440,
+ "generated_at": 1797434555,
  "id": "cortecs",
  "models": [
   {
@@ -163,7 +163,7 @@
    "id": "glm-5.3-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "glm-5.4"
   },
   {
