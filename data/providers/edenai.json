@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "edenai",
  "models": [
   {
@@ -301,10 +301,6 @@
   {
    "context": 1048576,
    "id": "glm-5.3"
-  },
-  {
-   "context": 1048576,
-   "id": "glm-5.3-fast"
   },
   {
    "context": 1048576,
@@ -624,10 +620,6 @@
   },
   {
    "context": 1048576,
-   "id": "kimi-k3-fast"
-  },
-  {
-   "context": 1048576,
    "id": "kimi-k3.1-pro"
   },
   {
@@ -703,7 +695,7 @@
    "id": "minimax-m3.1-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "minimax-m4"
   },
   {

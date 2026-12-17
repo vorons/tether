@@ -1,7 +1,11 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "melious",
  "models": [
+  {
+   "context": 1048576,
+   "id": "amazon-ergo"
+  },
   {
    "context": 1000000,
    "id": "deepseek-v4-flash-0731"
@@ -33,6 +37,10 @@
   {
    "context": 262144,
    "id": "kimi-k2.7-code"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro"
   }
  ],
  "schema": 1

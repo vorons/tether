@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "baseten",
  "models": [
   {
@@ -28,6 +28,10 @@
   },
   {
    "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"
+  },
+  {
+   "context": 1048576,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-Fast"
   },
   {
@@ -51,7 +55,7 @@
    "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B"
   },
   {
-   "context": 128072,
+   "context": 131072,
    "id": "openai/gpt-oss-120b"
   },
   {

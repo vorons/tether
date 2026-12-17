@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "aixy",
  "models": [
   {
@@ -44,11 +44,27 @@
   },
   {
    "context": 1048576,
+   "id": "gemini/gemini-3.5-flash-lite"
+  },
+  {
+   "context": 1048576,
    "id": "gemini/gemini-3.8-flash"
   },
   {
    "context": 1048576,
    "id": "gemini/gemini-4-argon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini/gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini/gemini-4-hydrogen"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini/gemini-4-neon"
   },
   {
    "context": 1050000,

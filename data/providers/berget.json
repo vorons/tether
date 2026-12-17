@@ -1,13 +1,13 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "berget",
  "models": [
   {
-   "context": 128000,
+   "context": 262144,
    "id": "google/gemma-4-31B-it"
   },
   {
-   "context": 32000,
+   "context": 32768,
    "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
   },
   {

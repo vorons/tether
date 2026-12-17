@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "nearai",
  "models": [
   {
@@ -91,6 +91,14 @@
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated"
   },
   {
+   "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"
+  },
+  {
    "context": 128000,
    "id": "deepseek/deepseek-v3.2"
   },
@@ -133,10 +141,6 @@
   {
    "context": 1048576,
    "id": "moonshotai/kimi-k3"
-  },
-  {
-   "context": 1048576,
-   "id": "moonshotai/kimi-k3.1-pro"
   },
   {
    "context": 1047576,

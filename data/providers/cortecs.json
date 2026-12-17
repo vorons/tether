@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "cortecs",
  "models": [
   {
@@ -245,6 +245,10 @@
   {
    "context": 1050000,
    "id": "gpt-6.2-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.3-astra"
   },
   {
    "context": 131000,

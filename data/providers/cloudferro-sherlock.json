@@ -1,11 +1,7 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "cloudferro-sherlock",
  "models": [
-  {
-   "context": 196000,
-   "id": "MiniMaxAI/MiniMax-M2.5"
-  },
   {
    "context": 70000,
    "id": "meta-llama/Llama-3.3-70B-Instruct"

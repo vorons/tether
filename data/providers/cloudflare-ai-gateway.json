@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "cloudflare-ai-gateway",
  "models": [
   {
@@ -321,6 +321,10 @@
   {
    "context": 1000000,
    "id": "z-ai/glm-5.3"
+  },
+  {
+   "context": 1000000,
+   "id": "z-ai/glm-5.3-flash"
   }
  ],
  "schema": 1

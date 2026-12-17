@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "alibaba-cn",
  "models": [
   {
@@ -293,6 +293,10 @@
   {
    "context": 1048576,
    "id": "vanchin/deepseek-v4.1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "vanchin/deepseek-v4.1-flash-1214"
   },
   {
    "context": 1048576,

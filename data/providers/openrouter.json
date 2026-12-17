@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "openrouter",
  "models": [
   {
@@ -425,6 +425,10 @@
   {
    "context": 128000,
    "id": "inference-net/schematron-v2-turbo"
+  },
+  {
+   "context": 32000,
+   "id": "juice/juice-1"
   },
   {
    "context": 261795,
@@ -1085,10 +1089,6 @@
   {
    "context": 1000000,
    "id": "qwen/qwen3.8-flash"
-  },
-  {
-   "context": 262144,
-   "id": "qwen/qwen3.8-flash-next"
   },
   {
    "context": 1000000,

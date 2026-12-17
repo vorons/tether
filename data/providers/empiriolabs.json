@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "empiriolabs",
  "models": [
   {
@@ -25,6 +25,10 @@
   {
    "context": 1000000,
    "id": "fugu-max"
+  },
+  {
+   "context": 1000000,
+   "id": "fugu-max-v2-0"
   },
   {
    "context": 1000000,

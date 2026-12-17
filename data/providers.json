@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -715,7 +715,7 @@
      "id": "openai/gpt-oss-120b"
     },
     {
-     "context": 1000000,
+     "context": 262144,
      "id": "qwen3.8-max"
     },
     {
@@ -1903,11 +1903,27 @@
     },
     {
      "context": 1048576,
+     "id": "gemini/gemini-3.5-flash-lite"
+    },
+    {
+     "context": 1048576,
      "id": "gemini/gemini-3.8-flash"
     },
     {
      "context": 1048576,
      "id": "gemini/gemini-4-argon"
+    },
+    {
+     "context": 1048576,
+     "id": "gemini/gemini-4-carbon"
+    },
+    {
+     "context": 1048576,
+     "id": "gemini/gemini-4-hydrogen"
+    },
+    {
+     "context": 1048576,
+     "id": "gemini/gemini-4-neon"
     },
     {
      "context": 1050000,
@@ -2201,7 +2217,7 @@
     "DASHSCOPE_API_KEY"
    ],
    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
-   "model": "qwen4-35b-a3b",
+   "model": "vanchin/deepseek-v4.1-flash-1214",
    "models": [
     {
      "context": 204800,
@@ -2494,6 +2510,10 @@
     {
      "context": 1048576,
      "id": "vanchin/deepseek-v4.1-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "vanchin/deepseek-v4.1-flash-1214"
     },
     {
      "context": 1048576,
@@ -3778,7 +3798,7 @@
     "AMD_API_KEY"
    ],
    "base_url": "https://developer.amd.com.cn/radeon/api/v1",
-   "model": "Hy4-flash",
+   "model": "Qwen4-35B-A3B",
    "models": [
     {
      "context": 1048576,
@@ -3827,6 +3847,10 @@
     {
      "context": 262144,
      "id": "Qwen3.8-Flash-Next"
+    },
+    {
+     "context": 1048576,
+     "id": "Qwen4-35B-A3B"
     }
    ],
    "wire": "openai"
@@ -4330,7 +4354,7 @@
     "AZURE_API_KEY"
    ],
    "base_url": "",
-   "model": "gpt-6.2-sol",
+   "model": "gpt-6.3-astra",
    "models": [
     {
      "context": 1000000,
@@ -4611,6 +4635,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
     },
     {
      "context": 128000,
@@ -4757,7 +4785,7 @@
     "AZURE_COGNITIVE_SERVICES_API_KEY"
    ],
    "base_url": "",
-   "model": "gpt-6.2-sol",
+   "model": "gpt-6.3-astra",
    "models": [
     {
      "context": 1000000,
@@ -5038,6 +5066,10 @@
     {
      "context": 1050000,
      "id": "gpt-6.2-sol"
+    },
+    {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
     },
     {
      "context": 128000,
@@ -5250,6 +5282,10 @@
     },
     {
      "context": 1048576,
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"
+    },
+    {
+     "context": 1048576,
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-Fast"
     },
     {
@@ -5273,7 +5309,7 @@
      "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B"
     },
     {
-     "context": 128072,
+     "context": 131072,
      "id": "openai/gpt-oss-120b"
     },
     {
@@ -5349,11 +5385,11 @@
    "model": "moonshotai/Kimi-K3.1-Pro",
    "models": [
     {
-     "context": 128000,
+     "context": 262144,
      "id": "google/gemma-4-31B-it"
     },
     {
-     "context": 32000,
+     "context": 32768,
      "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
     },
     {
@@ -6091,10 +6127,6 @@
    "model": "zai-org/GLM-5.3",
    "models": [
     {
-     "context": 196000,
-     "id": "MiniMaxAI/MiniMax-M2.5"
-    },
-    {
      "context": 70000,
      "id": "meta-llama/Llama-3.3-70B-Instruct"
     },
@@ -6440,6 +6472,10 @@
     {
      "context": 1000000,
      "id": "z-ai/glm-5.3"
+    },
+    {
+     "context": 1000000,
+     "id": "z-ai/glm-5.3-flash"
     }
    ],
    "url_template": "https://gateway.ai.cloudflare.com/v1/{CLOUDFLARE_ACCOUNT_ID}/{CLOUDFLARE_GATEWAY_ID}/openai",
@@ -7970,6 +8006,10 @@
      "id": "gpt-6.2-sol"
     },
     {
+     "context": 1050000,
+     "id": "gpt-6.3-astra"
+    },
+    {
      "context": 131000,
      "id": "gpt-oss-120b"
     },
@@ -8873,6 +8913,14 @@
     {
      "context": 128000,
      "id": "databricks-meta-llama-3-3-70b-instruct"
+    },
+    {
+     "context": 262144,
+     "id": "databricks-qwen3-next-80b-a3b-instruct"
+    },
+    {
+     "context": 262144,
+     "id": "databricks-qwen35-122b-a10b"
     },
     {
      "context": 1000000,
@@ -10172,10 +10220,6 @@
     },
     {
      "context": 1048576,
-     "id": "glm-5.3-fast"
-    },
-    {
-     "context": 1048576,
      "id": "glm-5.3-flash"
     },
     {
@@ -10492,10 +10536,6 @@
     },
     {
      "context": 1048576,
-     "id": "kimi-k3-fast"
-    },
-    {
-     "context": 1048576,
      "id": "kimi-k3.1-pro"
     },
     {
@@ -10571,7 +10611,7 @@
      "id": "minimax-m3.1-flash"
     },
     {
-     "context": 1000000,
+     "context": 1048576,
      "id": "minimax-m4"
     },
     {
@@ -10958,7 +10998,7 @@
     "EMPIRIOLABS_API_KEY"
    ],
    "base_url": "https://api.empiriolabs.ai/v1",
-   "model": "minimax-m4-highspeed",
+   "model": "fugu-max-v2-0",
    "models": [
     {
      "context": 1000000,
@@ -10983,6 +11023,10 @@
     {
      "context": 1000000,
      "id": "fugu-max"
+    },
+    {
+     "context": 1000000,
+     "id": "fugu-max-v2-0"
     },
     {
      "context": 1000000,
@@ -11764,6 +11808,10 @@
     },
     {
      "context": 1048576,
+     "id": "accounts/fireworks/models/minimax-m4"
+    },
+    {
+     "context": 1048576,
      "id": "accounts/fireworks/models/muse-spark-open"
     },
     {
@@ -12039,6 +12087,10 @@
     {
      "context": 1048576,
      "id": "accounts/fireworks/models/minimax-m3p1-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "accounts/fireworks/models/minimax-m4"
     },
     {
      "context": 1048576,
@@ -13424,7 +13476,7 @@
     "GREENPT_API_KEY"
    ],
    "base_url": "https://api.greenpt.ai/v1",
-   "model": "kimi-k3.1-pro",
+   "model": "deepseek-v4.1-flash-1214",
    "models": [
     {
      "context": 1000000,
@@ -13437,6 +13489,10 @@
     {
      "context": 1000000,
      "id": "deepseek-v4.1-flash-1017"
+    },
+    {
+     "context": 1000000,
+     "id": "deepseek-v4.1-flash-1214"
     },
     {
      "context": 200000,
@@ -16362,6 +16418,10 @@
      "id": "kimi-k3-1-pro"
     },
     {
+     "context": 1048576,
+     "id": "kimi-k3-1-pro-abliterated"
+    },
+    {
      "context": 131072,
      "id": "lyria-3-5"
     },
@@ -17760,7 +17820,7 @@
      "id": "qwen/qwen3-next-80b-a3b-instruct"
     },
     {
-     "context": 262144,
+     "context": 131072,
      "id": "qwen/qwen3-vl-235b-a22b-instruct"
     },
     {
@@ -17788,7 +17848,7 @@
      "id": "qwen/qwen3.5-35b-a3b"
     },
     {
-     "context": 256000,
+     "context": 262144,
      "id": "qwen/qwen3.5-397b-a17b"
     },
     {
@@ -17864,10 +17924,6 @@
      "id": "qwen/qwen3.8-flash"
     },
     {
-     "context": 262144,
-     "id": "qwen/qwen3.8-flash-next"
-    },
-    {
      "context": 1000000,
      "id": "qwen/qwen3.8-max"
     },
@@ -17884,7 +17940,7 @@
      "id": "qwen/qwen3.8-omni-flash"
     },
     {
-     "context": 1048576,
+     "context": 500000,
      "id": "qwen/qwen4-35b-a3b"
     },
     {
@@ -19608,6 +19664,10 @@
      "id": "muse-ember-1.0"
     },
     {
+     "context": 1048576,
+     "id": "muse-ember-1.1"
+    },
+    {
      "context": 131072,
      "id": "muse-glimmer-30b"
     },
@@ -19621,15 +19681,7 @@
     },
     {
      "context": 1048576,
-     "id": "muse-spark-1.2-contributor"
-    },
-    {
-     "context": 1048576,
      "id": "muse-spark-1.3"
-    },
-    {
-     "context": 1048576,
-     "id": "muse-spark-1.3-contributor"
     },
     {
      "context": 1048576,
@@ -19819,7 +19871,7 @@
     "LLMGATEWAY_API_KEY"
    ],
    "base_url": "https://api.llmgateway.io/v1",
-   "model": "inference.net/deepseek-v4.1-flash-1214",
+   "model": "together-ai/deepseek-v4.1-flash-latest",
    "models": [
     {
      "context": 1000000,
@@ -20462,6 +20514,14 @@
      "id": "canopywave/deepseek-v4.1-flash-1017"
     },
     {
+     "context": 1000000,
+     "id": "canopywave/deepseek-v4.1-flash-1214"
+    },
+    {
+     "context": 1000000,
+     "id": "canopywave/deepseek-v4.1-flash-latest"
+    },
+    {
      "context": 200000,
      "id": "canopywave/glm-5.2"
     },
@@ -20524,18 +20584,6 @@
     {
      "context": 1048576,
      "id": "consensusprotocol/deepseek-v4.1-flash"
-    },
-    {
-     "context": 1048576,
-     "id": "consensusprotocol/deepseek-v4.1-flash-1017"
-    },
-    {
-     "context": 1048576,
-     "id": "consensusprotocol/deepseek-v4.1-flash-1214"
-    },
-    {
-     "context": 1048576,
-     "id": "consensusprotocol/deepseek-v4.1-flash-latest"
     },
     {
      "context": 1048576,
@@ -20979,15 +21027,11 @@
     },
     {
      "context": 1048576,
-     "id": "meta-contributor/muse-spark-1.2-contributor"
-    },
-    {
-     "context": 1048576,
-     "id": "meta-contributor/muse-spark-1.3-contributor"
-    },
-    {
-     "context": 1048576,
      "id": "meta/muse-ember-1.0"
+    },
+    {
+     "context": 1048576,
+     "id": "meta/muse-ember-1.1"
     },
     {
      "context": 1048576,
@@ -21686,6 +21730,14 @@
      "id": "together-ai/deepseek-v4.1-flash-1017"
     },
     {
+     "context": 1048576,
+     "id": "together-ai/deepseek-v4.1-flash-1214"
+    },
+    {
+     "context": 1048576,
+     "id": "together-ai/deepseek-v4.1-flash-latest"
+    },
+    {
      "context": 202752,
      "id": "together-ai/glm-4.7"
     },
@@ -22329,7 +22381,7 @@
     "LYCEUM_API_KEY"
    ],
    "base_url": "https://api.lyceum.technology/openai/v1",
-   "model": "moonshotai/kimi-k3.1-pro",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
    "models": [
     {
      "context": 1048576,
@@ -22338,6 +22390,14 @@
     {
      "context": 1048576,
      "id": "deepseek/deepseek-v4.1-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek/deepseek-v4.1-flash-1214"
     },
     {
      "context": 1048576,
@@ -22488,6 +22548,10 @@
    "model": "deepseek-v4.1-flash-1214",
    "models": [
     {
+     "context": 1048576,
+     "id": "amazon-ergo"
+    },
+    {
      "context": 1000000,
      "id": "deepseek-v4-flash-0731"
     },
@@ -22518,6 +22582,10 @@
     {
      "context": 262144,
      "id": "kimi-k2.7-code"
+    },
+    {
+     "context": 1048576,
+     "id": "kimi-k3.1-pro"
     }
    ],
    "wire": "openai"
@@ -23230,12 +23298,24 @@
      "id": "MiniMax-M2.7:web"
     },
     {
+     "context": 128000,
+     "id": "bytedance-seed-2-0-code"
+    },
+    {
      "context": 1000000,
      "id": "deepseek-v4-flash:web"
     },
     {
      "context": 256000,
      "id": "gemma-4-31b:web"
+    },
+    {
+     "context": 200000,
+     "id": "glm-5.2:web"
+    },
+    {
+     "context": 128000,
+     "id": "gpt-5-4-mini"
     },
     {
      "context": 128000,
@@ -23256,6 +23336,10 @@
     {
      "context": 256000,
      "id": "qwen3-coder-480b-a35b-instruct"
+    },
+    {
+     "context": 32000,
+     "id": "venice-uncensored"
     },
     {
      "context": 1000000,
@@ -24604,14 +24688,6 @@
      "id": "lyber/kimi-k3.1-pro-abliterated"
     },
     {
-     "context": 1048576,
-     "id": "lyber/ling-3.1-flash-abliterated"
-    },
-    {
-     "context": 1048576,
-     "id": "lyber/ling-3.2-flash-abliterated"
-    },
-    {
      "context": 16384,
      "id": "meganova-ai/manta-flash-1.0"
     },
@@ -24676,16 +24752,8 @@
      "id": "meta/muse-spark-1.2"
     },
     {
-     "context": 1000000,
-     "id": "meta/muse-spark-1.2-contributor"
-    },
-    {
      "context": 1048576,
      "id": "meta/muse-spark-1.3"
-    },
-    {
-     "context": 1048576,
-     "id": "meta/muse-spark-1.3-contributor"
     },
     {
      "context": 1048576,
@@ -25092,15 +25160,15 @@
      "id": "openai/gpt-6.3-astra"
     },
     {
-     "context": 1050000,
+     "context": 922000,
      "id": "openai/gpt-astra-latest"
     },
     {
-     "context": 1050000,
+     "context": 922000,
      "id": "openai/gpt-chat-latest"
     },
     {
-     "context": 1050000,
+     "context": 922000,
      "id": "openai/gpt-latest"
     },
     {
@@ -25120,7 +25188,7 @@
      "id": "openai/gpt-oss-safeguard-20b"
     },
     {
-     "context": 1050000,
+     "context": 922000,
      "id": "openai/gpt-sol-latest"
     },
     {
@@ -25967,7 +26035,7 @@
     "NEARAI_API_KEY"
    ],
    "base_url": "https://cloud-api.near.ai/v1",
-   "model": "openai/gpt-6.3-astra",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
    "models": [
     {
      "context": 32768,
@@ -26058,6 +26126,14 @@
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated"
     },
     {
+     "context": 1048576,
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"
+    },
+    {
      "context": 128000,
      "id": "deepseek/deepseek-v3.2"
     },
@@ -26100,10 +26176,6 @@
     {
      "context": 1048576,
      "id": "moonshotai/kimi-k3"
-    },
-    {
-     "context": 1048576,
-     "id": "moonshotai/kimi-k3.1-pro"
     },
     {
      "context": 1047576,
@@ -27041,6 +27113,10 @@
     {
      "context": 1048576,
      "id": "zai-org/glm-5.3-flashX"
+    },
+    {
+     "context": 1048576,
+     "id": "zai-org/glm-5.4"
     }
    ],
    "wire": "openai"
@@ -29389,6 +29465,10 @@
      "id": "inference-net/schematron-v2-turbo"
     },
     {
+     "context": 32000,
+     "id": "juice/juice-1"
+    },
+    {
      "context": 261795,
      "id": "kt/midm-k-3.0-pro"
     },
@@ -30047,10 +30127,6 @@
     {
      "context": 1000000,
      "id": "qwen/qwen3.8-flash"
-    },
-    {
-     "context": 262144,
-     "id": "qwen/qwen3.8-flash-next"
     },
     {
      "context": 1000000,
@@ -32878,11 +32954,15 @@
     "PRIVATEMODE_API_KEY"
    ],
    "base_url": "http://localhost:8080/v1",
-   "model": "glm-flash-latest",
+   "model": "deepseek-v4.1-flash",
    "models": [
     {
      "context": 8192,
      "id": "deepseek-ocr-2"
+    },
+    {
+     "context": 1000000,
+     "id": "deepseek-v4.1-flash"
     },
     {
      "context": 1000000,
@@ -33953,6 +34033,10 @@
      "id": "gpt-6.3-astra"
     },
     {
+     "context": 1050000,
+     "id": "gpt-6.3-astra@eu"
+    },
+    {
      "context": 2000000,
      "id": "grok-4.2-beta"
     },
@@ -34586,7 +34670,7 @@
     "SARVAM_API_KEY"
    ],
    "base_url": "https://api.sarvam.ai/v2",
-   "model": "deepseekv4.1-flash-1017-interactive",
+   "model": "deepseekv4.1-flash-1214",
    "models": [
     {
      "context": 1048576,
@@ -34595,6 +34679,10 @@
     {
      "context": 1048576,
      "id": "deepseekv4.1-flash-1017-interactive"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseekv4.1-flash-1214"
     },
     {
      "context": 262144,
@@ -34607,6 +34695,10 @@
     {
      "context": 1048576,
      "id": "glm5.3-flash"
+    },
+    {
+     "context": 262144,
+     "id": "qwen38-27b"
     },
     {
      "context": 128000,
@@ -36969,7 +37061,7 @@
     "TENSORX_API_KEY"
    ],
    "base_url": "https://api.tensorx.ai/v1",
-   "model": "qwen/qwen4-35b-a3b",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
    "models": [
     {
      "context": 164000,
@@ -36998,6 +37090,10 @@
     {
      "context": 1048576,
      "id": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek/deepseek-v4.1-flash-1214"
     },
     {
      "context": 196608,
@@ -37191,8 +37287,12 @@
     "THEROUTER_API_KEY"
    ],
    "base_url": "https://api.therouter.ai/v1",
-   "model": "openai/gpt-4o-mini",
+   "model": "anthropic/claude-haiku-4.5",
    "models": [
+    {
+     "context": 200000,
+     "id": "anthropic/claude-haiku-4.5"
+    },
     {
      "context": 128000,
      "id": "openai/gpt-4o-mini"
@@ -37383,11 +37483,15 @@
     "TINFOIL_API_KEY"
    ],
    "base_url": "https://inference.tinfoil.sh/v1",
-   "model": "inkling-2-small",
+   "model": "deepseek-v4-1-flash-1214",
    "models": [
     {
      "context": 1048576,
      "id": "deepseek-v4-1-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek-v4-1-flash-1214"
     },
     {
      "context": 262144,
@@ -38593,6 +38697,10 @@
     },
     {
      "context": 1000000,
+     "id": "abliteration-abliterated-model-large-flash-v2"
+    },
+    {
+     "context": 1000000,
      "id": "abliteration-abliterated-model-large-v2"
     },
     {
@@ -39322,14 +39430,6 @@
    "models": [
     {
      "context": 1048576,
-     "id": "deepseek-v4-1-flash-1214-261214"
-    },
-    {
-     "context": 1048576,
-     "id": "deepseek-v4-1-flash-1214-economy-261214"
-    },
-    {
-     "context": 1048576,
      "id": "deepseek-v4-1-flash-260910"
     },
     {
@@ -39338,7 +39438,15 @@
     },
     {
      "context": 1048576,
+     "id": "deepseek-v4-1-flash-261214"
+    },
+    {
+     "context": 1048576,
      "id": "deepseek-v4-1-flash-economy-261017"
+    },
+    {
+     "context": 1048576,
+     "id": "deepseek-v4-1-flash-economy-261214"
     },
     {
      "context": 1048576,

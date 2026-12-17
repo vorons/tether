@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "sarvam",
  "models": [
   {
@@ -9,6 +9,10 @@
   {
    "context": 1048576,
    "id": "deepseekv4.1-flash-1017-interactive"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseekv4.1-flash-1214"
   },
   {
    "context": 262144,
@@ -21,6 +25,10 @@
   {
    "context": 1048576,
    "id": "glm5.3-flash"
+  },
+  {
+   "context": 262144,
+   "id": "qwen38-27b"
   },
   {
    "context": 128000,

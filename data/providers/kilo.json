@@ -1,5 +1,5 @@
 {
- "generated_at": 1797434555,
+ "generated_at": 1797505012,
  "id": "kilo",
  "models": [
   {
@@ -1275,7 +1275,7 @@
    "id": "qwen/qwen3-next-80b-a3b-instruct"
   },
   {
-   "context": 262144,
+   "context": 131072,
    "id": "qwen/qwen3-vl-235b-a22b-instruct"
   },
   {
@@ -1303,7 +1303,7 @@
    "id": "qwen/qwen3.5-35b-a3b"
   },
   {
-   "context": 256000,
+   "context": 262144,
    "id": "qwen/qwen3.5-397b-a17b"
   },
   {
@@ -1379,10 +1379,6 @@
    "id": "qwen/qwen3.8-flash"
   },
   {
-   "context": 262144,
-   "id": "qwen/qwen3.8-flash-next"
-  },
-  {
    "context": 1000000,
    "id": "qwen/qwen3.8-max"
   },
@@ -1399,7 +1395,7 @@
    "id": "qwen/qwen3.8-omni-flash"
   },
   {
-   "context": 1048576,
+   "context": 500000,
    "id": "qwen/qwen4-35b-a3b"
   },
   {
