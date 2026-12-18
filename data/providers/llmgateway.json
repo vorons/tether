@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "llmgateway",
  "models": [
   {
@@ -125,6 +125,10 @@
   {
    "context": 1050000,
    "id": "deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214-abliterated"
   },
   {
    "context": 1048576,
@@ -675,6 +679,14 @@
    "id": "ministral-8b-2512"
   },
   {
+   "context": 1048576,
+   "id": "mistral-5-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "mistral-5-nano"
+  },
+  {
    "context": 262144,
    "id": "mistral-large-2512"
   },
@@ -689,6 +701,10 @@
   {
    "context": 262144,
    "id": "mistral-medium-3-5"
+  },
+  {
+   "context": 131072,
+   "id": "mistral-nemo"
   },
   {
    "context": 128000,

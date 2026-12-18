@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "nano-gpt",
  "models": [
   {
@@ -447,10 +447,6 @@
    "id": "astorias/kimi-k3.1-pro-uncensored"
   },
   {
-   "context": 1048576,
-   "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr"
-  },
-  {
    "context": 1000000,
    "id": "auto-model"
   },
@@ -479,7 +475,7 @@
    "id": "bytedance-seed/seed-2-1-turbo"
   },
   {
-   "context": 262144,
+   "context": 62000,
    "id": "bytedance-seed/seed-2.0-code"
   },
   {
@@ -739,20 +735,8 @@
    "id": "gemini-3-pro-image-preview"
   },
   {
-   "context": 131072,
+   "context": 32768,
    "id": "gemma-4-12b-it"
-  },
-  {
-   "context": 131072,
-   "id": "gemma-4-12b-it-semancer"
-  },
-  {
-   "context": 131072,
-   "id": "gemma-4-12b-it-starry-ocean"
-  },
-  {
-   "context": 131072,
-   "id": "gemma-4-12b-it-station-keeper"
   },
   {
    "context": 262144,
@@ -817,10 +801,6 @@
   {
    "context": 262144,
    "id": "gemma-4-31b-it-scarlet"
-  },
-  {
-   "context": 262144,
-   "id": "google/diffusiongemma"
   },
   {
    "context": 1048576,
@@ -925,10 +905,6 @@
   {
    "context": 262144,
    "id": "google/gemma-4-31b-it:thinking"
-  },
-  {
-   "context": 32768,
-   "id": "google/gemma4-31b-splituntied"
   },
   {
    "context": 1048576,
@@ -1167,7 +1143,7 @@
    "id": "microsoft/wizardlm-2-8x22b"
   },
   {
-   "context": 512000,
+   "context": 1000000,
    "id": "minimax/minimax-latest"
   },
   {
@@ -1699,6 +1675,10 @@
    "id": "perceptron/perceptron-mk1.5"
   },
   {
+   "context": 1048576,
+   "id": "perplexity/hydra-1-flash"
+  },
+  {
    "context": 8192,
    "id": "phi-4-mini-instruct"
   },
@@ -1871,10 +1851,6 @@
    "id": "qwen/qwen3.6-flash"
   },
   {
-   "context": 245760,
-   "id": "qwen/qwen3.6-max-preview"
-  },
-  {
    "context": 991808,
    "id": "qwen/qwen3.6-plus"
   },
@@ -1915,10 +1891,6 @@
    "id": "qwen/qwen3.8-27b-cybersecurity"
   },
   {
-   "context": 262144,
-   "id": "qwen/qwen3.8-27b-darkidol"
-  },
-  {
    "context": 1048576,
    "id": "qwen/qwen3.8-27b-fable"
   },
@@ -1933,10 +1905,6 @@
   {
    "context": 262144,
    "id": "qwen/qwen3.8-27b-kiwen"
-  },
-  {
-   "context": 262144,
-   "id": "qwen/qwen3.8-27b-novelist"
   },
   {
    "context": 1048576,
@@ -2035,10 +2003,6 @@
    "id": "relace/relace-search"
   },
   {
-   "context": 16384,
-   "id": "ricursiveai/ripple-65b-preview"
-  },
-  {
    "context": 262144,
    "id": "routerhub/gemma-4-26b-uncensored"
   },
@@ -2053,18 +2017,6 @@
   {
    "context": 1000000,
    "id": "routerhub/qwen4-uncensored-roleplay"
-  },
-  {
-   "context": 1000000,
-   "id": "sakana/fugu-max"
-  },
-  {
-   "context": 1000000,
-   "id": "sakana/fugu-ultra"
-  },
-  {
-   "context": 1000000,
-   "id": "sakana/fugu-ultra-v1.1"
   },
   {
    "context": 131072,

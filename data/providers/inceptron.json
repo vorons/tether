@@ -1,10 +1,14 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "inceptron",
  "models": [
   {
    "context": 1048576,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "context": 262144,

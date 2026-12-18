@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "sensenova",
  "models": [
   {
@@ -25,6 +25,10 @@
   {
    "context": 262144,
    "id": "sensenova-6.8-flash-lite"
+  },
+  {
+   "context": 1048576,
+   "id": "sensenova-6.9-flash"
   }
  ],
  "schema": 1

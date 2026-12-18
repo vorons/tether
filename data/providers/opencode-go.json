@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "opencode-go",
  "models": [
   {
@@ -91,7 +91,7 @@
    "id": "hy4-preview"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "iceman-contributor-free"
   },
   {

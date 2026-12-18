@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -824,6 +824,10 @@
   },
   {
    "context": 131072,
+   "id": "deepinfra/mistral-nemo"
+  },
+  {
+   "context": 131072,
    "id": "deepinfra/muse-glimmer-30b"
   },
   {
@@ -1251,6 +1255,14 @@
    "id": "mistral/ministral-8b-2512"
   },
   {
+   "context": 1048576,
+   "id": "mistral/mistral-5-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "mistral/mistral-5-nano"
+  },
+  {
    "context": 262144,
    "id": "mistral/mistral-large-2512"
   },
@@ -1313,6 +1325,10 @@
   {
    "context": 1048576,
    "id": "morph/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "morph/deepseek-v4.1-flash-1214-abliterated"
   },
   {
    "context": 1048576,
@@ -1576,6 +1592,14 @@
   },
   {
    "context": 1048576,
+   "id": "reka-ai/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "reka-ai/deepseek-v4.1-flash-latest"
+  },
+  {
+   "context": 1048576,
    "id": "reka-ai/ergo-1.0"
   },
   {
@@ -1620,15 +1644,15 @@
   },
   {
    "context": 1048576,
-   "id": "runware/deepseek-v4-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "runware/deepseek-v4.1-flash"
-  },
-  {
-   "context": 1048576,
    "id": "runware/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "runware/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "runware/deepseek-v4.1-flash-latest"
   },
   {
    "context": 262144,
@@ -1645,10 +1669,6 @@
   {
    "context": 1000000,
    "id": "runware/glm-5.3-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "runware/kimi-k3"
   },
   {
    "context": 950000,
@@ -1671,16 +1691,20 @@
    "id": "sakana/sakana-namazu"
   },
   {
-   "context": 1048576,
-   "id": "sciforium/deepseek-v4.1-flash-1017"
-  },
-  {
    "context": 1000000,
    "id": "scx-ai-gp/deepseek-v4.1-flash"
   },
   {
    "context": 1050000,
    "id": "scx-ai-gp/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1050000,
+   "id": "scx-ai-gp/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1050000,
+   "id": "scx-ai-gp/deepseek-v4.1-flash-latest"
   },
   {
    "context": 1000000,

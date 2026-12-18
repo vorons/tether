@@ -1,7 +1,11 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "tencent-token-plan-intl",
  "models": [
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1214"
+  },
   {
    "context": 1000000,
    "id": "deepseek/deepseek-flash"
@@ -36,6 +40,10 @@
   },
   {
    "context": 1048576,
+   "id": "kimi-k2.8-preview"
+  },
+  {
+   "context": 1048576,
    "id": "kimi-k3"
   },
   {
@@ -53,6 +61,18 @@
   {
    "context": 1000000,
    "id": "minimax-m3.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax-m4-highspeed"
+  },
+  {
+   "context": 1000000,
+   "id": "step-5"
   }
  ],
  "schema": 1

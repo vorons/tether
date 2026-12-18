@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "saygm",
  "models": [
   {
@@ -72,7 +72,15 @@
   },
   {
    "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214-tee"
+  },
+  {
+   "context": 1048576,
    "id": "ergo-1.0"
+  },
+  {
+   "context": 1048576,
+   "id": "ergo-1.0-tee"
   },
   {
    "context": 65536,
@@ -125,6 +133,10 @@
   {
    "context": 131072,
    "id": "gemini-nano-banana-2.1"
+  },
+  {
+   "context": 262144,
+   "id": "gemma-4-26b-a4b-it-tee"
   },
   {
    "context": 131072,
@@ -241,6 +253,10 @@
   {
    "context": 200000,
    "id": "o3"
+  },
+  {
+   "context": 262144,
+   "id": "qwen3.5-27b-tee"
   },
   {
    "context": 262144,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "commandcode",
  "models": [
   {
@@ -220,15 +220,7 @@
   },
   {
    "context": 1048576,
-   "id": "meta/muse-spark-1.2-contributor"
-  },
-  {
-   "context": 1048576,
    "id": "meta/muse-spark-1.3"
-  },
-  {
-   "context": 1048576,
-   "id": "meta/muse-spark-1.3-contributor"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "crusoe",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "context": 262144,

@@ -1,10 +1,14 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "hetzner",
  "models": [
   {
    "context": 262144,
    "id": "Aleph-Alpha/Kolibri-1"
+  },
+  {
+   "context": 1048576,
+   "id": "Qwen/Qwen4-35B-A3B"
   },
   {
    "context": 1048576,

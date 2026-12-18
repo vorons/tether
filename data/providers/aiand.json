@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "aiand",
  "models": [
   {
@@ -33,10 +33,6 @@
   {
    "context": 1048576,
    "id": "moonshotai/kimi-k3.1-pro"
-  },
-  {
-   "context": 262144,
-   "id": "motif-technologies/motif-3"
   },
   {
    "context": 131072,

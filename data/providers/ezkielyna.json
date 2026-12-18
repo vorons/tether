@@ -1,7 +1,11 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "ezkielyna",
  "models": [
+  {
+   "context": 128000,
+   "id": "command-a-plus"
+  },
   {
    "context": 1000000,
    "id": "deepseek-v4-pro"
@@ -11,12 +15,36 @@
    "id": "deepseek-v4.1-flash"
   },
   {
+   "context": 1048576,
+   "id": "gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-hydrogen"
+  },
+  {
    "context": 1000000,
    "id": "glm-5.3"
   },
   {
    "context": 1000000,
    "id": "glm-5.3-flash"
+  },
+  {
+   "context": 524288,
+   "id": "inkling-2-small"
+  },
+  {
+   "context": 1000000,
+   "id": "nvidia-nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen3.7-plus"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen4-max"
   },
   {
    "context": 1000000,

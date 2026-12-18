@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "hostinger-router",
  "models": [
   {
@@ -23,7 +23,7 @@
    "id": "claude-sonnet-5"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "deepseek-v4.1-flash"
   },
   {

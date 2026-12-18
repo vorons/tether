@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "thinkingmachines",
  "models": [
   {
@@ -65,6 +65,10 @@
   {
    "context": 262144,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144"
+  },
+  {
+   "context": 262144,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving"
   },
   {
    "context": 262144,

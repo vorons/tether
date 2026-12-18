@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "orcarouter",
  "models": [
   {
@@ -76,10 +76,6 @@
   },
   {
    "context": 1000000,
-   "id": "deepseek/deepseek-v4-flash-free"
-  },
-  {
-   "context": 1000000,
    "id": "deepseek/deepseek-v4-flash-vision-exp"
   },
   {
@@ -101,6 +97,10 @@
   {
    "context": 1000000,
    "id": "deepseek/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek/deepseek-v4.1-flash-1214-free"
   },
   {
    "context": 1048576,
@@ -501,10 +501,6 @@
   {
    "context": 256000,
    "id": "tencent/hy3"
-  },
-  {
-   "context": 256000,
-   "id": "tencent/hy3-free"
   },
   {
    "context": 1048576,

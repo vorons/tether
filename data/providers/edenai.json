@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "edenai",
  "models": [
   {
@@ -721,6 +721,14 @@
   {
    "context": 262144,
    "id": "ministral-8b-2512"
+  },
+  {
+   "context": 1048576,
+   "id": "mistral-5-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "mistral-5-nano"
   },
   {
    "context": 131072,

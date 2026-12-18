@@ -1,34 +1,50 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "modelscope",
  "models": [
   {
    "context": 262144,
-   "id": "Qwen/Qwen3-235B-A22B-Instruct-2507"
+   "id": "Qwen/Qwen3.5-122B-A10B"
   },
   {
    "context": 262144,
-   "id": "Qwen/Qwen3-235B-A22B-Thinking-2507"
+   "id": "Qwen/Qwen3.5-27B"
   },
   {
    "context": 262144,
-   "id": "Qwen/Qwen3-30B-A3B-Instruct-2507"
+   "id": "Qwen/Qwen3.5-35B-A3B"
   },
   {
    "context": 262144,
-   "id": "Qwen/Qwen3-30B-A3B-Thinking-2507"
+   "id": "Qwen/Qwen3.5-397B-A17B"
   },
   {
    "context": 262144,
-   "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+   "id": "Qwen/Qwen3.8-27B"
   },
   {
-   "context": 131072,
-   "id": "ZhipuAI/GLM-4.5"
+   "context": 262144,
+   "id": "Qwen/Qwen3.8-Flash-Next"
   },
   {
-   "context": 202752,
-   "id": "ZhipuAI/GLM-4.6"
+   "context": 1048576,
+   "id": "Qwen/Qwen4-35B-A3B"
+  },
+  {
+   "context": 1000000,
+   "id": "ZhipuAI/GLM-5.2"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4-Pro-0813"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "chutes",
  "models": [
   {
@@ -41,6 +41,10 @@
   {
    "context": 1048576,
    "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"
+  },
+  {
+   "context": 1048576,
+   "id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -393,6 +393,10 @@
   {
    "context": 200000,
    "id": "in.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  {
+   "context": 1000000,
+   "id": "in.anthropic.claude-haiku-5-5"
   },
   {
    "context": 1000000,

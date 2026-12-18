@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "nvidia",
  "models": [
   {
@@ -43,7 +43,7 @@
    "id": "nvidia/ising-calibration-1.5-31b"
   },
   {
-   "context": 128000,
+   "context": 8192,
    "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
   },
   {
@@ -61,10 +61,6 @@
   {
    "context": 65536,
    "id": "nvidia/nemotron-3.5-bolt-e4b"
-  },
-  {
-   "context": 131072,
-   "id": "nvidia/nemotron-3.5-content-safety"
   },
   {
    "context": 262144,

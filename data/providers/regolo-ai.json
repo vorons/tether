@@ -1,5 +1,5 @@
 {
- "generated_at": 1797505012,
+ "generated_at": 1797589881,
  "id": "regolo-ai",
  "models": [
   {
@@ -15,6 +15,10 @@
    "id": "deepseek-ocr-2"
   },
   {
+   "context": 750000,
+   "id": "deepseek-v4.1-flash"
+  },
+  {
    "context": 448,
    "id": "faster-whisper-large-v3"
   },
@@ -25,6 +29,10 @@
   {
    "context": 96000,
    "id": "glm5.2"
+  },
+  {
+   "context": 750000,
+   "id": "glm5.3"
   },
   {
    "context": 128000,
