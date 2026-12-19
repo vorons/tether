@@ -1,19 +1,7 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "nvidia",
  "models": [
-  {
-   "context": 0,
-   "id": "black-forest-labs/flux.1-dev"
-  },
-  {
-   "context": 0,
-   "id": "black-forest-labs/flux_1-kontext-dev"
-  },
-  {
-   "context": 0,
-   "id": "black-forest-labs/flux_1-schnell"
-  },
   {
    "context": 0,
    "id": "black-forest-labs/flux_2-klein-4b"

@@ -1,7 +1,11 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "phala",
  "models": [
+  {
+   "context": 8192,
+   "id": "ath-maas/ovisocr3"
+  },
   {
    "context": 163840,
    "id": "deepseek/deepseek-v3.2"
@@ -13,6 +17,10 @@
   {
    "context": 1048576,
    "id": "deepseek/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214"
   },
   {
    "context": 262144,
@@ -31,15 +39,51 @@
    "id": "moonshotai/kimi-k3"
   },
   {
+   "context": 1048576,
+   "id": "moonshotai/kimi-k3.1-pro"
+  },
+  {
    "context": 131072,
    "id": "openai/gpt-oss-120b"
+  },
+  {
+   "context": 8192,
+   "id": "paddlepaddle/paddleocr-vl-1.6"
+  },
+  {
+   "context": 1048576,
+   "id": "phala/deepseek-v4.1-flash-1017-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "phala/deepseek-v4.1-flash-1214-uncensored"
+  },
+  {
+   "context": 262144,
+   "id": "phala/gemma-4-26b-a4b-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "phala/glm-5.3-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "phala/kimi-k3.1-pro-uncensored"
+  },
+  {
+   "context": 1000000,
+   "id": "phala/qwen3.8-27b-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "phala/qwen4-35b-a3b-uncensored"
   },
   {
    "context": 32768,
    "id": "qwen/qwen-2.5-7b-instruct"
   },
   {
-   "context": 128000,
+   "context": 16384,
    "id": "qwen/qwen3-vl-30b-a3b-instruct"
   },
   {
@@ -63,6 +107,14 @@
    "id": "qwen/qwen3.8-27b"
   },
   {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b"
+  },
+  {
+   "context": 8192,
+   "id": "xiaomi/xiaomi-ocr-0"
+  },
+  {
    "context": 202752,
    "id": "z-ai/glm-5.1"
   },
@@ -77,6 +129,10 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.3-flash"
+  },
+  {
+   "context": 8192,
+   "id": "z-ai/glm-ocr"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -217,10 +217,6 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-5-5"
-  },
-  {
-   "context": 500000,
-   "id": "atlascloud/grok-4-5"
   },
   {
    "context": 1000000,
@@ -716,6 +712,18 @@
   },
   {
    "context": 1048576,
+   "id": "consensusprotocol/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "consensusprotocol/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "consensusprotocol/deepseek-v4.1-flash-latest"
+  },
+  {
+   "context": 1048576,
    "id": "consensusprotocol/deepseek-v4.1-flash-uncensored"
   },
   {
@@ -725,6 +733,10 @@
   {
    "context": 1048576,
    "id": "consensusprotocol/glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "consensusprotocol/glm-5.3-flash-cybersecurity"
   },
   {
    "context": 128000,
@@ -1020,6 +1032,10 @@
   },
   {
    "context": 1048576,
+   "id": "google-ai-studio/gemini-helium"
+  },
+  {
+   "context": 1048576,
    "id": "google-ai-studio/gemini-pro-latest"
   },
   {
@@ -1069,6 +1085,10 @@
   {
    "context": 1048576,
    "id": "google-vertex/gemini-4-neon"
+  },
+  {
+   "context": 1048576,
+   "id": "google-vertex/gemini-helium"
   },
   {
    "context": 1048576,

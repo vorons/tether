@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "saygm",
  "models": [
   {
@@ -69,6 +69,10 @@
   {
    "context": 1000000,
    "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1214"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "chutes",
  "models": [
   {
@@ -37,10 +37,6 @@
   {
    "context": 131072,
    "id": "coder3101/gemma-4-31B-it-heretic-TEE"
-  },
-  {
-   "context": 1048576,
-   "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"
   },
   {
    "context": 1048576,

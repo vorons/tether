@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "longcat",
  "models": [
   {
@@ -9,6 +9,10 @@
   {
    "context": 1048576,
    "id": "LongCat-2.5"
+  },
+  {
+   "context": 1048576,
+   "id": "LongCat-2.6-Flash-Preview"
   }
  ],
  "schema": 1

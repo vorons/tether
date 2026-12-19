@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "302ai",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 1000000,
    "id": "claude-fable-5-1"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-fable-5-2"
   },
   {
    "context": 200000,
@@ -219,6 +223,14 @@
    "id": "gemini-4-argon"
   },
   {
+   "context": 1048576,
+   "id": "gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-hydrogen"
+  },
+  {
    "context": 131072,
    "id": "glm-4.5"
   },
@@ -375,6 +387,18 @@
    "id": "gpt-6.1-sol"
   },
   {
+   "context": 1050000,
+   "id": "gpt-6.1-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.2-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.2-sol"
+  },
+  {
    "context": 2000000,
    "id": "grok-4-1-fast-reasoning"
   },
@@ -509,6 +533,10 @@
   {
    "context": 1000000,
    "id": "qwen3.8-max"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen4-max"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "stepfun-ai",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 0,
    "id": "stepaudio-2.5-tts"
+  },
+  {
+   "context": 0,
+   "id": "stepaudio-3-chat"
   }
  ],
  "schema": 1

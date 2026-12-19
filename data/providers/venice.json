@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "venice",
  "models": [
   {
@@ -185,6 +185,10 @@
   {
    "context": 1000000,
    "id": "gemini-4-neon"
+  },
+  {
+   "context": 1000000,
+   "id": "gemini-helium"
   },
   {
    "context": 1048576,
@@ -509,10 +513,6 @@
   {
    "context": 1048576,
    "id": "z-ai-glm-5-3-flash"
-  },
-  {
-   "context": 200000,
-   "id": "z-ai-glm-5-turbo"
   },
   {
    "context": 200000,

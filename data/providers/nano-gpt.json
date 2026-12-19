@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "nano-gpt",
  "models": [
   {
@@ -140,11 +140,11 @@
   },
   {
    "context": 1048576,
-   "id": "TEE/deepseek-v4.1-flash-1017-uncensored"
+   "id": "TEE/deepseek-v4.1-flash-1214"
   },
   {
    "context": 1048576,
-   "id": "TEE/deepseek-v4.1-flash-1214"
+   "id": "TEE/deepseek-v4.1-flash-1214-uncensored"
   },
   {
    "context": 1048576,
@@ -205,6 +205,10 @@
   {
    "context": 262144,
    "id": "TEE/kimi-k3.1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "TEE/kimi-k3.1-pro-uncensored"
   },
   {
    "context": 128000,
@@ -864,6 +868,10 @@
   },
   {
    "context": 1048576,
+   "id": "google/gemini-4-helium"
+  },
+  {
+   "context": 1048576,
    "id": "google/gemini-4-hydrogen"
   },
   {
@@ -909,6 +917,10 @@
   {
    "context": 1048576,
    "id": "heabsy/cyberheabsy"
+  },
+  {
+   "context": 1048576,
+   "id": "heabsy/deepseek-v4.1-flash-1214-uncensored"
   },
   {
    "context": 1048576,
@@ -1213,6 +1225,14 @@
   {
    "context": 262144,
    "id": "mistralai/ministral-8b-2512"
+  },
+  {
+   "context": 1048576,
+   "id": "mistralai/mistral-5-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "mistralai/mistral-5-nano"
   },
   {
    "context": 524288,
@@ -1691,6 +1711,10 @@
    "id": "pokee-isaac"
   },
   {
+   "context": 1048576,
+   "id": "prime-intellect/intellect-4"
+  },
+  {
    "context": 262144,
    "id": "prism-ml/ternary-bonsai-2-27b"
   },
@@ -2083,7 +2107,7 @@
    "id": "thinkingmachines/Inkling-Small:thinking"
   },
   {
-   "context": 1040000,
+   "context": 1048000,
    "id": "thinkingmachines/inkling"
   },
   {
@@ -2095,7 +2119,7 @@
    "id": "thinkingmachines/inkling-2-small"
   },
   {
-   "context": 1040000,
+   "context": 1048000,
    "id": "thinkingmachines/inkling:thinking"
   },
   {
@@ -2211,28 +2235,12 @@
    "id": "z-ai/GLM-4.5-Air:thinking"
   },
   {
-   "context": 128000,
-   "id": "z-ai/GLM-4.5:thinking"
-  },
-  {
    "context": 204800,
    "id": "z-ai/GLM-4.6-turbo"
   },
   {
    "context": 204800,
    "id": "z-ai/GLM-4.6-turbo:thinking"
-  },
-  {
-   "context": 128000,
-   "id": "z-ai/glm-4.5"
-  },
-  {
-   "context": 65536,
-   "id": "z-ai/glm-4.5v"
-  },
-  {
-   "context": 65536,
-   "id": "z-ai/glm-4.5v:thinking"
   },
   {
    "context": 200000,
@@ -2289,10 +2297,6 @@
   {
    "context": 200000,
    "id": "z-ai/glm-5-original:thinking"
-  },
-  {
-   "context": 202800,
-   "id": "z-ai/glm-5-turbo"
   },
   {
    "context": 204800,

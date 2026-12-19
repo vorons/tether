@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "requesty",
  "models": [
   {
@@ -197,14 +197,6 @@
   {
    "context": 1000000,
    "id": "deepseek-v4-pro-0813"
-  },
-  {
-   "context": 1048576,
-   "id": "deepseek-v4-pro-0813@eu"
-  },
-  {
-   "context": 1048576,
-   "id": "deepseek-v4-pro@eu"
   },
   {
    "context": 1048576,
@@ -724,10 +716,6 @@
   },
   {
    "context": 1048576,
-   "id": "minimax-m3.1-flash@eu"
-  },
-  {
-   "context": 1048576,
    "id": "minimax-m3@eu"
   },
   {
@@ -821,10 +809,6 @@
   {
    "context": 262144,
    "id": "qwen3.8-2.4T-A95B"
-  },
-  {
-   "context": 1000000,
-   "id": "qwen3.8-2.4T-A95B@eu"
   },
   {
    "context": 1048576,

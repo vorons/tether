@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "empiriolabs",
  "models": [
   {
@@ -285,6 +285,10 @@
   {
    "context": 1048576,
    "id": "step-5"
+  },
+  {
+   "context": 262144,
+   "id": "stepaudio-3-chat"
   }
  ],
  "schema": 1

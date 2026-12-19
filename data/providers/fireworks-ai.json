@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "fireworks-ai",
  "models": [
   {
@@ -81,6 +81,10 @@
   {
    "context": 262144,
    "id": "accounts/fireworks/models/qwen4-max"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/models/ultramarine-1-flash"
   },
   {
    "context": 1048576,
@@ -261,6 +265,10 @@
   {
    "context": 512000,
    "id": "accounts/fireworks/routers/minimax-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/minimax-m3p1-flash-spot"
   },
   {
    "context": 1048576,

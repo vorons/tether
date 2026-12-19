@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "wandb",
  "models": [
   {
@@ -13,6 +13,10 @@
   {
    "context": 262144,
    "id": "Qwen/Qwen3.8-27B"
+  },
+  {
+   "context": 1048576,
+   "id": "Qwen/Qwen4-35B-A3B"
   },
   {
    "context": 161000,

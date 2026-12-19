@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "cloudflare-ai-gateway",
  "models": [
   {
@@ -83,6 +83,10 @@
    "id": "deepseek/deepseek-v4-pro"
   },
   {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214"
+  },
+  {
    "context": 1040000,
    "id": "fireworks/ember-1"
   },
@@ -145,6 +149,10 @@
   {
    "context": 1048576,
    "id": "google/gemini-4-neon"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-helium"
   },
   {
    "context": 1048576,

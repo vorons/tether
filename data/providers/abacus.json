@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "abacus",
  "models": [
   {
@@ -11,12 +11,20 @@
    "id": "MiniMaxAI/MiniMax-M3.1-Flash"
   },
   {
+   "context": 1000000,
+   "id": "MiniMaxAI/MiniMax-M4"
+  },
+  {
    "context": 262144,
    "id": "Qwen/Qwen3.8-27B"
   },
   {
    "context": 1000000,
    "id": "Qwen/Qwen3.8-Flash-Next"
+  },
+  {
+   "context": 1000000,
+   "id": "abacusai/Smaug-Flash"
   },
   {
    "context": 1000000,
@@ -91,6 +99,10 @@
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   {
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  {
    "context": 262144,
    "id": "elorian-labs/glimpse-1.0"
   },
@@ -136,6 +148,10 @@
   },
   {
    "context": 1048576,
+   "id": "gemini-4-argon"
+  },
+  {
+   "context": 1048576,
    "id": "gemini-4-carbon"
   },
   {
@@ -145,6 +161,10 @@
   {
    "context": 1048576,
    "id": "gemini-4-neon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-helium"
   },
   {
    "context": 262144,
@@ -257,6 +277,14 @@
   {
    "context": 1048576,
    "id": "mimo-v2.6-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "mistral-5-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "mistral-5-nano"
   },
   {
    "context": 262144,

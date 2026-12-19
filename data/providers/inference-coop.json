@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "inference-coop",
  "models": [
   {
@@ -13,6 +13,10 @@
   {
    "context": 1000000,
    "id": "greenpt/glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "greenpt/kimi-k3.1-pro"
   },
   {
    "context": 262144,
@@ -33,6 +37,10 @@
   {
    "context": 131072,
    "id": "tinfoil/gpt-oss-120b"
+  },
+  {
+   "context": 524288,
+   "id": "tinfoil/inkling-2-small"
   }
  ],
  "schema": 1

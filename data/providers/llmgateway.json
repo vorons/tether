@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "llmgateway",
  "models": [
   {
@@ -224,6 +224,10 @@
   },
   {
    "context": 1048576,
+   "id": "gemini-helium"
+  },
+  {
+   "context": 1048576,
    "id": "gemini-pro-latest"
   },
   {
@@ -309,6 +313,10 @@
   {
    "context": 1048576,
    "id": "glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.3-flash-cybersecurity"
   },
   {
    "context": 1048576,

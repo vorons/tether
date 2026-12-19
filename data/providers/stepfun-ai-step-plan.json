@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "stepfun-ai-step-plan",
  "models": [
   {
@@ -17,10 +17,6 @@
   {
    "context": 1000000,
    "id": "step-5"
-  },
-  {
-   "context": 1000000,
-   "id": "step-5-preview"
   }
  ],
  "schema": 1

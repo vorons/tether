@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "huggingface",
  "models": [
   {
@@ -161,10 +161,6 @@
   {
    "context": 1000000,
    "id": "Qwen/Qwen3.8-27B"
-  },
-  {
-   "context": 262144,
-   "id": "Qwen/Qwen3.8-Flash-Next"
   },
   {
    "context": 1048576,
@@ -335,6 +331,14 @@
    "id": "mistralai/Mistral-Large-4-1T-A52B"
   },
   {
+   "context": 1048576,
+   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
+   "context": 1048576,
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  },
+  {
    "context": 262144,
    "id": "moonshotai/Kimi-K2.5"
   },
@@ -367,7 +371,7 @@
    "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
   },
   {

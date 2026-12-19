@@ -1,21 +1,25 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "oathbreaker",
  "models": [
   {
-   "context": 65536,
+   "context": 524288,
    "id": "oathbreaker-deepseek-v4.1-flash"
   },
   {
-   "context": 65536,
+   "context": 524288,
+   "id": "oathbreaker-deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 524288,
    "id": "oathbreaker-deepseek-v4.1-flash-fast"
   },
   {
-   "context": 131072,
+   "context": 1048576,
    "id": "oathbreaker-glm-5.3"
   },
   {
-   "context": 131072,
+   "context": 1048576,
    "id": "oathbreaker-glm-5.3-flash"
   },
   {
@@ -23,7 +27,7 @@
    "id": "oathbreaker-kimi-k3.1-pro"
   },
   {
-   "context": 65536,
+   "context": 524288,
    "id": "oathbreaker-qwen4-35b-a3b"
   }
  ],

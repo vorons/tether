@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "tokenharbor",
  "models": [
   {
@@ -89,6 +89,14 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-1017-ultrafast"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214-fast"
   },
   {
    "context": 1048576,

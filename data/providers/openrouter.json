@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "openrouter",
  "models": [
   {
@@ -327,6 +327,10 @@
    "id": "google/gemini-4-neon"
   },
   {
+   "context": 1048576,
+   "id": "google/gemini-helium"
+  },
+  {
    "context": 65536,
    "id": "google/gemini-nano-banana-2.1"
   },
@@ -379,7 +383,7 @@
    "id": "google/gemma-4-31b-it:free"
   },
   {
-   "context": 131072,
+   "context": 262144,
    "id": "google/gemma-4-31b-it:tee"
   },
   {
@@ -619,6 +623,10 @@
    "id": "moonshotai/kimi-k3.1-pro"
   },
   {
+   "context": 1048576,
+   "id": "moonshotai/kimi-k3:tee"
+  },
+  {
    "context": 262144,
    "id": "morph/morph-v3-fast"
   },
@@ -629,6 +637,10 @@
   {
    "context": 262144,
    "id": "motif-technologies/motif-3"
+  },
+  {
+   "context": 262144,
+   "id": "nex-agi/nex-ic"
   },
   {
    "context": 131072,
@@ -655,7 +667,7 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "nvidia/nemotron-3.5-lightning"
   },
   {
@@ -933,6 +945,14 @@
   {
    "context": 128000,
    "id": "perplexity/sonar-reasoning-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/intellect-4"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/intellect-4:free"
   },
   {
    "context": 262144,
@@ -1308,15 +1328,7 @@
   },
   {
    "context": 131072,
-   "id": "z-ai/glm-4.5"
-  },
-  {
-   "context": 131072,
    "id": "z-ai/glm-4.5-air"
-  },
-  {
-   "context": 65536,
-   "id": "z-ai/glm-4.5v"
   },
   {
    "context": 202752,
@@ -1337,10 +1349,6 @@
   {
    "context": 204800,
    "id": "z-ai/glm-5"
-  },
-  {
-   "context": 202752,
-   "id": "z-ai/glm-5-turbo"
   },
   {
    "context": 204800,
@@ -1432,7 +1440,7 @@
   },
   {
    "context": 1048576,
-   "id": "~google/gemini-hydrogen-latest"
+   "id": "~google/gemini-helium-latest"
   },
   {
    "context": 1048576,
@@ -1445,6 +1453,10 @@
   {
    "context": 1048576,
    "id": "~moonshotai/kimi-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~moonshotai/kimi-latest:tee"
   },
   {
    "context": 1048576,

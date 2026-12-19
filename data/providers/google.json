@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "google",
  "models": [
   {
@@ -125,6 +125,10 @@
   {
    "context": 1048576,
    "id": "gemini-flash-lite-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-helium"
   },
   {
    "context": 1048576,

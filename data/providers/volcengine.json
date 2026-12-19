@@ -1,7 +1,11 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "volcengine",
  "models": [
+  {
+   "context": 1048576,
+   "id": "coze-2-2-turbo-261215"
+  },
   {
    "context": 1048576,
    "id": "deepseek-v4-1-flash-260910"
@@ -61,6 +65,10 @@
   {
    "context": 1048576,
    "id": "doubao-seed-2-2-turbo-261215"
+  },
+  {
+   "context": 131072,
+   "id": "doubao-seed-character-251128"
   },
   {
    "context": 131072,

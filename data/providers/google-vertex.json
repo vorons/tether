@@ -1,5 +1,5 @@
 {
- "generated_at": 1797589881,
+ "generated_at": 1797674468,
  "id": "google-vertex",
  "models": [
   {
@@ -24,10 +24,6 @@
   },
   {
    "context": 200000,
-   "id": "claude-opus-4-1@20250805"
-  },
-  {
-   "context": 200000,
    "id": "claude-opus-4-5@20251101"
   },
   {
@@ -43,10 +39,6 @@
    "id": "claude-opus-4-8@default"
   },
   {
-   "context": 200000,
-   "id": "claude-opus-4@20250514"
-  },
-  {
    "context": 1000000,
    "id": "claude-opus-5-5@default"
   },
@@ -57,10 +49,6 @@
   {
    "context": 1000000,
    "id": "claude-sonnet-4-6@default"
-  },
-  {
-   "context": 200000,
-   "id": "claude-sonnet-4@20250514"
   },
   {
    "context": 1000000,
