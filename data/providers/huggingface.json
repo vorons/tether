@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "huggingface",
  "models": [
   {
@@ -313,6 +313,10 @@
   {
    "context": 163840,
    "id": "meta-llama/Llama-Guard-4-12B"
+  },
+  {
+   "context": 1048576,
+   "id": "meta-models/Muse-Glimmer-1.5-30B"
   },
   {
    "context": 131072,

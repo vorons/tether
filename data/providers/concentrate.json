@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "concentrate",
  "models": [
   {
@@ -81,10 +81,6 @@
   {
    "context": 131072,
    "id": "deepseek-v3-1"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek-v4-1-fast"
   },
   {
    "context": 1000000,
@@ -173,6 +169,10 @@
   {
    "context": 1048576,
    "id": "gemini-4-neon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-helium"
   },
   {
    "context": 128000,

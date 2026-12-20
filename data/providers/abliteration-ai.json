@@ -1,9 +1,9 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "abliteration-ai",
  "models": [
   {
-   "context": 150000,
+   "context": 262144,
    "id": "abliterated-model"
   },
   {
@@ -13,6 +13,10 @@
   {
    "context": 1048576,
    "id": "abliterated-model-large-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "abliterated-model-large-flash-v2"
   },
   {
    "context": 1000000,

@@ -1,14 +1,10 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "nvidia",
  "models": [
   {
    "context": 0,
    "id": "black-forest-labs/flux_2-klein-4b"
-  },
-  {
-   "context": 8192,
-   "id": "google/google-paligemma"
   },
   {
    "context": 262144,
@@ -21,10 +17,6 @@
   {
    "context": 0,
    "id": "nvidia/active-speaker-detection"
-  },
-  {
-   "context": 128000,
-   "id": "nvidia/bevformer"
   },
   {
    "context": 131072,
@@ -51,7 +43,7 @@
    "id": "nvidia/nemotron-3.5-bolt-e4b"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "nvidia/nemotron-3.5-lightning-30b-a3b"
   },
   {
@@ -63,24 +55,12 @@
    "id": "nvidia/riva-translate-4b-instruct-v2"
   },
   {
-   "context": 128000,
-   "id": "nvidia/sparsedrive"
-  },
-  {
-   "context": 128000,
-   "id": "nvidia/streampetr"
-  },
-  {
    "context": 0,
    "id": "nvidia/studiovoice"
   },
   {
    "context": 0,
    "id": "nvidia/synthetic-video-detector"
-  },
-  {
-   "context": 448,
-   "id": "openai/whisper-large-v3"
   },
   {
    "context": 262144,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "cortecs",
  "models": [
   {
@@ -55,16 +55,16 @@
    "id": "codestral-2508"
   },
   {
+   "context": 65536,
+   "id": "deepseek-tng-r1t2-chimera"
+  },
+  {
    "context": 1048576,
    "id": "deepseek-v4-flash-0731"
   },
   {
    "context": 1000000,
    "id": "deepseek-v4-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "deepseek-v4-pro-0813"
   },
   {
    "context": 1048576,
@@ -139,7 +139,7 @@
    "id": "gemma-3-27b-it"
   },
   {
-   "context": 262000,
+   "context": 262144,
    "id": "gemma-4-26b-a4b-it"
   },
   {
@@ -251,7 +251,7 @@
    "id": "gpt-6.3-astra"
   },
   {
-   "context": 131000,
+   "context": 131072,
    "id": "gpt-oss-120b"
   },
   {
@@ -265,6 +265,10 @@
   {
    "context": 128000,
    "id": "hermes-4-405b"
+  },
+  {
+   "context": 1048576,
+   "id": "hy4-flash"
   },
   {
    "context": 1048000,
@@ -311,7 +315,7 @@
    "id": "minimax-m3"
   },
   {
-   "context": 1048576,
+   "context": 1000000,
    "id": "minimax-m3.1-flash"
   },
   {
@@ -391,8 +395,8 @@
    "id": "nvidia-nemotron-3-nano-30b-a3b"
   },
   {
-   "context": 262144,
-   "id": "orion-plus"
+   "context": 1048576,
+   "id": "orion-plus-27.1"
   },
   {
    "context": 262144,
@@ -443,12 +447,8 @@
    "id": "qwen3.6-27b"
   },
   {
-   "context": 262144,
+   "context": 262000,
    "id": "qwen3.6-35b-a3b"
-  },
-  {
-   "context": 262144,
-   "id": "qwen3.8-2.4t-a95b"
   },
   {
    "context": 1000000,

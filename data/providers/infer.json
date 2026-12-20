@@ -1,10 +1,18 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "infer",
  "models": [
   {
    "context": 1000000,
    "id": "infer/claude-fable-5-1:low-cost"
+  },
+  {
+   "context": 1000000,
+   "id": "infer/claude-fable-5-2:low-cost"
+  },
+  {
+   "context": 1000000,
+   "id": "infer/claude-fable-5:low-cost"
   },
   {
    "context": 1000000,
@@ -20,11 +28,39 @@
   },
   {
    "context": 1048576,
+   "id": "infer/gemini-3.5-flash-lite:low-cost"
+  },
+  {
+   "context": 1048576,
    "id": "infer/gemini-3.8-flash:low-cost"
+  },
+  {
+   "context": 1048576,
+   "id": "infer/gemini-4-carbon:low-cost"
+  },
+  {
+   "context": 1048576,
+   "id": "infer/gemini-4-hydrogen:low-cost"
+  },
+  {
+   "context": 1048576,
+   "id": "infer/gemini-4-neon:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-5.5:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-5.6-sol:low-cost"
   },
   {
    "context": 271999,
    "id": "infer/gpt-5.6-sol:official"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-5.6-terra:low-cost"
   },
   {
    "context": 271999,
@@ -36,7 +72,39 @@
   },
   {
    "context": 271999,
+   "id": "infer/gpt-6-luna:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-6-sol:low-cost"
+  },
+  {
+   "context": 271999,
    "id": "infer/gpt-6.1-sol:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-6.1-terra:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-6.2-astra:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-6.2-sol:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-6.3-astra:low-cost"
+  },
+  {
+   "context": 199999,
+   "id": "infer/grok-4.5:low-cost"
+  },
+  {
+   "context": 199999,
+   "id": "infer/grok-4.6:low-cost"
   },
   {
    "context": 199999,

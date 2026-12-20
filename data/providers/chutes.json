@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "chutes",
  "models": [
   {
@@ -77,6 +77,10 @@
   {
    "context": 262144,
    "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE"
+  },
+  {
+   "context": 262144,
+   "id": "sn120/SN120-I-9B-TEE"
   },
   {
    "context": 262144,

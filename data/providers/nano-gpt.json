@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "nano-gpt",
  "models": [
   {
@@ -249,6 +249,10 @@
   {
    "context": 1048576,
    "id": "abliteration-ai/abliterated-model-large-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "abliteration-ai/abliterated-model-large-flash-v2"
   },
   {
    "context": 1000000,
@@ -509,14 +513,6 @@
   {
    "context": 256000,
    "id": "command-a-reasoning-08-2025"
-  },
-  {
-   "context": 1048576,
-   "id": "coralbricks/deepseek-v4.1-flash-abliterated"
-  },
-  {
-   "context": 1048576,
-   "id": "creekside/qwen4-35b-a3b-uncensored"
   },
   {
    "context": 262144,
@@ -1125,6 +1121,10 @@
   {
    "context": 1048576,
    "id": "meta/muse-ember-1.1"
+  },
+  {
+   "context": 1048576,
+   "id": "meta/muse-glimmer-1.5"
   },
   {
    "context": 131072,

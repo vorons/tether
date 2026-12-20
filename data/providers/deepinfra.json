@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "deepinfra",
  "models": [
   {
@@ -221,6 +221,10 @@
   {
    "context": 131072,
    "id": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
+  },
+  {
+   "context": 1048576,
+   "id": "meta-models/Muse-Glimmer-1.5-30B"
   },
   {
    "context": 131072,

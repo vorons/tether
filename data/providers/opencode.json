@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "opencode",
  "models": [
   {
@@ -376,6 +376,10 @@
   },
   {
    "context": 1048576,
+   "id": "hy4"
+  },
+  {
+   "context": 1048576,
    "id": "hy4-flash-free"
   },
   {
@@ -508,6 +512,10 @@
   },
   {
    "context": 1000000,
+   "id": "minimax-m3.1-flash"
+  },
+  {
+   "context": 1000000,
    "id": "minimax-m3.1-flash-free"
   },
   {
@@ -557,6 +565,10 @@
   {
    "context": 262144,
    "id": "nemotron-3.5-lightning-free"
+  },
+  {
+   "context": 262144,
+   "id": "nemotron-3.5-super-vl"
   },
   {
    "context": 1048576,

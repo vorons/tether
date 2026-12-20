@@ -1,7 +1,31 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "proxystacks",
  "models": [
+  {
+   "context": 1000000,
+   "id": "claude-fable-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-fable-5-1"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-haiku-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-opus-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5-5"
+  },
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash"
@@ -15,8 +39,52 @@
    "id": "glm-5.3-flash"
   },
   {
+   "context": 1050000,
+   "id": "gpt-5.4"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.5"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.6-luna"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.6-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-5.6-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-luna"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.1-sol"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3"
+  },
+  {
    "context": 1048576,
    "id": "kimi-k3.1-pro"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen4-max"
   }
  ],
  "schema": 1

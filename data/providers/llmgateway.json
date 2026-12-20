@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "llmgateway",
  "models": [
   {
@@ -675,6 +675,10 @@
    "id": "minimax-m3.1-flash"
   },
   {
+   "context": 1040384,
+   "id": "minimax-m4"
+  },
+  {
    "context": 262144,
    "id": "ministral-14b-2512"
   },
@@ -729,6 +733,10 @@
   {
    "context": 1048576,
    "id": "muse-ember-1.1"
+  },
+  {
+   "context": 1048576,
+   "id": "muse-glimmer-1.5"
   },
   {
    "context": 131072,

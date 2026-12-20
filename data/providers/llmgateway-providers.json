@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -45,6 +45,10 @@
   {
    "context": 1048576,
    "id": "alibaba/glm-5.3-prime"
+  },
+  {
+   "context": 1048576,
+   "id": "alibaba/glm-5.4"
   },
   {
    "context": 262144,
@@ -363,6 +367,10 @@
    "id": "aws-mantle/gpt-6.2-sol"
   },
   {
+   "context": 921600,
+   "id": "aws-mantle/gpt-6.3-astra"
+  },
+  {
    "context": 131072,
    "id": "aws-mantle/gpt-oss-120b"
   },
@@ -533,6 +541,10 @@
   {
    "context": 1050000,
    "id": "azure/gpt-6.2-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "azure/gpt-6.3-astra"
   },
   {
    "context": 0,
@@ -839,6 +851,10 @@
    "id": "deepinfra/mistral-nemo"
   },
   {
+   "context": 1048576,
+   "id": "deepinfra/muse-glimmer-1.5"
+  },
+  {
    "context": 131072,
    "id": "deepinfra/muse-glimmer-30b"
   },
@@ -861,6 +877,10 @@
   {
    "context": 262144,
    "id": "deepinfra/qwen3.5-9b"
+  },
+  {
+   "context": 1048576,
+   "id": "deepinfra/qwen4-35b-a3b"
   },
   {
    "context": 1050000,
@@ -929,6 +949,10 @@
   {
    "context": 1040384,
    "id": "fireworks/minimax-m3.1-flash"
+  },
+  {
+   "context": 1040384,
+   "id": "fireworks/minimax-m4"
   },
   {
    "context": 1048576,
@@ -1237,6 +1261,10 @@
   {
    "context": 1048576,
    "id": "minimax/minimax-m3.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "minimax/minimax-m4"
   },
   {
    "context": 256000,

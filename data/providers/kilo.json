@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "kilo",
  "models": [
   {
@@ -599,6 +599,10 @@
    "id": "meta/muse-ember-1.1"
   },
   {
+   "context": 1048576,
+   "id": "meta/muse-glimmer-1.5"
+  },
+  {
    "context": 131072,
    "id": "meta/muse-glimmer-30b"
   },
@@ -737,10 +741,6 @@
   {
    "context": 131000,
    "id": "mixedbread/toast-1"
-  },
-  {
-   "context": 131072,
-   "id": "moonshotai/kimi-k2"
   },
   {
    "context": 262144,
@@ -1156,15 +1156,7 @@
   },
   {
    "context": 200000,
-   "id": "openai/o1"
-  },
-  {
-   "context": 200000,
    "id": "openai/o3-mini"
-  },
-  {
-   "context": 200000,
-   "id": "openai/o4-mini"
   },
   {
    "context": 2000000,
@@ -1531,7 +1523,7 @@
    "id": "stepfun/step-3.7-flash"
   },
   {
-   "context": 1048576,
+   "context": 1000000,
    "id": "stepfun/step-5"
   },
   {

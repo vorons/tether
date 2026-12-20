@@ -1,5 +1,5 @@
 {
- "generated_at": 1797674468,
+ "generated_at": 1797761212,
  "id": "amd-tokenlab",
  "models": [
   {
@@ -29,6 +29,10 @@
   {
    "context": 262144,
    "id": "Qwen3.8-27B"
+  },
+  {
+   "context": 1048576,
+   "id": "Qwen4-35B-A3B"
   }
  ],
  "schema": 1
