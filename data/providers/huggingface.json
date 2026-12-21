@@ -1,5 +1,5 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "huggingface",
  "models": [
   {
@@ -61,6 +61,10 @@
   {
    "context": 131072,
    "id": "NousResearch/Hermes-4-405B"
+  },
+  {
+   "context": 1048576,
+   "id": "PrimeIntellect/INTELLECT-4"
   },
   {
    "context": 32768,
@@ -273,14 +277,6 @@
   {
    "context": 131072,
    "id": "ibm-granite/granite-4.2-8b"
-  },
-  {
-   "context": 131072,
-   "id": "inclusionAI/Ling-3.0-flash"
-  },
-  {
-   "context": 131072,
-   "id": "inclusionAI/Ling-3.0-flash-VL"
   },
   {
    "context": 131072,

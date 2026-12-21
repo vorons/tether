@@ -1,5 +1,5 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "trustedtokens",
  "models": [
   {
@@ -11,12 +11,20 @@
    "id": "Qwen/Qwen3.8-27B"
   },
   {
+   "context": 1048576,
+   "id": "Qwen/Qwen4-35B-A3B-FP8"
+  },
+  {
+   "context": 1000000,
+   "id": "auto"
+  },
+  {
    "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
   },
   {
-   "context": 262144,
-   "id": "google/diffusiongemma-26B-A4B-it"
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "context": 262144,
@@ -31,8 +39,16 @@
    "id": "openai/gpt-oss-120b"
   },
   {
-   "context": 1000000,
-   "id": "zai-org/GLM-5.2"
+   "context": 1048576,
+   "id": "tencent/Hy4-flash-FP8"
+  },
+  {
+   "context": 1048576,
+   "id": "thinkingmachines/Inkling-2-Mini"
+  },
+  {
+   "context": 65536,
+   "id": "tngtech/DeepSeek-TNG-R1T2-Chimera"
   },
   {
    "context": 230000,

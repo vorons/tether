@@ -1,7 +1,15 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "unrestricted",
  "models": [
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214-uncensored"
+  },
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-uncensored"
@@ -13,6 +21,10 @@
   {
    "context": 262144,
    "id": "qwen3.8-27b-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b-uncensored"
   }
  ],
  "schema": 1

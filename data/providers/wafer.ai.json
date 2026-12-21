@@ -1,5 +1,5 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "wafer.ai",
  "models": [
   {
@@ -39,8 +39,12 @@
    "id": "Kimi-K3"
   },
   {
-   "context": 1048576,
+   "context": 770000,
    "id": "Kimi-K3.1-Pro"
+  },
+  {
+   "context": 770000,
+   "id": "Kimi-K3.1-Pro-US"
   },
   {
    "context": 262144,

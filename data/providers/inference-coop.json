@@ -1,5 +1,5 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "inference-coop",
  "models": [
   {
@@ -21,6 +21,14 @@
   {
    "context": 262144,
    "id": "regolo/apertus-70b"
+  },
+  {
+   "context": 262144,
+   "id": "regolo/gemma4-31b"
+  },
+  {
+   "context": 262144,
+   "id": "regolo/mistral-small-4-119b"
   },
   {
    "context": 262144,

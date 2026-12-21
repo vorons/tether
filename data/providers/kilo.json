@@ -1,5 +1,5 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "kilo",
  "models": [
   {
@@ -27,7 +27,7 @@
    "id": "aion-labs/aion-rp-llama-3.1-8b"
   },
   {
-   "context": 1048576,
+   "context": 1048568,
    "id": "amazon/ergo-1.0"
   },
   {
@@ -327,7 +327,7 @@
    "id": "google/gemini-3-pro-image-preview"
   },
   {
-   "context": 131072,
+   "context": 65536,
    "id": "google/gemini-3.1-flash-image"
   },
   {
@@ -767,7 +767,7 @@
    "id": "moonshotai/kimi-k3-fast"
   },
   {
-   "context": 770000,
+   "context": 1048576,
    "id": "moonshotai/kimi-k3.1-pro"
   },
   {
@@ -1592,6 +1592,10 @@
   },
   {
    "context": 524288,
+   "id": "thinkingmachines/inkling-2-small:tee"
+  },
+  {
+   "context": 524288,
    "id": "thinkingmachines/inkling-small"
   },
   {
@@ -1719,7 +1723,7 @@
    "id": "z-ai/glm-5-turbo"
   },
   {
-   "context": 202752,
+   "context": 200000,
    "id": "z-ai/glm-5.1"
   },
   {
@@ -1831,7 +1835,7 @@
    "id": "~moonshotai/kimi-latest:tee"
   },
   {
-   "context": 770000,
+   "context": 1048576,
    "id": "~moonshotai/kimi-pro-latest"
   },
   {

@@ -1,19 +1,7 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "kitani",
  "models": [
-  {
-   "context": 1000000,
-   "id": "deepseek/deepseek-v4-pro-0813"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek/deepseek-v4.1-flash-1017-thinking"
-  },
   {
    "context": 8192,
    "id": "google/gemma-4-12b-it"
@@ -29,14 +17,6 @@
   {
    "context": 8192,
    "id": "mistralai/mistral-nemo-instruct-2407"
-  },
-  {
-   "context": 1000000,
-   "id": "z-ai/glm-5.3"
-  },
-  {
-   "context": 1000000,
-   "id": "z-ai/glm-5.3-flash"
   }
  ],
  "schema": 1

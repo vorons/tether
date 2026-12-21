@@ -1,14 +1,10 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "llmgateway",
  "models": [
   {
    "context": 128000,
    "id": "auto"
-  },
-  {
-   "context": 1048576,
-   "id": "beam-1.0-501b-a23b"
   },
   {
    "context": 1000000,
@@ -557,6 +553,10 @@
   {
    "context": 1048576,
    "id": "inkling-2-small"
+  },
+  {
+   "context": 1048576,
+   "id": "intellect-4"
   },
   {
    "context": 131072,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "nano-gpt",
  "models": [
   {
@@ -533,14 +533,6 @@
   {
    "context": 128000,
    "id": "deepseek-ai/DeepSeek-V3.1"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek-ai/DeepSeek-V3.1-Terminus"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek-ai/DeepSeek-V3.1-Terminus:thinking"
   },
   {
    "context": 128000,

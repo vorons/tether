@@ -1,5 +1,5 @@
 {
- "generated_at": 1797761212,
+ "generated_at": 1797853610,
  "id": "kenari",
  "models": [
   {
@@ -249,6 +249,10 @@
   {
    "context": 1000000,
    "id": "minimax-m4"
+  },
+  {
+   "context": 1048576,
+   "id": "mistral-5-nano"
   },
   {
    "context": 1048576,
