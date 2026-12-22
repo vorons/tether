@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "kilo",
  "models": [
   {
@@ -83,18 +83,6 @@
    "id": "anthropic/claude-haiku-5.5"
   },
   {
-   "context": 1000000,
-   "id": "anthropic/claude-mythos-5"
-  },
-  {
-   "context": 1000000,
-   "id": "anthropic/claude-mythos-5.1"
-  },
-  {
-   "context": 1000000,
-   "id": "anthropic/claude-mythos-5.2"
-  },
-  {
    "context": 200000,
    "id": "anthropic/claude-opus-4.1"
   },
@@ -124,6 +112,10 @@
   },
   {
    "context": 1000000,
+   "id": "anthropic/claude-opus-5.6"
+  },
+  {
+   "context": 1000000,
    "id": "anthropic/claude-sonnet-4.5"
   },
   {
@@ -137,6 +129,10 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-5.5"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-sonnet-5.6"
   },
   {
    "context": 1024000,
@@ -276,6 +272,10 @@
   },
   {
    "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast"
+  },
+  {
+   "context": 1048576,
    "id": "deepseek/deepseek-v4.1-flash-1214:tee"
   },
   {
@@ -305,10 +305,6 @@
   {
    "context": 1048576,
    "id": "google/gemini-2.5-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "google/gemini-2.5-pro-preview"
   },
   {
    "context": 1000000,
@@ -523,6 +519,10 @@
    "id": "interfaze/interfaze-beta"
   },
   {
+   "context": 32000,
+   "id": "juice/juice-1"
+  },
+  {
    "context": 1000000,
    "id": "kilo-auto/balanced"
   },
@@ -651,16 +651,8 @@
    "id": "minimax/minimax-m3.1-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "minimax/minimax-m4"
-  },
-  {
-   "context": 128000,
-   "id": "mistralai/codestral"
-  },
-  {
-   "context": 256000,
-   "id": "mistralai/codestral-2508"
   },
   {
    "context": 262144,
@@ -773,6 +765,10 @@
   {
    "context": 1048576,
    "id": "moonshotai/kimi-k3.1-pro-highspeed"
+  },
+  {
+   "context": 1048576,
+   "id": "moonshotai/kimi-k3.1-pro:tee"
   },
   {
    "context": 1048576,
@@ -1447,6 +1443,10 @@
    "id": "reflection/beam-1.0-501b-a23b"
   },
   {
+   "context": 1048576,
+   "id": "reflection/beam-contributor"
+  },
+  {
    "context": 16384,
    "id": "rekaai/reka-edge"
   },
@@ -1533,6 +1533,10 @@
   {
    "context": 4194304,
    "id": "subquadratic/subq-savant-1.4"
+  },
+  {
+   "context": 4194304,
+   "id": "subquadratic/subq-savant-1.5"
   },
   {
    "context": 8192,
@@ -1768,6 +1772,10 @@
   },
   {
    "context": 1048576,
+   "id": "z-ai/glm-5.3:tee"
+  },
+  {
+   "context": 1048576,
    "id": "z-ai/glm-5.4"
   },
   {
@@ -1839,6 +1847,10 @@
    "id": "~moonshotai/kimi-pro-latest"
   },
   {
+   "context": 1048576,
+   "id": "~moonshotai/kimi-pro-latest:tee"
+  },
+  {
    "context": 1050000,
    "id": "~openai/gpt-astra-latest"
   },
@@ -1877,6 +1889,10 @@
   {
    "context": 1048576,
    "id": "~z-ai/glm-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "~z-ai/glm-latest:tee"
   }
  ],
  "schema": 1

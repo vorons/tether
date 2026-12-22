@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "google-vertex",
  "models": [
   {
@@ -44,6 +44,10 @@
   },
   {
    "context": 1000000,
+   "id": "claude-opus-5-6@default"
+  },
+  {
+   "context": 1000000,
    "id": "claude-opus-5@default"
   },
   {
@@ -53,6 +57,10 @@
   {
    "context": 1000000,
    "id": "claude-sonnet-5-5@default"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5-6@default"
   },
   {
    "context": 1000000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "nearai",
  "models": [
   {
@@ -68,6 +68,10 @@
   },
   {
    "context": 1000000,
+   "id": "anthropic/claude-opus-5-6"
+  },
+  {
+   "context": 1000000,
    "id": "anthropic/claude-sonnet-4-6"
   },
   {
@@ -77,6 +81,10 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-sonnet-5-6"
   },
   {
    "context": 0,
@@ -97,10 +105,6 @@
   {
    "context": 1048576,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"
-  },
-  {
-   "context": 128000,
-   "id": "deepseek/deepseek-v3.2"
   },
   {
    "context": 1000000,
@@ -133,10 +137,6 @@
   {
    "context": 1048576,
    "id": "google/gemini-4-neon"
-  },
-  {
-   "context": 262144,
-   "id": "moonshotai/kimi-k2.6"
   },
   {
    "context": 1048576,

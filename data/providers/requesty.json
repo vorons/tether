@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "requesty",
  "models": [
   {
@@ -112,6 +112,14 @@
   },
   {
    "context": 1000000,
+   "id": "claude-opus-5-6"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-opus-5-6@eu"
+  },
+  {
+   "context": 1000000,
    "id": "claude-opus-5@apac"
   },
   {
@@ -165,6 +173,14 @@
   {
    "context": 1000000,
    "id": "claude-sonnet-5-5@us"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5-6"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5-6@eu"
   },
   {
    "context": 1000000,
@@ -777,10 +793,6 @@
   {
    "context": 262144,
    "id": "nvidia-nemotron-3-super-120b-a12b"
-  },
-  {
-   "context": 262144,
-   "id": "nvidia-nemotron-3-ultra"
   },
   {
    "context": 262144,

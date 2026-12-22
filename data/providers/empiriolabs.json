@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "empiriolabs",
  "models": [
   {
@@ -21,6 +21,14 @@
   {
    "context": 1000000,
    "id": "deepseek-v4-pro-0813"
+  },
+  {
+   "context": 1048576,
+   "id": "ernie-5-5-flash-preview"
+  },
+  {
+   "context": 1048576,
+   "id": "ernie-light-dt-1-0"
   },
   {
    "context": 1000000,
@@ -53,6 +61,10 @@
   {
    "context": 131072,
    "id": "glm-4-6v-flash"
+  },
+  {
+   "context": 131072,
+   "id": "glm-4-6v-flashx"
   },
   {
    "context": 202752,
@@ -139,6 +151,10 @@
    "id": "muse-ember-1-1"
   },
   {
+   "context": 1048576,
+   "id": "muse-glimmer-1-5-30b"
+  },
+  {
    "context": 131072,
    "id": "muse-glimmer-30b"
   },
@@ -153,6 +169,26 @@
   {
    "context": 1048576,
    "id": "muse-spark-1-3"
+  },
+  {
+   "context": 317379,
+   "id": "nova-lite-1-0"
+  },
+  {
+   "context": 1000000,
+   "id": "nova-lite-2"
+  },
+  {
+   "context": 133003,
+   "id": "nova-micro-1-0"
+  },
+  {
+   "context": 317319,
+   "id": "nova-pro-1-0"
+  },
+  {
+   "context": 65536,
+   "id": "qwen-audio-3-1-understanding"
   },
   {
    "context": 258048,
@@ -288,7 +324,15 @@
   },
   {
    "context": 262144,
+   "id": "stepaudio-2-5-chat"
+  },
+  {
+   "context": 262144,
    "id": "stepaudio-3-chat"
+  },
+  {
+   "context": 32768,
+   "id": "unlimited-svg"
   }
  ],
  "schema": 1

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "zenmux",
  "models": [
   {
@@ -323,7 +323,7 @@
    "id": "x-ai/grok-voice-stt-1.0"
   },
   {
-   "context": 15000,
+   "context": 60000,
    "id": "x-ai/grok-voice-tts-1.0"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "kimi-code-plan-global",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1048576,
    "id": "k3.1-pro-highspeed"
+  },
+  {
+   "context": 1048576,
+   "id": "k3.2-flash"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "munito",
  "models": [
   {
@@ -25,6 +25,10 @@
   {
    "context": 32768,
    "id": "google/gemma-4-12b"
+  },
+  {
+   "context": 1048576,
+   "id": "munito/deepseek-v4.1-flash-1017-abliterated"
   },
   {
    "context": 262144,

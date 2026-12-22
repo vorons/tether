@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -212,6 +212,10 @@
   },
   {
    "context": 1000000,
+   "id": "anthropic/claude-opus-5-6"
+  },
+  {
+   "context": 1000000,
    "id": "anthropic/claude-sonnet-4-6"
   },
   {
@@ -221,6 +225,10 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-sonnet-5-6"
   },
   {
    "context": 1000000,
@@ -271,6 +279,10 @@
    "id": "aws-bedrock/claude-opus-5-5"
   },
   {
+   "context": 1000000,
+   "id": "aws-bedrock/claude-opus-5-6"
+  },
+  {
    "context": 200000,
    "id": "aws-bedrock/claude-sonnet-4-5"
   },
@@ -289,6 +301,10 @@
   {
    "context": 1000000,
    "id": "aws-bedrock/claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "aws-bedrock/claude-sonnet-5-6"
   },
   {
    "context": 1000000,
@@ -408,11 +424,19 @@
   },
   {
    "context": 1000000,
+   "id": "azure-anthropic/claude-opus-5-6"
+  },
+  {
+   "context": 1000000,
    "id": "azure-anthropic/claude-sonnet-5"
   },
   {
    "context": 1000000,
    "id": "azure-anthropic/claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "azure-anthropic/claude-sonnet-5-6"
   },
   {
    "context": 1000000,
@@ -1632,7 +1656,63 @@
   },
   {
    "context": 1048576,
+   "id": "prime-intellect/deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/deepseek-v4.1-flash-latest"
+  },
+  {
+   "context": 262144,
+   "id": "prime-intellect/gemma-4-26b-a4b-it"
+  },
+  {
+   "context": 262144,
+   "id": "prime-intellect/gemma-4-31b-it"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/glm-5.4"
+  },
+  {
+   "context": 131072,
+   "id": "prime-intellect/gpt-oss-120b"
+  },
+  {
+   "context": 131072,
+   "id": "prime-intellect/gpt-oss-20b"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/inkling-2-mini"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/inkling-2-small"
+  },
+  {
+   "context": 1048576,
    "id": "prime-intellect/intellect-4"
+  },
+  {
+   "context": 262144,
+   "id": "prime-intellect/qwen3.5-9b"
+  },
+  {
+   "context": 262144,
+   "id": "prime-intellect/qwen3.6-35b-a3b"
+  },
+  {
+   "context": 262144,
+   "id": "prime-intellect/qwen3.8-27b"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/qwen4-35b-a3b"
   },
   {
    "context": 1048576,
@@ -2024,6 +2104,10 @@
   },
   {
    "context": 1000000,
+   "id": "vertex-anthropic/claude-opus-5-6"
+  },
+  {
+   "context": 1000000,
    "id": "vertex-anthropic/claude-sonnet-4-6"
   },
   {
@@ -2033,6 +2117,10 @@
   {
    "context": 1000000,
    "id": "vertex-anthropic/claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "vertex-anthropic/claude-sonnet-5-6"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "concentrate",
  "models": [
   {
@@ -51,6 +51,10 @@
    "id": "claude-opus-5-5"
   },
   {
+   "context": 1000000,
+   "id": "claude-opus-5-6"
+  },
+  {
    "context": 200000,
    "id": "claude-sonnet-4-5"
   },
@@ -65,6 +69,10 @@
   {
    "context": 1000000,
    "id": "claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5-6"
   },
   {
    "context": 128000,
@@ -191,7 +199,7 @@
    "id": "glm-4.5"
   },
   {
-   "context": 64000,
+   "context": 65536,
    "id": "glm-4.5v"
   },
   {

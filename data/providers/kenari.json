@@ -1,5 +1,5 @@
 {
- "generated_at": 1797853610,
+ "generated_at": 1797939245,
  "id": "kenari",
  "models": [
   {
@@ -283,16 +283,8 @@
    "id": "muse-wonder-1-0"
   },
   {
-   "context": 131072,
-   "id": "nano-banana-2"
-  },
-  {
    "context": 65536,
    "id": "nano-banana-2-lite"
-  },
-  {
-   "context": 65536,
-   "id": "nano-banana-pro"
   },
   {
    "context": 262144,
