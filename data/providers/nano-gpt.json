@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "nano-gpt",
  "models": [
   {
@@ -9,10 +9,6 @@
   {
    "context": 32768,
    "id": "EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.1"
-  },
-  {
-   "context": 16384,
-   "id": "EVA-UNIT-01/EVA-Qwen2.5-32B-v0.2"
   },
   {
    "context": 16384,
@@ -235,10 +231,6 @@
    "id": "TEE/qwen4-35b-a3b-uncensored"
   },
   {
-   "context": 65536,
-   "id": "TheDrummer/artemis-31b-v1.2"
-  },
-  {
    "context": 262144,
    "id": "abliteration-ai/abliterated-model"
   },
@@ -285,10 +277,6 @@
   {
    "context": 131072,
    "id": "aisingapore/gemma-sea-lion-v4-27b-it"
-  },
-  {
-   "context": 131072,
-   "id": "aisingapore/qwen-sea-lion-v4-32b-it"
   },
   {
    "context": 1048576,
@@ -412,6 +400,10 @@
   },
   {
    "context": 1000000,
+   "id": "anthropic/claude-opus-5.6"
+  },
+  {
+   "context": 1000000,
    "id": "anthropic/claude-opus-latest"
   },
   {
@@ -444,11 +436,23 @@
   },
   {
    "context": 1000000,
+   "id": "anthropic/claude-sonnet-5.6"
+  },
+  {
+   "context": 1000000,
    "id": "anthropic/claude-sonnet-5:thinking"
   },
   {
    "context": 1000000,
    "id": "anthropic/claude-sonnet-latest"
+  },
+  {
+   "context": 1048576,
+   "id": "arnict/deepseek-v4.1-flash-1214-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "arnict/deepseek-v4.1-flash-1214-uncensored:thinking"
   },
   {
    "context": 1048576,
@@ -513,6 +517,14 @@
   {
    "context": 256000,
    "id": "command-a-reasoning-08-2025"
+  },
+  {
+   "context": 1048576,
+   "id": "coralbricks/deepseek-v4.1-flash-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "creekside/qwen4-35b-a3b-uncensored"
   },
   {
    "context": 262144,
@@ -959,10 +971,6 @@
    "id": "huihui-ai/Llama-3.3-70B-Instruct-abliterated"
   },
   {
-   "context": 32768,
-   "id": "huihui-ai/Qwen2.5-32B-Instruct-abliterated"
-  },
-  {
    "context": 128000,
    "id": "hyperresearch/ousia-1"
   },
@@ -1029,10 +1037,6 @@
   {
    "context": 32768,
    "id": "lightonai/LightOnOCR-2-1B"
-  },
-  {
-   "context": 8192,
-   "id": "liquid/lfm-2.5-2.6b"
   },
   {
    "context": 128000,
@@ -1691,10 +1695,6 @@
    "id": "perplexity/hydra-1-flash"
   },
   {
-   "context": 8192,
-   "id": "phi-4-mini-instruct"
-  },
-  {
    "context": 128000,
    "id": "phi-4-multimodal-instruct"
   },
@@ -1927,10 +1927,6 @@
    "id": "qwen/qwen3.8-27b-queen"
   },
   {
-   "context": 65536,
-   "id": "qwen/qwen3.8-27b-swift"
-  },
-  {
    "context": 262144,
    "id": "qwen/qwen3.8-27b-synthia"
   },
@@ -1971,7 +1967,7 @@
    "id": "qwen/qwen3.8-omni-flash"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "qwen/qwen4-35b-a3b"
   },
   {
@@ -2049,14 +2045,6 @@
   {
    "context": 32768,
    "id": "shisa-ai/shisa-v2.1-llama3.3-70b"
-  },
-  {
-   "context": 40960,
-   "id": "sicariussicariistuff/assistant-pepe-32b"
-  },
-  {
-   "context": 32768,
-   "id": "soob3123/Veiled-Calla-12B"
   },
   {
    "context": 262144,

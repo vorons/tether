@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -283,6 +283,10 @@
    "id": "global.anthropic.claude-opus-5-5"
   },
   {
+   "context": 1000000,
+   "id": "global.anthropic.claude-opus-5-6"
+  },
+  {
    "context": 200000,
    "id": "global.anthropic.claude-sonnet-4-5-20250929-v1:0"
   },
@@ -297,6 +301,10 @@
   {
    "context": 1000000,
    "id": "global.anthropic.claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "global.anthropic.claude-sonnet-5-6"
   },
   {
    "context": 1048576,
@@ -405,6 +413,10 @@
   {
    "context": 1000000,
    "id": "in.anthropic.claude-sonnet-5"
+  },
+  {
+   "context": 1000000,
+   "id": "in.anthropic.claude-sonnet-5-6"
   },
   {
    "context": 1048576,
@@ -731,6 +743,10 @@
    "id": "us.anthropic.claude-opus-5-5"
   },
   {
+   "context": 1000000,
+   "id": "us.anthropic.claude-opus-5-6"
+  },
+  {
    "context": 200000,
    "id": "us.anthropic.claude-sonnet-4-5-20250929-v1:0"
   },
@@ -745,6 +761,10 @@
   {
    "context": 1000000,
    "id": "us.anthropic.claude-sonnet-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "us.anthropic.claude-sonnet-5-6"
   },
   {
    "context": 128000,

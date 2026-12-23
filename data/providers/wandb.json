@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "wandb",
  "models": [
   {
@@ -17,10 +17,6 @@
   {
    "context": 1048576,
    "id": "Qwen/Qwen4-35B-A3B"
-  },
-  {
-   "context": 161000,
-   "id": "deepseek-ai/DeepSeek-V3.1"
   },
   {
    "context": 262144,
@@ -69,10 +65,6 @@
   {
    "context": 262144,
    "id": "moonshotai/Kimi-K2.7-Code"
-  },
-  {
-   "context": 262144,
-   "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B"
   },
   {
    "context": 262144,

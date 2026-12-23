@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -757,6 +757,10 @@
   {
    "context": 1048576,
    "id": "consensusprotocol/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "consensusprotocol/deepseek-v4.1-flash-1214-abliterated"
   },
   {
    "context": 1048576,
@@ -1651,6 +1655,10 @@
    "id": "openai/gpt-transcribe"
   },
   {
+   "context": 1048576,
+   "id": "perplexity/glm-5.3-flash"
+  },
+  {
    "context": 130000,
    "id": "perplexity/sonar"
   },
@@ -1717,6 +1725,22 @@
   {
    "context": 1048576,
    "id": "quartz/gemini-3.1-pro-preview"
+  },
+  {
+   "context": 131072,
+   "id": "quiver/arrow-2"
+  },
+  {
+   "context": 1050000,
+   "id": "quiver/arrow-2-telos"
+  },
+  {
+   "context": 131072,
+   "id": "quiver/arrow-2.5"
+  },
+  {
+   "context": 131072,
+   "id": "quiver/arrow-2.5-telos"
   },
   {
    "context": 1048576,
@@ -1791,10 +1815,6 @@
    "id": "runware/deepseek-v4.1-flash-latest"
   },
   {
-   "context": 262144,
-   "id": "runware/gemma-4-31b-it"
-  },
-  {
    "context": 1024000,
    "id": "runware/glm-5.2"
   },
@@ -1825,6 +1845,10 @@
   {
    "context": 262144,
    "id": "sakana/sakana-namazu"
+  },
+  {
+   "context": 1048576,
+   "id": "sciforium/deepseek-v4.1-flash-1017"
   },
   {
    "context": 1000000,
@@ -1912,7 +1936,11 @@
   },
   {
    "context": 1000000,
-   "id": "tencent/deepseek-v4.1-flash-1017"
+   "id": "tencent/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1000000,
+   "id": "tencent/deepseek-v4.1-flash-latest"
   },
   {
    "context": 200000,

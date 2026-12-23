@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "cloudflare-workers-ai",
  "models": [
   {
@@ -41,10 +41,6 @@
   {
    "context": 131072,
    "id": "@cf/meta/llama-guard-3-8b"
-  },
-  {
-   "context": 15000,
-   "id": "@cf/mistral/mistral-7b-instruct-v0.2-lora"
   },
   {
    "context": 128000,

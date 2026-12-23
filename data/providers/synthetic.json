@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "synthetic",
  "models": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "context": 524288,
-   "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017"
+   "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "context": 524288,
@@ -21,6 +21,10 @@
   {
    "context": 131072,
    "id": "hf:openai/gpt-oss-120b"
+  },
+  {
+   "context": 1024000,
+   "id": "hf:thinkingmachines/Inkling-2-Mini"
   },
   {
    "context": 196608,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "fireworks",
  "models": [
   {
@@ -91,7 +91,7 @@
    "id": "accounts/fireworks/models/ultramarine-1-flash-us"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "accounts/fireworks/routers/deepseek-flash-latest"
   },
   {
@@ -103,11 +103,11 @@
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast"
   },
   {
@@ -143,7 +143,7 @@
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot"
   },
   {

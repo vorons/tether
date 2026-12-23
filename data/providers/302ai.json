@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "302ai",
  "models": [
   {
@@ -29,6 +29,10 @@
   {
    "context": 1000000,
    "id": "MiniMax-M3.1-Flash"
+  },
+  {
+   "context": 1000000,
+   "id": "MiniMax-M4"
   },
   {
    "context": 1000000,
@@ -231,6 +235,10 @@
    "id": "gemini-4-hydrogen"
   },
   {
+   "context": 1048576,
+   "id": "gemini-4-neon"
+  },
+  {
    "context": 131072,
    "id": "glm-4.5"
   },
@@ -273,6 +281,10 @@
   {
    "context": 1000000,
    "id": "glm-5.3-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.4"
   },
   {
    "context": 202752,
@@ -399,6 +411,10 @@
    "id": "gpt-6.2-sol"
   },
   {
+   "context": 1050000,
+   "id": "gpt-6.3-astra"
+  },
+  {
    "context": 2000000,
    "id": "grok-4-1-fast-reasoning"
   },
@@ -461,6 +477,10 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.1-pro-highspeed"
   },
   {
    "context": 128000,
@@ -533,6 +553,10 @@
   {
    "context": 1000000,
    "id": "qwen3.8-max"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen3.8-omni-flash"
   },
   {
    "context": 1000000,

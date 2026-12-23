@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "edenai",
  "models": [
   {
@@ -831,7 +831,7 @@
    "id": "nemotron-3-super-120b-a12b"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "nemotron-3-ultra-550b-a55b"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "infer",
  "models": [
   {
@@ -20,7 +20,15 @@
   },
   {
    "context": 1000000,
+   "id": "infer/claude-opus-5-6:low-cost"
+  },
+  {
+   "context": 1000000,
    "id": "infer/claude-sonnet-5-5:low-cost"
+  },
+  {
+   "context": 1000000,
+   "id": "infer/claude-sonnet-5-6:low-cost"
   },
   {
    "context": 199999,

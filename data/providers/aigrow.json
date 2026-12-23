@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "aigrow",
  "models": [
   {
@@ -61,6 +61,10 @@
   {
    "context": 1050000,
    "id": "gpt-6.2-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.3-astra"
   },
   {
    "context": 500000,

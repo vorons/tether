@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "huggingface",
  "models": [
   {
@@ -57,6 +57,10 @@
   {
    "context": 1048576,
    "id": "MiniMaxAI/MiniMax-M3.1-Flash"
+  },
+  {
+   "context": 262144,
+   "id": "Motif-Technologies/Motif-3"
   },
   {
    "context": 131072,

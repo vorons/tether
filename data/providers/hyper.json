@@ -1,5 +1,5 @@
 {
- "generated_at": 1797939245,
+ "generated_at": 1798025255,
  "id": "hyper",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1000000,
    "id": "deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1214-economy"
   },
   {
    "context": 1048576,
@@ -41,6 +45,10 @@
   {
    "context": 1048576,
    "id": "glm-5.4"
+  },
+  {
+   "context": 1000000,
+   "id": "glm-5.4-economy"
   },
   {
    "context": 131072,
