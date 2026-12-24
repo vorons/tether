@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -764,6 +764,10 @@
   },
   {
    "context": 1048576,
+   "id": "consensusprotocol/deepseek-v4.1-flash-1214-uncensored"
+  },
+  {
+   "context": 1048576,
    "id": "consensusprotocol/deepseek-v4.1-flash-latest"
   },
   {
@@ -1211,12 +1215,20 @@
    "id": "inference.net/ergo-1.0"
   },
   {
+   "context": 262144,
+   "id": "inference.net/gemma-4-26b-a4b-it"
+  },
+  {
    "context": 1048576,
    "id": "inference.net/glm-5.3"
   },
   {
    "context": 1048576,
    "id": "inference.net/glm-5.3-flash"
+  },
+  {
+   "context": 262144,
+   "id": "inference.net/inkling-2-mini"
   },
   {
    "context": 1048576,
@@ -1229,6 +1241,10 @@
   {
    "context": 1000000,
    "id": "inference.net/minimax-m3.1-flash"
+  },
+  {
+   "context": 262144,
+   "id": "inference.net/qwen3.6-35b-a3b"
   },
   {
    "context": 1000000,
@@ -1781,22 +1797,6 @@
   {
    "context": 16384,
    "id": "reka-ai/reka-edge-2603"
-  },
-  {
-   "context": 262144,
-   "id": "runpod/glm-5.3"
-  },
-  {
-   "context": 1048576,
-   "id": "runpod/kimi-k3"
-  },
-  {
-   "context": 1048576,
-   "id": "runpod/kimi-k3.1-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "runpod/kimi-k3.1-pro-highspeed"
   },
   {
    "context": 1048576,

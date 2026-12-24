@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "trustedrouter",
  "models": [
   {
@@ -167,10 +167,6 @@
    "id": "deepseek/deepseek-v4.1-flash-1214-fast"
   },
   {
-   "context": 1048576,
-   "id": "deepseek/deepseek-v4.1-flash-fast"
-  },
-  {
    "context": 262144,
    "id": "elorian/glimpse"
   },
@@ -281,22 +277,6 @@
   {
    "context": 1000000,
    "id": "inception/mercury-3"
-  },
-  {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-flash"
-  },
-  {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-flash-fin"
-  },
-  {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-flash-sante"
-  },
-  {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-flash-vl"
   },
   {
    "context": 1000000,
@@ -945,10 +925,6 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.2"
-  },
-  {
-   "context": 1048576,
-   "id": "z-ai/glm-5.2-fast"
   },
   {
    "context": 1048576,

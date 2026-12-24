@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "venice",
  "models": [
   {
@@ -33,6 +33,10 @@
   {
    "context": 1048568,
    "id": "amazon-ergo-1-0"
+  },
+  {
+   "context": 1000000,
+   "id": "arlen-1"
   },
   {
    "context": 1000000,
@@ -529,6 +533,10 @@
   {
    "context": 1048576,
    "id": "z-ai-glm-5-3-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "z-ai-glm-5-4"
   },
   {
    "context": 200000,

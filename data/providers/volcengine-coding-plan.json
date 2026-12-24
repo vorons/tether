@@ -1,7 +1,11 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "volcengine-coding-plan",
  "models": [
+  {
+   "context": 1048576,
+   "id": "coze-2.2-turbo"
+  },
   {
    "context": 1048576,
    "id": "deepseek-v4-flash"
@@ -36,6 +40,10 @@
   },
   {
    "context": 1048576,
+   "id": "doubao-seed-2.2-turbo"
+  },
+  {
+   "context": 1048576,
    "id": "doubao-seed-evolving"
   },
   {
@@ -57,6 +65,10 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.2-flash"
   }
  ],
  "schema": 1

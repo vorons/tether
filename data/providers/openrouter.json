@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "openrouter",
  "models": [
   {
@@ -1207,6 +1207,10 @@
    "id": "scaledown/summarize"
   },
   {
+   "context": 100000,
+   "id": "scaledown/toolcall-fast"
+  },
+  {
    "context": 1000000,
    "id": "scaledown/toolcall:free"
   },
@@ -1241,6 +1245,10 @@
   {
    "context": 1048576,
    "id": "tencent/hy4-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/hy4.1-flash"
   },
   {
    "context": 131072,

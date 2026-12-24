@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "aixy",
  "models": [
   {
@@ -21,6 +21,10 @@
   {
    "context": 1000000,
    "id": "anthropic/claude-fable-5-1"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-fable-5-2"
   },
   {
    "context": 1000000,

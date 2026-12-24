@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "ollama-cloud",
  "models": [
   {
@@ -125,6 +125,10 @@
   {
    "context": 262144,
    "id": "nemotron-3-ultra"
+  },
+  {
+   "context": 262144,
+   "id": "nemotron-3.5-super"
   }
  ],
  "schema": 1

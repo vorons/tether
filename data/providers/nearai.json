@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "nearai",
  "models": [
   {
@@ -137,6 +137,10 @@
   {
    "context": 1048576,
    "id": "google/gemini-4-neon"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-helium"
   },
   {
    "context": 1048576,

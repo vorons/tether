@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "302ai",
  "models": [
   {
@@ -92,6 +92,10 @@
   },
   {
    "context": 1000000,
+   "id": "claude-opus-5-6"
+  },
+  {
+   "context": 1000000,
    "id": "claude-opus-5-thinking"
   },
   {
@@ -120,6 +124,10 @@
   },
   {
    "context": 1000000,
+   "id": "claude-sonnet-5-6"
+  },
+  {
+   "context": 1000000,
    "id": "deepseek-flash"
   },
   {
@@ -129,6 +137,10 @@
   {
    "context": 128000,
    "id": "deepseek-v3.2-thinking"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1214"
   },
   {
    "context": 256000,

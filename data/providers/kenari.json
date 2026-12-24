@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "kenari",
  "models": [
   {
@@ -63,10 +63,6 @@
    "id": "ergo-1-0"
   },
   {
-   "context": 1048576,
-   "id": "gemini-3-8-flash"
-  },
-  {
    "context": 8192,
    "id": "gemini-3-8-flash-lite-tts"
   },
@@ -81,6 +77,10 @@
   {
    "context": 1048576,
    "id": "gemini-4-neon"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-helium"
   },
   {
    "context": 131072,

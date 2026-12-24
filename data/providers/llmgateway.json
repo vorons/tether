@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "llmgateway",
  "models": [
   {
@@ -149,6 +149,10 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-1214-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214-uncensored"
   },
   {
    "context": 1048576,

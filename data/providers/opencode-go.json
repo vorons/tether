@@ -1,5 +1,5 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "opencode-go",
  "models": [
   {
@@ -216,7 +216,15 @@
   },
   {
    "context": 4194304,
+   "id": "subq-savant-1.4"
+  },
+  {
+   "context": 4194304,
    "id": "subq-savant-1.4-free"
+  },
+  {
+   "context": 4194304,
+   "id": "subq-savant-1.5"
   }
  ],
  "schema": 1

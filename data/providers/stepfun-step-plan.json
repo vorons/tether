@@ -1,7 +1,11 @@
 {
- "generated_at": 1798025255,
+ "generated_at": 1798111649,
  "id": "stepfun-step-plan",
  "models": [
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash"
+  },
   {
    "context": 256000,
    "id": "step-3.5-flash"
