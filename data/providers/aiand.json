@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "aiand",
  "models": [
   {
@@ -49,6 +49,10 @@
   {
    "context": 1048550,
    "id": "zai-org/glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/glm-5.4"
   }
  ],
  "schema": 1

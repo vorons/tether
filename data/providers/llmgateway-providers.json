@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -1035,6 +1035,10 @@
    "id": "flexai/glm-5.3-flash"
   },
   {
+   "context": 1048576,
+   "id": "flexai/glm-5.4"
+  },
+  {
    "context": 131072,
    "id": "flexai/gpt-oss-120b"
   },
@@ -1045,6 +1049,10 @@
   {
    "context": 1048576,
    "id": "flexai/minimax-m3.1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "flexai/muse-glimmer-1.5"
   },
   {
    "context": 262144,
@@ -1225,6 +1233,10 @@
   {
    "context": 1048576,
    "id": "inference.net/glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "inference.net/glm-5.4"
   },
   {
    "context": 262144,
@@ -1988,11 +2000,11 @@
   },
   {
    "context": 1000000,
-   "id": "tencent/hy4-flash"
+   "id": "tencent/hy4-preview"
   },
   {
    "context": 1000000,
-   "id": "tencent/hy4-preview"
+   "id": "tencent/hy4.1-flash"
   },
   {
    "context": 262144,

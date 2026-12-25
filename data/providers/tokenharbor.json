@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "tokenharbor",
  "models": [
   {
@@ -44,6 +44,10 @@
   },
   {
    "context": 1000000,
+   "id": "claude-opus-5.6"
+  },
+  {
+   "context": 1000000,
    "id": "claude-sonnet-4.6"
   },
   {
@@ -53,6 +57,10 @@
   {
    "context": 1000000,
    "id": "claude-sonnet-5.5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-sonnet-5.6"
   },
   {
    "context": 128000,
@@ -97,6 +105,10 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-1214-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214-ultrafast"
   },
   {
    "context": 1048576,
@@ -241,6 +253,14 @@
   {
    "context": 1050000,
    "id": "gpt-6.2-sol-fast"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.3-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.3-astra-fast"
   },
   {
    "context": 500000,

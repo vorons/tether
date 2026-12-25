@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "deepinfra",
  "models": [
   {
@@ -288,6 +288,10 @@
   },
   {
    "context": 1048576,
+   "id": "tencent/Hy4.1-flash"
+  },
+  {
+   "context": 1048576,
    "id": "thinkingmachines/Inkling-2-Mini"
   },
   {
@@ -317,6 +321,10 @@
   {
    "context": 1048576,
    "id": "zai-org/GLM-5.3-Flash"
+  },
+  {
+   "context": 1000000,
+   "id": "zai-org/GLM-5.4"
   }
  ],
  "schema": 1

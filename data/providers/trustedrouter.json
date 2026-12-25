@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "trustedrouter",
  "models": [
   {
@@ -825,6 +825,10 @@
   {
    "context": 1048576,
    "id": "tencent/hy4-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/hy4.1-flash"
   },
   {
    "context": 1024000,

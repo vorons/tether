@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "abliteration-ai",
  "models": [
   {
@@ -21,6 +21,10 @@
   {
    "context": 1000000,
    "id": "abliterated-model-large-v2"
+  },
+  {
+   "context": 1048576,
+   "id": "arlen-1"
   }
  ],
  "schema": 1

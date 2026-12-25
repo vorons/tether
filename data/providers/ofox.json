@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "ofox",
  "models": [
   {
@@ -337,6 +337,10 @@
   {
    "context": 1000000,
    "id": "qwen/qwen4-max"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/hy4"
   },
   {
    "context": 256000,

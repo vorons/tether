@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "kenari",
  "models": [
   {
@@ -200,6 +200,10 @@
   },
   {
    "context": 1048576,
+   "id": "hy4-1-flash"
+  },
+  {
+   "context": 1048576,
    "id": "hy4-flash"
   },
   {
@@ -305,10 +309,6 @@
   {
    "context": 1000000,
    "id": "nemotron-3-ultra-550b-a55b"
-  },
-  {
-   "context": 1000000,
-   "id": "nemotron-3-ultra-550b-a55b:free"
   },
   {
    "context": 1000000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "databricks",
  "models": [
   {
@@ -265,6 +265,10 @@
   {
    "context": 1048576,
    "id": "system.ai.gemini-4-neon"
+  },
+  {
+   "context": 1048576,
+   "id": "system.ai.gemini-helium"
   },
   {
    "context": 1050000,

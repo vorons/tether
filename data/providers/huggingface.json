@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "huggingface",
  "models": [
   {
@@ -167,7 +167,7 @@
    "id": "Qwen/Qwen3.8-2.4T-A95B"
   },
   {
-   "context": 1000000,
+   "context": 262144,
    "id": "Qwen/Qwen3.8-27B"
   },
   {
@@ -405,6 +405,10 @@
   {
    "context": 1048576,
    "id": "tencent/Hy4-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/Hy4.1-flash"
   },
   {
    "context": 1048576,

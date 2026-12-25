@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "scaleway",
  "models": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "context": 256000,
-   "id": "deepseek-v4.1-flash-1017"
+   "id": "deepseek-v4.1-flash-1214"
   },
   {
    "context": 256000,

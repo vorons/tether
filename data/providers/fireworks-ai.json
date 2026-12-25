@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "fireworks-ai",
  "models": [
   {
@@ -25,6 +25,10 @@
   {
    "context": 1048573,
    "id": "accounts/fireworks/models/glm-5p3-flash"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/models/glm-5p4"
   },
   {
    "context": 524288,
@@ -79,7 +83,7 @@
    "id": "accounts/fireworks/models/qwen3p8-max"
   },
   {
-   "context": 262144,
+   "context": 1048573,
    "id": "accounts/fireworks/models/qwen4-max"
   },
   {
@@ -291,7 +295,7 @@
    "id": "accounts/fireworks/routers/qwen-max-latest"
   },
   {
-   "context": 262144,
+   "context": 1048573,
    "id": "accounts/fireworks/routers/qwen4-max-spot"
   }
  ],

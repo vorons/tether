@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "nano-gpt",
  "models": [
   {
@@ -2083,12 +2083,8 @@
    "id": "tencent/hy4-flash"
   },
   {
-   "context": 524288,
-   "id": "thinkingmachines/Inkling-Small"
-  },
-  {
-   "context": 524288,
-   "id": "thinkingmachines/Inkling-Small:thinking"
+   "context": 1048576,
+   "id": "tencent/hy4.1-flash"
   },
   {
    "context": 1048000,
@@ -2105,6 +2101,10 @@
   {
    "context": 1048000,
    "id": "thinkingmachines/inkling:thinking"
+  },
+  {
+   "context": 1048576,
+   "id": "uncensoredlabs/mistral-5-nano-abliterated"
   },
   {
    "context": 32768,
@@ -2345,6 +2345,10 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.4"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.4-abliterated"
   },
   {
    "context": 1048576,

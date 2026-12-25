@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -177,6 +177,10 @@
   {
    "context": 300000,
    "id": "eu.amazon.nova-pro-v1:0"
+  },
+  {
+   "context": 1000000,
+   "id": "eu.anthropic.claude-fable-5-2"
   },
   {
    "context": 200000,

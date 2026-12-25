@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "cortecs",
  "models": [
   {
@@ -259,7 +259,11 @@
    "id": "hy4-flash"
   },
   {
-   "context": 1048000,
+   "context": 1048576,
+   "id": "hy4.1-flash"
+  },
+  {
+   "context": 1048576,
    "id": "inkling-2-small"
   },
   {
@@ -403,7 +407,7 @@
    "id": "qwen3-235b-a22b-instruct-2507"
   },
   {
-   "context": 262000,
+   "context": 262144,
    "id": "qwen3-30b-a3b-instruct-2507"
   },
   {

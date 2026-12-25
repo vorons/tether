@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "kilo",
  "models": [
   {
@@ -751,12 +751,8 @@
    "id": "moonshotai/kimi-k2.6"
   },
   {
-   "context": 256000,
-   "id": "moonshotai/kimi-k2.7-code"
-  },
-  {
    "context": 262144,
-   "id": "moonshotai/kimi-k2.7-code-highspeed"
+   "id": "moonshotai/kimi-k2.7-code"
   },
   {
    "context": 1048576,
@@ -1607,7 +1603,7 @@
    "id": "thinkingmachines/inkling-2-small:tee"
   },
   {
-   "context": 524288,
+   "context": 1000000,
    "id": "thinkingmachines/inkling-small"
   },
   {

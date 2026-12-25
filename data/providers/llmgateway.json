@@ -1,5 +1,5 @@
 {
- "generated_at": 1798111649,
+ "generated_at": 1798198207,
  "id": "llmgateway",
  "models": [
   {
@@ -573,6 +573,10 @@
   {
    "context": 1000000,
    "id": "hy4-preview"
+  },
+  {
+   "context": 1000000,
+   "id": "hy4.1-flash"
   },
   {
    "context": 1048576,
