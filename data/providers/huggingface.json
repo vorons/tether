@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "huggingface",
  "models": [
   {
@@ -61,10 +61,6 @@
   {
    "context": 262144,
    "id": "Motif-Technologies/Motif-3"
-  },
-  {
-   "context": 131072,
-   "id": "NousResearch/Hermes-4-405B"
   },
   {
    "context": 1048576,
@@ -364,10 +360,6 @@
   },
   {
    "context": 262144,
-   "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
-  },
-  {
-   "context": 262144,
    "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8"
   },
   {
@@ -421,10 +413,6 @@
   {
    "context": 1048576,
    "id": "thinkingmachines/Inkling-2-Small"
-  },
-  {
-   "context": 524288,
-   "id": "thinkingmachines/Inkling-Small"
   },
   {
    "context": 131072,

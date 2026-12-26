@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "ezkielyna",
  "models": [
   {
@@ -13,6 +13,18 @@
   {
    "context": 1000000,
    "id": "deepseek-v4.1-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-3.8-flash"
   },
   {
    "context": 1048576,
@@ -41,6 +53,10 @@
   {
    "context": 1000000,
    "id": "qwen3.7-plus"
+  },
+  {
+   "context": 1000000,
+   "id": "qwen3.8-flash"
   },
   {
    "context": 1000000,

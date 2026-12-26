@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "crossmodel",
  "models": [
   {
@@ -183,16 +183,12 @@
    "id": "qwen/qwen4-max"
   },
   {
-   "context": 262144,
-   "id": "tencent/hy3"
-  },
-  {
    "context": 1048576,
    "id": "tencent/hy4"
   },
   {
    "context": 1048576,
-   "id": "tencent/hy4-flash"
+   "id": "tencent/hy4.1-flash"
   },
   {
    "context": 1000000,

@@ -1,14 +1,22 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "fortytwo",
  "models": [
   {
-   "context": 262144,
-   "id": "nvidia/nemotron-3.5-super-vl"
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash-1214"
   },
   {
-   "context": 262144,
+   "context": 1048576,
+   "id": "fortytwo/laser-blue"
+  },
+  {
+   "context": 1048576,
    "id": "qwen/qwen3.8-27b"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b"
   }
  ],
  "schema": 1

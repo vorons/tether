@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "kenari",
  "models": [
   {
@@ -227,6 +227,10 @@
    "id": "kimi-k3-1-pro-abliterated"
   },
   {
+   "context": 0,
+   "id": "krea-3"
+  },
+  {
    "context": 131072,
    "id": "lyria-3-5"
   },
@@ -309,6 +313,10 @@
   {
    "context": 1000000,
    "id": "nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "context": 8192,
+   "id": "qwen-image"
   },
   {
    "context": 1000000,

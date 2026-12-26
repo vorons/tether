@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "chutes",
  "models": [
   {
@@ -21,6 +21,10 @@
   {
    "context": 262144,
    "id": "Qwen/Qwen3.8-27B-TEE"
+  },
+  {
+   "context": 1000000,
+   "id": "Qwen/Qwen3.8-Flash"
   },
   {
    "context": 1000000,
@@ -48,11 +52,27 @@
   },
   {
    "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4-Flash-0731"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4-Pro"
+  },
+  {
+   "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4-Pro-0813"
   },
   {
    "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash"
+  },
+  {
+   "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "context": 1048576,
@@ -75,12 +95,20 @@
    "id": "moonshotai/Kimi-K3-TEE"
   },
   {
+   "context": 1048576,
+   "id": "moonshotai/Kimi-K3.1-Pro-TEE"
+  },
+  {
    "context": 262144,
    "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE"
   },
   {
    "context": 262144,
    "id": "sn120/SN120-I-9B-TEE"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/Hy4.1-Flash-TEE"
   },
   {
    "context": 262144,
@@ -101,6 +129,14 @@
   {
    "context": 1048576,
    "id": "zai-org/GLM-5.3"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.3-Prime"
+  },
+  {
+   "context": 1048576,
+   "id": "zai-org/GLM-5.4"
   }
  ],
  "schema": 1

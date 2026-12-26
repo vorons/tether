@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "nano-gpt",
  "models": [
   {
@@ -1015,6 +1015,10 @@
    "id": "inclusionai/ling-3.2-flash"
   },
   {
+   "context": 262144,
+   "id": "inclusionai/ling-3.3-flash"
+  },
+  {
    "context": 131072,
    "id": "inclusionai/lingsante-3.1-air-vl"
   },
@@ -1051,6 +1055,10 @@
    "id": "longcat-2.0:thinking"
   },
   {
+   "context": 1040000,
+   "id": "lyber/cyberseek-1214"
+  },
+  {
    "context": 1048576,
    "id": "lyber/deepseek-v4.1-flash-1214-abliterated"
   },
@@ -1061,6 +1069,10 @@
   {
    "context": 1048576,
    "id": "lyber/ergo-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "lyber/hy4.1-flash-abliterated"
   },
   {
    "context": 1048576,
@@ -1312,6 +1324,10 @@
   },
   {
    "context": 1048576,
+   "id": "moonshotai/kimi-k3.2-flash"
+  },
+  {
+   "context": 1048576,
    "id": "moonshotai/kimi-latest"
   },
   {
@@ -1363,7 +1379,7 @@
    "id": "nvidia/nemotron-3-super-120b-a12b:thinking"
   },
   {
-   "context": 512288,
+   "context": 1000000,
    "id": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {

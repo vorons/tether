@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "infer",
  "models": [
   {
@@ -57,6 +57,10 @@
   {
    "context": 271999,
    "id": "infer/gpt-5.5:low-cost"
+  },
+  {
+   "context": 271999,
+   "id": "infer/gpt-5.6-luna:low-cost"
   },
   {
    "context": 271999,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "byteplus",
  "models": [
   {
@@ -11,8 +11,16 @@
    "id": "deepseek-v4-1-flash-261017"
   },
   {
+   "context": 1048576,
+   "id": "deepseek-v4-1-flash-261214"
+  },
+  {
    "context": 1000000,
    "id": "deepseek-v4-1-flash-economy-261017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4-1-flash-economy-261214"
   },
   {
    "context": 1000000,
@@ -41,6 +49,10 @@
   {
    "context": 1000000,
    "id": "glm-5-3-flash-260828"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5-4-261123"
   },
   {
    "context": 262144,

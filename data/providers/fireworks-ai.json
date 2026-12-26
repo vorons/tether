@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "fireworks-ai",
  "models": [
   {
@@ -33,6 +33,10 @@
   {
    "context": 524288,
    "id": "accounts/fireworks/models/hy4-flash"
+  },
+  {
+   "context": 524283,
+   "id": "accounts/fireworks/models/hy4p1-flash"
   },
   {
    "context": 1048576,

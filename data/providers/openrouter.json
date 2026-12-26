@@ -1,5 +1,5 @@
 {
- "generated_at": 1798198207,
+ "generated_at": 1798282661,
  "id": "openrouter",
  "models": [
   {
@@ -636,6 +636,10 @@
   },
   {
    "context": 1048576,
+   "id": "moonshotai/kimi-k3.2-flash"
+  },
+  {
+   "context": 1048576,
    "id": "moonshotai/kimi-k3:tee"
   },
   {
@@ -1249,6 +1253,10 @@
   {
    "context": 1048576,
    "id": "tencent/hy4.1-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "tencent/hy4.1-flash:tee"
   },
   {
    "context": 131072,
