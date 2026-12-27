@@ -1,17 +1,17 @@
 {
- "generated_at": 1798282661,
+ "generated_at": 1798369725,
  "id": "oathbreaker",
  "models": [
   {
-   "context": 524288,
+   "context": 1048576,
    "id": "oathbreaker-deepseek-v4.1-flash"
   },
   {
-   "context": 524288,
+   "context": 1048576,
    "id": "oathbreaker-deepseek-v4.1-flash-1214"
   },
   {
-   "context": 524288,
+   "context": 1048576,
    "id": "oathbreaker-deepseek-v4.1-flash-fast"
   },
   {

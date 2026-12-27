@@ -1,5 +1,5 @@
 {
- "generated_at": 1798282661,
+ "generated_at": 1798369725,
  "id": "lyceum",
  "models": [
   {
@@ -45,6 +45,10 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.4"
   }
  ],
  "schema": 1

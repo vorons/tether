@@ -1,5 +1,5 @@
 {
- "generated_at": 1798282661,
+ "generated_at": 1798369725,
  "id": "nano-gpt",
  "models": [
   {
@@ -191,6 +191,10 @@
    "id": "TEE/gpt-oss-120b"
   },
   {
+   "context": 1048576,
+   "id": "TEE/hy4.1-flash"
+  },
+  {
    "context": 524288,
    "id": "TEE/inkling-2-small"
   },
@@ -209,6 +213,18 @@
   {
    "context": 128000,
    "id": "TEE/llama3-3-70b"
+  },
+  {
+   "context": 131072,
+   "id": "TEE/mistral-nemo-instruct-2407"
+  },
+  {
+   "context": 262144,
+   "id": "TEE/qwen3-coder-next"
+  },
+  {
+   "context": 262144,
+   "id": "TEE/qwen3-vl-30b-a3b-instruct"
   },
   {
    "context": 262144,
@@ -1163,6 +1179,14 @@
    "id": "microsoft/wizardlm-2-8x22b"
   },
   {
+   "context": 1048576,
+   "id": "mindlab/macaron-v1.1-venti-max"
+  },
+  {
+   "context": 1048576,
+   "id": "mindlab/macaron-v1.1-venti-ultra"
+  },
+  {
    "context": 1000000,
    "id": "minimax/minimax-latest"
   },
@@ -1401,6 +1425,10 @@
   {
    "context": 262144,
    "id": "nvidia/nemotron-3.5-super-vl"
+  },
+  {
+   "context": 262144,
+   "id": "obliteratus/glm-5.4-obliterated"
   },
   {
    "context": 1000000,
@@ -2123,6 +2151,10 @@
    "id": "uncensoredlabs/mistral-5-nano-abliterated"
   },
   {
+   "context": 262144,
+   "id": "uncensoredlabs/muse-glimmer-1.5-abliterated"
+  },
+  {
    "context": 32768,
    "id": "universal-summarizer"
   },
@@ -2365,6 +2397,10 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.4-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "z-ai/glm-5.4-uncensored:free"
   },
   {
    "context": 1048576,

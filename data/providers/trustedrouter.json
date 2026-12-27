@@ -1,5 +1,5 @@
 {
- "generated_at": 1798282661,
+ "generated_at": 1798369725,
  "id": "trustedrouter",
  "models": [
   {
@@ -285,6 +285,10 @@
   {
    "context": 262144,
    "id": "inclusionai/ling-3.2-flash"
+  },
+  {
+   "context": 262144,
+   "id": "inclusionai/ling-3.3-flash"
   },
   {
    "context": 131072,
@@ -809,6 +813,14 @@
   {
    "context": 1000000,
    "id": "stepfun/step-5-preview"
+  },
+  {
+   "context": 4000000,
+   "id": "subquadratic/subq-savant-1.4"
+  },
+  {
+   "context": 4000000,
+   "id": "subquadratic/subq-savant-1.5"
   },
   {
    "context": 262144,

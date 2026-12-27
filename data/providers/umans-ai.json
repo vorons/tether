@@ -1,5 +1,5 @@
 {
- "generated_at": 1798282661,
+ "generated_at": 1798369725,
  "id": "umans-ai",
  "models": [
   {
@@ -23,7 +23,7 @@
    "id": "umans-ergo"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "umans-flash"
   },
   {
@@ -33,6 +33,10 @@
   {
    "context": 1048576,
    "id": "umans-glm-5.3-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "umans-glm-5.4"
   },
   {
    "context": 1048576,

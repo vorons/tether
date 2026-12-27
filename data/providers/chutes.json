@@ -1,10 +1,22 @@
 {
- "generated_at": 1798282661,
+ "generated_at": 1798369725,
  "id": "chutes",
  "models": [
   {
    "context": 1048576,
    "id": "Amazon-FMR/Ergo-TEE"
+  },
+  {
+   "context": 262144,
+   "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-TEE"
+  },
+  {
+   "context": 262144,
+   "id": "Qwen/Qwen3-Coder-Next-TEE"
+  },
+  {
+   "context": 262144,
+   "id": "Qwen/Qwen3-VL-30B-A3B-Instruct-TEE"
   },
   {
    "context": 262144,
@@ -51,6 +63,10 @@
    "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE"
   },
   {
+   "context": 163840,
+   "id": "deepseek-ai/DeepSeek-V3.2-TEE"
+  },
+  {
    "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4-Flash-0731"
   },
@@ -87,6 +103,14 @@
    "id": "google/gemma-4-31B-turbo-TEE"
   },
   {
+   "context": 1048576,
+   "id": "meta/Muse-Glimmer-1.5-30B-TEE"
+  },
+  {
+   "context": 131072,
+   "id": "mistralai/Mistral-Nemo-Instruct-2407-TEE"
+  },
+  {
    "context": 262144,
    "id": "moonshotai/Kimi-K2.7-Code"
   },
@@ -97,6 +121,10 @@
   {
    "context": 1048576,
    "id": "moonshotai/Kimi-K3.1-Pro-TEE"
+  },
+  {
+   "context": 131072,
+   "id": "openai/gpt-oss-120b-TEE"
   },
   {
    "context": 262144,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798282661,
+ "generated_at": 1798369725,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -6252,6 +6252,18 @@
     },
     {
      "context": 262144,
+     "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-TEE"
+    },
+    {
+     "context": 262144,
+     "id": "Qwen/Qwen3-Coder-Next-TEE"
+    },
+    {
+     "context": 262144,
+     "id": "Qwen/Qwen3-VL-30B-A3B-Instruct-TEE"
+    },
+    {
+     "context": 262144,
      "id": "Qwen/Qwen3.5-27B-TEE"
     },
     {
@@ -6295,6 +6307,10 @@
      "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE"
     },
     {
+     "context": 163840,
+     "id": "deepseek-ai/DeepSeek-V3.2-TEE"
+    },
+    {
      "context": 1000000,
      "id": "deepseek-ai/DeepSeek-V4-Flash-0731"
     },
@@ -6331,6 +6347,14 @@
      "id": "google/gemma-4-31B-turbo-TEE"
     },
     {
+     "context": 1048576,
+     "id": "meta/Muse-Glimmer-1.5-30B-TEE"
+    },
+    {
+     "context": 131072,
+     "id": "mistralai/Mistral-Nemo-Instruct-2407-TEE"
+    },
+    {
      "context": 262144,
      "id": "moonshotai/Kimi-K2.7-Code"
     },
@@ -6341,6 +6365,10 @@
     {
      "context": 1048576,
      "id": "moonshotai/Kimi-K3.1-Pro-TEE"
+    },
+    {
+     "context": 131072,
+     "id": "openai/gpt-oss-120b-TEE"
     },
     {
      "context": 262144,
@@ -9519,6 +9547,10 @@
     {
      "context": 262144,
      "id": "inclusionAI/Ling-3.2-flash"
+    },
+    {
+     "context": 262144,
+     "id": "inclusionAI/Ling-3.3-flash"
     },
     {
      "context": 131072,
@@ -17544,6 +17576,10 @@
      "id": "deepseek/deepseek-v3.2-thinking"
     },
     {
+     "context": 163840,
+     "id": "deepseek/deepseek-v3.2:tee"
+    },
+    {
      "context": 1048576,
      "id": "deepseek/deepseek-v4-flash"
     },
@@ -17932,6 +17968,10 @@
      "id": "meta/muse-glimmer-1.5"
     },
     {
+     "context": 1048576,
+     "id": "meta/muse-glimmer-1.5:tee"
+    },
+    {
      "context": 131072,
      "id": "meta/muse-glimmer-30b"
     },
@@ -18032,6 +18072,10 @@
      "id": "mistralai/mistral-nemo"
     },
     {
+     "context": 131072,
+     "id": "mistralai/mistral-nemo:tee"
+    },
+    {
      "context": 262144,
      "id": "mistralai/mistral-small"
     },
@@ -18098,10 +18142,6 @@
     {
      "context": 1048576,
      "id": "moonshotai/kimi-k3.2-flash"
-    },
-    {
-     "context": 1048576,
-     "id": "moonshotai/kimi-k3:tee"
     },
     {
      "context": 81920,
@@ -18461,6 +18501,10 @@
     },
     {
      "context": 131072,
+     "id": "openai/gpt-oss-120b:tee"
+    },
+    {
+     "context": 131072,
      "id": "openai/gpt-oss-20b"
     },
     {
@@ -18596,6 +18640,10 @@
      "id": "qwen/qwen3-30b-a3b-instruct-2507"
     },
     {
+     "context": 262144,
+     "id": "qwen/qwen3-30b-a3b-instruct-2507:tee"
+    },
+    {
      "context": 128000,
      "id": "qwen/qwen3-32b"
     },
@@ -18617,6 +18665,10 @@
     },
     {
      "context": 262144,
+     "id": "qwen/qwen3-coder-next:tee"
+    },
+    {
+     "context": 262144,
      "id": "qwen/qwen3-next-80b-a3b-instruct"
     },
     {
@@ -18626,6 +18678,10 @@
     {
      "context": 262144,
      "id": "qwen/qwen3-vl-30b-a3b-instruct"
+    },
+    {
+     "context": 262144,
+     "id": "qwen/qwen3-vl-30b-a3b-instruct:tee"
     },
     {
      "context": 262144,
@@ -18892,7 +18948,7 @@
      "id": "tencent/hy4-preview"
     },
     {
-     "context": 1024000,
+     "context": 1048576,
      "id": "tencent/hy4.1-flash"
     },
     {
@@ -19170,10 +19226,6 @@
     {
      "context": 1048576,
      "id": "~moonshotai/kimi-latest"
-    },
-    {
-     "context": 1048576,
-     "id": "~moonshotai/kimi-latest:tee"
     },
     {
      "context": 1048576,
@@ -23566,6 +23618,10 @@
     {
      "context": 1048576,
      "id": "z-ai/glm-5.3-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "z-ai/glm-5.4"
     }
    ],
    "wire": "openai"
@@ -24354,47 +24410,23 @@
    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "models": [
     {
-     "context": 262144,
-     "id": "Qwen/Qwen3.5-122B-A10B"
-    },
-    {
-     "context": 262144,
-     "id": "Qwen/Qwen3.5-27B"
-    },
-    {
-     "context": 262144,
-     "id": "Qwen/Qwen3.5-35B-A3B"
-    },
-    {
-     "context": 262144,
-     "id": "Qwen/Qwen3.5-397B-A17B"
-    },
-    {
-     "context": 262144,
+     "context": 1000000,
      "id": "Qwen/Qwen3.8-27B"
     },
     {
-     "context": 262144,
+     "context": 1000000,
      "id": "Qwen/Qwen3.8-Flash-Next"
     },
     {
-     "context": 1048576,
+     "context": 1000000,
      "id": "Qwen/Qwen4-35B-A3B"
     },
     {
-     "context": 1000000,
-     "id": "ZhipuAI/GLM-5.2"
-    },
-    {
-     "context": 1000000,
-     "id": "deepseek-ai/DeepSeek-V4-Pro-0813"
-    },
-    {
-     "context": 1000000,
+     "context": 1048576,
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
     },
     {
-     "context": 1000000,
+     "context": 1048576,
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     }
    ],
@@ -24821,7 +24853,7 @@
     "NANO_GPT_API_KEY"
    ],
    "base_url": "https://nano-gpt.com/api/v1",
-   "model": "lyber/hy4.1-flash-abliterated",
+   "model": "z-ai/glm-5.4-uncensored:free",
    "models": [
     {
      "context": 32768,
@@ -25012,6 +25044,10 @@
      "id": "TEE/gpt-oss-120b"
     },
     {
+     "context": 1048576,
+     "id": "TEE/hy4.1-flash"
+    },
+    {
      "context": 524288,
      "id": "TEE/inkling-2-small"
     },
@@ -25030,6 +25066,18 @@
     {
      "context": 128000,
      "id": "TEE/llama3-3-70b"
+    },
+    {
+     "context": 131072,
+     "id": "TEE/mistral-nemo-instruct-2407"
+    },
+    {
+     "context": 262144,
+     "id": "TEE/qwen3-coder-next"
+    },
+    {
+     "context": 262144,
+     "id": "TEE/qwen3-vl-30b-a3b-instruct"
     },
     {
      "context": 262144,
@@ -25984,6 +26032,14 @@
      "id": "microsoft/wizardlm-2-8x22b"
     },
     {
+     "context": 1048576,
+     "id": "mindlab/macaron-v1.1-venti-max"
+    },
+    {
+     "context": 1048576,
+     "id": "mindlab/macaron-v1.1-venti-ultra"
+    },
+    {
      "context": 1000000,
      "id": "minimax/minimax-latest"
     },
@@ -26222,6 +26278,10 @@
     {
      "context": 262144,
      "id": "nvidia/nemotron-3.5-super-vl"
+    },
+    {
+     "context": 262144,
+     "id": "obliteratus/glm-5.4-obliterated"
     },
     {
      "context": 1000000,
@@ -26944,6 +27004,10 @@
      "id": "uncensoredlabs/mistral-5-nano-abliterated"
     },
     {
+     "context": 262144,
+     "id": "uncensoredlabs/muse-glimmer-1.5-abliterated"
+    },
+    {
      "context": 32768,
      "id": "universal-summarizer"
     },
@@ -27186,6 +27250,10 @@
     {
      "context": 1048576,
      "id": "z-ai/glm-5.4-abliterated"
+    },
+    {
+     "context": 1048576,
+     "id": "z-ai/glm-5.4-uncensored:free"
     },
     {
      "context": 1048576,
@@ -28420,18 +28488,18 @@
     "OATHBREAKER_API_KEY"
    ],
    "base_url": "https://oathbreaker.ai/v1",
-   "model": "oathbreaker-glm-5.4",
+   "model": "oathbreaker-deepseek-v4.1-flash-1214",
    "models": [
     {
-     "context": 524288,
+     "context": 1048576,
      "id": "oathbreaker-deepseek-v4.1-flash"
     },
     {
-     "context": 524288,
+     "context": 1048576,
      "id": "oathbreaker-deepseek-v4.1-flash-1214"
     },
     {
-     "context": 524288,
+     "context": 1048576,
      "id": "oathbreaker-deepseek-v4.1-flash-fast"
     },
     {
@@ -30477,6 +30545,10 @@
      "id": "deepseek/deepseek-v3.2-exp"
     },
     {
+     "context": 163840,
+     "id": "deepseek/deepseek-v3.2:tee"
+    },
+    {
      "context": 1048576,
      "id": "deepseek/deepseek-v4-flash"
     },
@@ -30777,6 +30849,10 @@
      "id": "meta/muse-glimmer-1.5"
     },
     {
+     "context": 1048576,
+     "id": "meta/muse-glimmer-1.5:tee"
+    },
+    {
      "context": 131072,
      "id": "meta/muse-glimmer-30b"
     },
@@ -30865,6 +30941,10 @@
      "id": "mistralai/mistral-nemo"
     },
     {
+     "context": 131072,
+     "id": "mistralai/mistral-nemo:tee"
+    },
+    {
      "context": 32768,
      "id": "mistralai/mistral-small-24b-instruct-2501"
     },
@@ -30915,10 +30995,6 @@
     {
      "context": 1048576,
      "id": "moonshotai/kimi-k3.2-flash"
-    },
-    {
-     "context": 1048576,
-     "id": "moonshotai/kimi-k3:tee"
     },
     {
      "context": 262144,
@@ -31178,6 +31254,10 @@
     },
     {
      "context": 131072,
+     "id": "openai/gpt-oss-120b:tee"
+    },
+    {
+     "context": 131072,
      "id": "openai/gpt-oss-20b"
     },
     {
@@ -31285,6 +31365,10 @@
      "id": "qwen/qwen3-30b-a3b-instruct-2507"
     },
     {
+     "context": 262144,
+     "id": "qwen/qwen3-30b-a3b-instruct-2507:tee"
+    },
+    {
      "context": 131072,
      "id": "qwen/qwen3-32b"
     },
@@ -31306,6 +31390,10 @@
     },
     {
      "context": 262144,
+     "id": "qwen/qwen3-coder-next:tee"
+    },
+    {
+     "context": 262144,
      "id": "qwen/qwen3-next-80b-a3b-instruct"
     },
     {
@@ -31315,6 +31403,10 @@
     {
      "context": 262144,
      "id": "qwen/qwen3-vl-30b-a3b-instruct"
+    },
+    {
+     "context": 262144,
+     "id": "qwen/qwen3-vl-30b-a3b-instruct:tee"
     },
     {
      "context": 262144,
@@ -31762,10 +31854,6 @@
     },
     {
      "context": 1048576,
-     "id": "~moonshotai/kimi-latest:tee"
-    },
-    {
-     "context": 1048576,
      "id": "~moonshotai/kimi-pro-latest"
     },
     {
@@ -32046,7 +32134,7 @@
     "ORCAROUTER_API_KEY"
    ],
    "base_url": "https://api.orcarouter.ai/v1",
-   "model": "anthropic/claude-sonnet-5.6",
+   "model": "kimi/kimi-k3.2-flash",
    "models": [
     {
      "context": 1048576,
@@ -32267,6 +32355,10 @@
     {
      "context": 1048576,
      "id": "kimi/kimi-k3.1-pro"
+    },
+    {
+     "context": 1048576,
+     "id": "kimi/kimi-k3.2-flash"
     },
     {
      "context": 1048576,
@@ -39803,7 +39895,7 @@
     "TRUSTEDROUTER_API_KEY"
    ],
    "base_url": "https://api.trustedrouter.com/v1",
-   "model": "tencent/hy4.1-flash",
+   "model": "inclusionai/ling-3.3-flash",
    "models": [
     {
      "context": 131072,
@@ -40088,6 +40180,10 @@
     {
      "context": 262144,
      "id": "inclusionai/ling-3.2-flash"
+    },
+    {
+     "context": 262144,
+     "id": "inclusionai/ling-3.3-flash"
     },
     {
      "context": 131072,
@@ -40614,6 +40710,14 @@
      "id": "stepfun/step-5-preview"
     },
     {
+     "context": 4000000,
+     "id": "subquadratic/subq-savant-1.4"
+    },
+    {
+     "context": 4000000,
+     "id": "subquadratic/subq-savant-1.5"
+    },
+    {
      "context": 262144,
      "id": "tencent/hy3"
     },
@@ -40851,7 +40955,7 @@
     "UMANS_AI_API_KEY"
    ],
    "base_url": "https://api.code.umans.ai/v1",
-   "model": "umans-ergo",
+   "model": "umans-flash",
    "models": [
     {
      "context": 1048576,
@@ -40874,7 +40978,7 @@
      "id": "umans-ergo"
     },
     {
-     "context": 262144,
+     "context": 1048576,
      "id": "umans-flash"
     },
     {
@@ -40884,6 +40988,10 @@
     {
      "context": 1048576,
      "id": "umans-glm-5.3-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "umans-glm-5.4"
     },
     {
      "context": 1048576,
@@ -40901,7 +41009,7 @@
     "UMANS_AI_CODING_PLAN_API_KEY"
    ],
    "base_url": "https://api.code.umans.ai/v1",
-   "model": "umans-ergo",
+   "model": "umans-flash",
    "models": [
     {
      "context": 1048576,
@@ -40924,7 +41032,7 @@
      "id": "umans-ergo"
     },
     {
-     "context": 262144,
+     "context": 1048576,
      "id": "umans-flash"
     },
     {
@@ -40934,6 +41042,10 @@
     {
      "context": 1048576,
      "id": "umans-glm-5.3-flash"
+    },
+    {
+     "context": 1048576,
+     "id": "umans-glm-5.4"
     },
     {
      "context": 1048576,
