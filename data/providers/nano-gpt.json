@@ -1,5 +1,5 @@
 {
- "generated_at": 1798369725,
+ "generated_at": 1798462983,
  "id": "nano-gpt",
  "models": [
   {
@@ -217,6 +217,10 @@
   {
    "context": 131072,
    "id": "TEE/mistral-nemo-instruct-2407"
+  },
+  {
+   "context": 262144,
+   "id": "TEE/qwen3-30b-a3b-instruct-2507"
   },
   {
    "context": 262144,
@@ -704,7 +708,7 @@
   },
   {
    "context": 262144,
-   "id": "deepseek/deepseek-v4.1-flash-abliterated"
+   "id": "deepseek/deepseek-v4.1-flash-abliterated-fast"
   },
   {
    "context": 1048576,
@@ -2081,10 +2085,6 @@
   {
    "context": 131072,
    "id": "sarvam-105b"
-  },
-  {
-   "context": 1000000,
-   "id": "scaledown/toolcall"
   },
   {
    "context": 128000,

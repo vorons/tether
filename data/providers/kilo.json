@@ -1,5 +1,5 @@
 {
- "generated_at": 1798369725,
+ "generated_at": 1798462983,
  "id": "kilo",
  "models": [
   {
@@ -387,11 +387,11 @@
    "id": "google/gemini-4-hydrogen"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "google/gemini-4-neon"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "google/gemini-4-neon-fast"
   },
   {
@@ -817,10 +817,6 @@
   {
    "context": 262144,
    "id": "nvidia/nemotron-3-ultra-550b-a55b"
-  },
-  {
-   "context": 1000000,
-   "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
   },
   {
    "context": 262144,
@@ -1863,7 +1859,7 @@
    "id": "~google/gemini-helium-latest"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "~google/gemini-neon-latest"
   },
   {

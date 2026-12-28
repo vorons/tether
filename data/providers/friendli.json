@@ -1,14 +1,10 @@
 {
- "generated_at": 1798369725,
+ "generated_at": 1798462983,
  "id": "friendli",
  "models": [
   {
    "context": 262144,
    "id": "google/gemma-4-31B-it"
-  },
-  {
-   "context": 1048576,
-   "id": "zai-org/GLM-5.2"
   },
   {
    "context": 1048576,

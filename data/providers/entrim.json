@@ -1,15 +1,7 @@
 {
- "generated_at": 1798369725,
+ "generated_at": 1798462983,
  "id": "entrim",
  "models": [
-  {
-   "context": 1000000,
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored"
-  },
   {
    "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"

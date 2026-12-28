@@ -1,5 +1,5 @@
 {
- "generated_at": 1798369725,
+ "generated_at": 1798462983,
  "id": "concentrate",
  "models": [
   {
@@ -405,10 +405,6 @@
   {
    "context": 262144,
    "id": "ling-3.2-flash"
-  },
-  {
-   "context": 1000000,
-   "id": "mercury-3"
   },
   {
    "context": 1048576,

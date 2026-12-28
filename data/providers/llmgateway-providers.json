@@ -1,5 +1,5 @@
 {
- "generated_at": 1798369725,
+ "generated_at": 1798462983,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -871,6 +871,10 @@
    "id": "deepinfra/ling-3.2-flash"
   },
   {
+   "context": 262144,
+   "id": "deepinfra/ling-3.3-flash"
+  },
+  {
    "context": 1048576,
    "id": "deepinfra/mimo-v2.6-flash"
   },
@@ -1036,10 +1040,6 @@
   },
   {
    "context": 1048576,
-   "id": "flexai/glm-5.2"
-  },
-  {
-   "context": 1048576,
    "id": "flexai/glm-5.3-flash"
   },
   {
@@ -1049,6 +1049,10 @@
   {
    "context": 131072,
    "id": "flexai/gpt-oss-120b"
+  },
+  {
+   "context": 1048576,
+   "id": "flexai/inkling-2-mini"
   },
   {
    "context": 1048576,

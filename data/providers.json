@@ -1,5 +1,5 @@
 {
- "generated_at": 1798369725,
+ "generated_at": 1798462983,
  "providers": {
   "302ai": {
    "api_key_env": [
@@ -7884,10 +7884,6 @@
      "id": "ling-3.2-flash"
     },
     {
-     "context": 1000000,
-     "id": "mercury-3"
-    },
-    {
      "context": 1048576,
      "id": "mimo-v2.6-flash"
     },
@@ -11846,14 +11842,6 @@
    "models": [
     {
      "context": 1000000,
-     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-    },
-    {
-     "context": 1000000,
-     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored"
-    },
-    {
-     "context": 1000000,
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
@@ -13047,10 +13035,6 @@
     {
      "context": 262144,
      "id": "google/gemma-4-31B-it"
-    },
-    {
-     "context": 1048576,
-     "id": "zai-org/GLM-5.2"
     },
     {
      "context": 1048576,
@@ -17106,6 +17090,10 @@
      "id": "glm-5-4"
     },
     {
+     "context": 1000000,
+     "id": "glm-5-4-abliterated"
+    },
+    {
      "context": 1050000,
      "id": "gpt-5-6-luna"
     },
@@ -17740,11 +17728,11 @@
      "id": "google/gemini-4-hydrogen"
     },
     {
-     "context": 1000000,
+     "context": 1048576,
      "id": "google/gemini-4-neon"
     },
     {
-     "context": 1000000,
+     "context": 1048576,
      "id": "google/gemini-4-neon-fast"
     },
     {
@@ -18170,10 +18158,6 @@
     {
      "context": 262144,
      "id": "nvidia/nemotron-3-ultra-550b-a55b"
-    },
-    {
-     "context": 1000000,
-     "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
     },
     {
      "context": 262144,
@@ -19216,7 +19200,7 @@
      "id": "~google/gemini-helium-latest"
     },
     {
-     "context": 1000000,
+     "context": 1048576,
      "id": "~google/gemini-neon-latest"
     },
     {
@@ -19849,7 +19833,7 @@
     "LLMGATEWAY_API_KEY"
    ],
    "base_url": "https://api.llmgateway.io/v1",
-   "model": "hy4.1-flash",
+   "model": "ling-3.3-flash",
    "models": [
     {
      "context": 131072,
@@ -20508,6 +20492,10 @@
      "id": "ling-3.2-flash"
     },
     {
+     "context": 262144,
+     "id": "ling-3.3-flash"
+    },
+    {
      "context": 1048576,
      "id": "mimo-v2.6-flash"
     },
@@ -20823,7 +20811,7 @@
     "LLMGATEWAY_API_KEY"
    ],
    "base_url": "https://api.llmgateway.io/v1",
-   "model": "tencent/hy4.1-flash",
+   "model": "deepinfra/ling-3.3-flash",
    "models": [
     {
      "context": 1000000,
@@ -21694,6 +21682,10 @@
      "id": "deepinfra/ling-3.2-flash"
     },
     {
+     "context": 262144,
+     "id": "deepinfra/ling-3.3-flash"
+    },
+    {
      "context": 1048576,
      "id": "deepinfra/mimo-v2.6-flash"
     },
@@ -21859,10 +21851,6 @@
     },
     {
      "context": 1048576,
-     "id": "flexai/glm-5.2"
-    },
-    {
-     "context": 1048576,
      "id": "flexai/glm-5.3-flash"
     },
     {
@@ -21872,6 +21860,10 @@
     {
      "context": 131072,
      "id": "flexai/gpt-oss-120b"
+    },
+    {
+     "context": 1048576,
+     "id": "flexai/inkling-2-mini"
     },
     {
      "context": 1048576,
@@ -24853,7 +24845,7 @@
     "NANO_GPT_API_KEY"
    ],
    "base_url": "https://nano-gpt.com/api/v1",
-   "model": "z-ai/glm-5.4-uncensored:free",
+   "model": "deepseek/deepseek-v4.1-flash-abliterated-fast",
    "models": [
     {
      "context": 32768,
@@ -25070,6 +25062,10 @@
     {
      "context": 131072,
      "id": "TEE/mistral-nemo-instruct-2407"
+    },
+    {
+     "context": 262144,
+     "id": "TEE/qwen3-30b-a3b-instruct-2507"
     },
     {
      "context": 262144,
@@ -25557,7 +25553,7 @@
     },
     {
      "context": 262144,
-     "id": "deepseek/deepseek-v4.1-flash-abliterated"
+     "id": "deepseek/deepseek-v4.1-flash-abliterated-fast"
     },
     {
      "context": 1048576,
@@ -26934,10 +26930,6 @@
     {
      "context": 131072,
      "id": "sarvam-105b"
-    },
-    {
-     "context": 1000000,
-     "id": "scaledown/toolcall"
     },
     {
      "context": 128000,
@@ -41470,10 +41462,6 @@
     {
      "context": 1000000,
      "id": "deepseek-v4-flash-0731-fast"
-    },
-    {
-     "context": 1000000,
-     "id": "deepseek-v4-pro"
     },
     {
      "context": 1000000,
