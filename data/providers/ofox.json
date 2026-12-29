@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "ofox",
  "models": [
   {
@@ -160,11 +160,19 @@
   },
   {
    "context": 1048576,
+   "id": "google/gemini-4-carbon"
+  },
+  {
+   "context": 1048576,
    "id": "google/gemini-4-helium"
   },
   {
    "context": 1048576,
    "id": "google/gemini-4-hydrogen"
+  },
+  {
+   "context": 1048576,
+   "id": "google/gemini-4-neon"
   },
   {
    "context": 204800,

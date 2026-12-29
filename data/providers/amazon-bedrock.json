@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -231,7 +231,7 @@
    "id": "eu.anthropic.claude-sonnet-5-5"
   },
   {
-   "context": 128000,
+   "context": 131072,
    "id": "eu.mistral.pixtral-large-2502-v1:0"
   },
   {
@@ -531,7 +531,7 @@
    "id": "mistral.mistral-large-3-675b-instruct"
   },
   {
-   "context": 128000,
+   "context": 131072,
    "id": "mistral.pixtral-large-2502-v1:0"
   },
   {
@@ -795,7 +795,7 @@
    "id": "us.meta.llama4-scout-17b-instruct-v1:0"
   },
   {
-   "context": 128000,
+   "context": 131072,
    "id": "us.mistral.pixtral-large-2502-v1:0"
   },
   {

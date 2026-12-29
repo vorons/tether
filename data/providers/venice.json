@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "venice",
  "models": [
   {
@@ -109,10 +109,6 @@
   {
    "context": 160000,
    "id": "deepseek-v3.2"
-  },
-  {
-   "context": 1000000,
-   "id": "deepseek-v4-1-flash-1017"
   },
   {
    "context": 1000000,

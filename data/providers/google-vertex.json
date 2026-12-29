@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "google-vertex",
  "models": [
   {
@@ -157,6 +157,10 @@
   {
    "context": 2048,
    "id": "gemini-embedding-001"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-helium"
   },
   {
    "context": 131072,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "kilo",
  "models": [
   {
@@ -323,16 +323,8 @@
    "id": "google/gemini-3-pro-image"
   },
   {
-   "context": 65536,
-   "id": "google/gemini-3-pro-image-preview"
-  },
-  {
    "context": 131072,
    "id": "google/gemini-3.1-flash-image"
-  },
-  {
-   "context": 65536,
-   "id": "google/gemini-3.1-flash-image-preview"
   },
   {
    "context": 1000000,
@@ -341,10 +333,6 @@
   {
    "context": 65536,
    "id": "google/gemini-3.1-flash-lite-image"
-  },
-  {
-   "context": 1048576,
-   "id": "google/gemini-3.1-flash-lite-preview"
   },
   {
    "context": 1000000,
@@ -659,7 +647,7 @@
    "id": "minimax/minimax-m2.7"
   },
   {
-   "context": 1048576,
+   "context": 1000000,
    "id": "minimax/minimax-m3"
   },
   {
@@ -1767,7 +1755,7 @@
    "id": "z-ai/glm-5.1:tee"
   },
   {
-   "context": 1024000,
+   "context": 1000000,
    "id": "z-ai/glm-5.2"
   },
   {

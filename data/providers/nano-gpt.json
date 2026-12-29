@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "nano-gpt",
  "models": [
   {
@@ -217,6 +217,10 @@
   {
    "context": 131072,
    "id": "TEE/mistral-nemo-instruct-2407"
+  },
+  {
+   "context": 1048576,
+   "id": "TEE/muse-glimmer-1.5"
   },
   {
    "context": 262144,
@@ -2203,10 +2207,6 @@
    "id": "x-ai/grok-4.20"
   },
   {
-   "context": 2000000,
-   "id": "x-ai/grok-4.20-multi-agent"
-  },
-  {
    "context": 1000000,
    "id": "x-ai/grok-4.3"
   },
@@ -2400,7 +2400,7 @@
   },
   {
    "context": 1048576,
-   "id": "z-ai/glm-5.4-uncensored:free"
+   "id": "z-ai/glm-5.4-uncensored"
   },
   {
    "context": 1048576,

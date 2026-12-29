@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "llmgateway",
  "models": [
   {
@@ -575,7 +575,7 @@
    "id": "hy4-preview"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "hy4.1-flash"
   },
   {
@@ -641,6 +641,10 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro-prime"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.2-flash"
   },
   {
    "context": 262144,

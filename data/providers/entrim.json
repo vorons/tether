@@ -1,7 +1,11 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "entrim",
  "models": [
+  {
+   "context": 1048576,
+   "id": "Qwen/Qwen4-35B-A3B"
+  },
   {
    "context": 1000000,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"

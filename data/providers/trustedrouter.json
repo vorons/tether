@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "trustedrouter",
  "models": [
   {
@@ -283,11 +283,7 @@
    "id": "inclusionai/ling-3.1-flash"
   },
   {
-   "context": 262144,
-   "id": "inclusionai/ling-3.2-flash"
-  },
-  {
-   "context": 262144,
+   "context": 1000000,
    "id": "inclusionai/ling-3.3-flash"
   },
   {
@@ -445,6 +441,10 @@
   {
    "context": 1048576,
    "id": "moonshotai/kimi-k3.1-pro-highspeed"
+  },
+  {
+   "context": 1048576,
+   "id": "moonshotai/kimi-k3.2-flash"
   },
   {
    "context": 8192,
@@ -835,7 +835,7 @@
    "id": "tencent/hy4"
   },
   {
-   "context": 1048576,
+   "context": 524288,
    "id": "tencent/hy4-flash"
   },
   {

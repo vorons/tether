@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "fireworks-ai",
  "models": [
   {
@@ -213,6 +213,10 @@
   {
    "context": 1048573,
    "id": "accounts/fireworks/routers/glm-5p3-us-spot"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/routers/glm-5p4-spot"
   },
   {
    "context": 1048572,

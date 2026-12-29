@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "liquid",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-1017"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-1214"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -608,6 +608,14 @@
   },
   {
    "context": 1048576,
+   "id": "baidu/deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "baidu/deepseek-v4.1-flash-latest"
+  },
+  {
+   "context": 1048576,
    "id": "baidu/ernie-5.5-flash-preview"
   },
   {
@@ -851,12 +859,20 @@
    "id": "deepinfra/glm-5.3-flash"
   },
   {
+   "context": 1000000,
+   "id": "deepinfra/glm-5.4"
+  },
+  {
    "context": 1048576,
    "id": "deepinfra/hy4"
   },
   {
    "context": 1048576,
    "id": "deepinfra/hy4-flash"
+  },
+  {
+   "context": 1048576,
+   "id": "deepinfra/hy4.1-flash"
   },
   {
    "context": 1048576,
@@ -1436,6 +1452,10 @@
   },
   {
    "context": 1048576,
+   "id": "moonshot/kimi-k3.2-flash"
+  },
+  {
+   "context": 1048576,
    "id": "morph/deepseek-v4-flash-0731"
   },
   {
@@ -1745,6 +1765,10 @@
   {
    "context": 1048576,
    "id": "prime-intellect/intellect-4"
+  },
+  {
+   "context": 1048576,
+   "id": "prime-intellect/muse-glimmer-1.5"
   },
   {
    "context": 262144,

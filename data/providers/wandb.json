@@ -1,5 +1,5 @@
 {
- "generated_at": 1798462983,
+ "generated_at": 1798547421,
  "id": "wandb",
  "models": [
   {
@@ -85,6 +85,10 @@
   {
    "context": 1048576,
    "id": "reflection/Beam-1.0-501B-A23B"
+  },
+  {
+   "context": 1048576,
+   "id": "thinkingmachines/Inkling-2-Small"
   },
   {
    "context": 1048576,
