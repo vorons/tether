@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -952,10 +952,6 @@
   },
   {
    "context": 1048576,
-   "id": "entrim/deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 1048576,
    "id": "entrim/deepseek-v4.1-flash-1214"
   },
   {
@@ -1240,7 +1236,15 @@
   },
   {
    "context": 1040000,
+   "id": "inference.net/deepseek-v4.1-flash-1214-cyber"
+  },
+  {
+   "context": 1040000,
    "id": "inference.net/deepseek-v4.1-flash-cyber"
+  },
+  {
+   "context": 1040000,
+   "id": "inference.net/deepseek-v4.1-flash-cyber-latest"
   },
   {
    "context": 1040000,
@@ -2025,10 +2029,6 @@
   {
    "context": 8192,
    "id": "tencent/hy-mt2-plus"
-  },
-  {
-   "context": 262144,
-   "id": "tencent/hy3"
   },
   {
    "context": 1000000,

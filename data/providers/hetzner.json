@@ -1,7 +1,11 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "hetzner",
  "models": [
+  {
+   "context": 262144,
+   "id": "Aleph-Alpha/Bienenelfe-1"
+  },
   {
    "context": 262144,
    "id": "Aleph-Alpha/Kolibri-1"

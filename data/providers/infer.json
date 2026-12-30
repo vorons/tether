@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "infer",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 1048576,
    "id": "infer/gemini-3.5-flash-lite:low-cost"
+  },
+  {
+   "context": 1048576,
+   "id": "infer/gemini-3.6-flash:low-cost"
   },
   {
    "context": 1048576,

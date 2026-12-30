@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "github-copilot",
  "models": [
   {
@@ -109,10 +109,6 @@
   {
    "context": 1050000,
    "id": "gpt-6.3-astra"
-  },
-  {
-   "context": 500000,
-   "id": "grok-4.5"
   },
   {
    "context": 500000,

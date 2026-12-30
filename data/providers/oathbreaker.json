@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "oathbreaker",
  "models": [
   {
@@ -25,6 +25,10 @@
   {
    "context": 1048576,
    "id": "oathbreaker-glm-5.4"
+  },
+  {
+   "context": 356882,
+   "id": "oathbreaker-hy4.1-flash"
   },
   {
    "context": 524288,

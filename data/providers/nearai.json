@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "nearai",
  "models": [
   {
@@ -141,10 +141,6 @@
   {
    "context": 1048576,
    "id": "google/gemini-helium"
-  },
-  {
-   "context": 1048576,
-   "id": "moonshotai/kimi-k3"
   },
   {
    "context": 327680,

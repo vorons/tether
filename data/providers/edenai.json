@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "edenai",
  "models": [
   {
@@ -115,7 +115,7 @@
    "id": "deepseek-chat"
   },
   {
-   "context": 163840,
+   "context": 128000,
    "id": "deepseek-r1"
   },
   {
@@ -125,10 +125,6 @@
   {
    "context": 163840,
    "id": "deepseek-v3"
-  },
-  {
-   "context": 163840,
-   "id": "deepseek-v3-0324"
   },
   {
    "context": 1048576,
@@ -531,10 +527,6 @@
    "id": "gpt-oss-safeguard-20b"
   },
   {
-   "context": 131072,
-   "id": "granite-4.2-8b"
-  },
-  {
    "context": 2000000,
    "id": "grok-4-fast-non-reasoning"
   },
@@ -567,15 +559,7 @@
    "id": "grok-4.7"
   },
   {
-   "context": 131072,
-   "id": "hermes-3-llama-3.1-405b"
-  },
-  {
-   "context": 131072,
-   "id": "hermes-3-llama-3.1-70b"
-  },
-  {
-   "context": 262144,
+   "context": 256000,
    "id": "hy3"
   },
   {
@@ -583,12 +567,8 @@
    "id": "hy4"
   },
   {
-   "context": 1048576,
+   "context": 1000000,
    "id": "hy4-preview"
-  },
-  {
-   "context": 524288,
-   "id": "inkling"
   },
   {
    "context": 1048576,
@@ -597,14 +577,6 @@
   {
    "context": 1048576,
    "id": "inkling-2-small"
-  },
-  {
-   "context": 524288,
-   "id": "inkling-small"
-  },
-  {
-   "context": 131072,
-   "id": "kimi-k2-instruct"
   },
   {
    "context": 256000,
@@ -639,24 +611,16 @@
    "id": "kimi-k3.1-pro-highspeed"
   },
   {
-   "context": 131072,
+   "context": 1048576,
+   "id": "kimi-k3.2-flash"
+  },
+  {
+   "context": 128000,
    "id": "llama-3.1-70b-instruct"
   },
   {
-   "context": 131072,
+   "context": 128000,
    "id": "llama-3.1-8b-instruct"
-  },
-  {
-   "context": 131072,
-   "id": "llama-3.1-nemotron-70b-instruct"
-  },
-  {
-   "context": 131072,
-   "id": "llama-3.2-11b-vision-instruct"
-  },
-  {
-   "context": 131072,
-   "id": "llama-3.2-3b-instruct"
   },
   {
    "context": 131072,
@@ -677,6 +641,10 @@
   {
    "context": 512,
    "id": "llama-prompt-guard-2-86m"
+  },
+  {
+   "context": 1048576,
+   "id": "lyria-4"
   },
   {
    "context": 262144,
@@ -791,7 +759,7 @@
    "id": "mistral-small-latest"
   },
   {
-   "context": 32768,
+   "context": 32000,
    "id": "mixtral-8x7b-instruct-v0.1"
   },
   {
@@ -817,14 +785,6 @@
   {
    "context": 1048576,
    "id": "muse-wonder-1.0"
-  },
-  {
-   "context": 4096,
-   "id": "mythomax-l2-13b"
-  },
-  {
-   "context": 262144,
-   "id": "nemotron-3-nano-30b-a3b"
   },
   {
    "context": 262144,
@@ -876,19 +836,11 @@
   },
   {
    "context": 32768,
-   "id": "qwen2.5-7b-instruct"
-  },
-  {
-   "context": 32768,
    "id": "qwen2.5-coder-32b-instruct"
   },
   {
    "context": 262144,
    "id": "qwen3-235b-a22b-instruct-2507"
-  },
-  {
-   "context": 262144,
-   "id": "qwen3-235b-a22b-thinking-2507"
   },
   {
    "context": 262144,
@@ -909,10 +861,6 @@
   {
    "context": 262144,
    "id": "qwen3-coder-next"
-  },
-  {
-   "context": 256000,
-   "id": "qwen3-max"
   },
   {
    "context": 262144,
@@ -979,19 +927,11 @@
    "id": "sonar-reasoning-pro"
   },
   {
-   "context": 262144,
-   "id": "step-3.5-flash"
-  },
-  {
-   "context": 262144,
-   "id": "step-3.7-flash"
-  },
-  {
    "context": 1048576,
    "id": "step-5"
   },
   {
-   "context": 1048576,
+   "context": 1000000,
    "id": "step-5-preview"
   },
   {
@@ -1005,10 +945,6 @@
   {
    "context": 32768,
    "id": "voxtral-small-latest"
-  },
-  {
-   "context": 65536,
-   "id": "wizardlm-2-8x22b"
   },
   {
    "context": 1000000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "requesty",
  "models": [
   {
@@ -693,6 +693,10 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro@eu"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.2-flash"
   },
   {
    "context": 1048576,

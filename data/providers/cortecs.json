@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "cortecs",
  "models": [
   {
@@ -139,7 +139,7 @@
    "id": "gemma-4-26b-a4b-it"
   },
   {
-   "context": 262000,
+   "context": 262144,
    "id": "gemma-4-31b-it"
   },
   {
@@ -347,7 +347,7 @@
    "id": "mistral-small-2603"
   },
   {
-   "context": 131000,
+   "context": 128000,
    "id": "mistral-small-3.2-24b-instruct-2506"
   },
   {

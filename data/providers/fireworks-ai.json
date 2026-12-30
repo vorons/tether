@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "fireworks-ai",
  "models": [
   {
@@ -289,6 +289,10 @@
   {
    "context": 1048576,
    "id": "accounts/fireworks/routers/muse-spark-open-spot"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/routers/muse-spark-open-ultrafast"
   },
   {
    "context": 262144,

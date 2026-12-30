@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "nebius",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 1048576,
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
   },
   {
    "context": 110000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "nano-gpt",
  "models": [
   {
@@ -511,6 +511,10 @@
    "id": "baidu/ernie-light-dt-1.0-intl"
   },
   {
+   "context": 65536,
+   "id": "bsc-lt/alia-40b-instruct"
+  },
+  {
    "context": 262144,
    "id": "bytedance-seed/seed-2-1-turbo"
   },
@@ -541,10 +545,6 @@
   {
    "context": 128000,
    "id": "cohere/command-r-plus-08-2024"
-  },
-  {
-   "context": 256000,
-   "id": "command-a-reasoning-08-2025"
   },
   {
    "context": 1048576,
@@ -1007,14 +1007,6 @@
    "id": "ibm-granite/granite-4.2-8b"
   },
   {
-   "context": 260000,
-   "id": "inception/mercury-2.5-preview"
-  },
-  {
-   "context": 1000000,
-   "id": "inception/mercury-3"
-  },
-  {
    "context": 262144,
    "id": "inclusionai/ling-3.0-flash"
   },
@@ -1071,6 +1063,14 @@
    "id": "liquid/lfm-2.5-24b-a2b"
   },
   {
+   "context": 1048576,
+   "id": "logitshq/deepseek-v4.1-flash-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "logitshq/kimi-k3.1-pro-abliterated"
+  },
+  {
    "context": 1000000,
    "id": "longcat-2.0"
   },
@@ -1117,14 +1117,6 @@
   {
    "context": 1048576,
    "id": "meituan/longcat-2.5"
-  },
-  {
-   "context": 128000,
-   "id": "mercury-2"
-  },
-  {
-   "context": 32768,
-   "id": "mercury-coder-small"
   },
   {
    "context": 131072,
@@ -1651,6 +1643,10 @@
    "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"
   },
   {
+   "context": 262144,
+   "id": "openuncensored/nemochonk-nano-95b-a7b-uncensored"
+  },
+  {
    "context": 1048064,
    "id": "orca/orcacyber-ergo-1.0"
   },
@@ -2085,6 +2081,10 @@
   {
    "context": 1000000,
    "id": "routerhub/qwen4-uncensored-roleplay"
+  },
+  {
+   "context": 32768,
+   "id": "salesforce-sovereign-intelligence/sov-omni-1-mini"
   },
   {
    "context": 131072,

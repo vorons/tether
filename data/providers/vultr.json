@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "vultr",
  "models": [
   {
@@ -37,6 +37,10 @@
   {
    "context": 262144,
    "id": "qwen3.8-flash-next"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b"
   }
  ],
  "schema": 1

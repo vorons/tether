@@ -1,5 +1,5 @@
 {
- "generated_at": 1798547421,
+ "generated_at": 1798631505,
  "id": "trustedrouter",
  "models": [
   {
@@ -273,10 +273,6 @@
   {
    "context": 131072,
    "id": "ibm-granite/granite-4.2-8b"
-  },
-  {
-   "context": 1000000,
-   "id": "inception/mercury-3"
   },
   {
    "context": 1000000,
