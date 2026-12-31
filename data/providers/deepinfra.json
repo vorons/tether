@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "deepinfra",
  "models": [
   {
@@ -281,6 +281,10 @@
   {
    "context": 131072,
    "id": "openai/gpt-oss-20b"
+  },
+  {
+   "context": 32768,
+   "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "prime",
  "models": [
   {
@@ -57,6 +57,10 @@
   {
    "context": 1048576,
    "id": "deepseek/deepseek-v4-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek/deepseek-v4.1-flash"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "nano-gpt",
  "models": [
   {
@@ -132,10 +132,6 @@
   },
   {
    "context": 1048576,
-   "id": "TEE/deepseek-v4.1-flash"
-  },
-  {
-   "context": 1048576,
    "id": "TEE/deepseek-v4.1-flash-1214"
   },
   {
@@ -185,6 +181,10 @@
   {
    "context": 1048576,
    "id": "TEE/glm-5.3-uncensored"
+  },
+  {
+   "context": 262144,
+   "id": "TEE/glm-5.4"
   },
   {
    "context": 131072,
@@ -563,10 +563,6 @@
    "id": "dealignai/deepseek-v4.1-flash-1214-uncensored:thinking"
   },
   {
-   "context": 262144,
-   "id": "dealignai/qwen4-35b-a3b-abliterated"
-  },
-  {
    "context": 163840,
    "id": "deepseek-ai/DeepSeek-R1-0528"
   },
@@ -941,6 +937,10 @@
   {
    "context": 262144,
    "id": "google/gemma-4-31b-it:thinking"
+  },
+  {
+   "context": 32768,
+   "id": "hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive"
   },
   {
    "context": 1048576,
@@ -1355,6 +1355,14 @@
    "id": "moonshotai/kimi-latest"
   },
   {
+   "context": 1048576,
+   "id": "mrfakename/deepseek-v4.1-flash-1214-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking"
+  },
+  {
    "context": 6000,
    "id": "nano-gpt-help"
   },
@@ -1377,6 +1385,10 @@
   {
    "context": 1000000,
    "id": "nanogpt/coding-router:medium"
+  },
+  {
+   "context": 262144,
+   "id": "nipux/blitz-1"
   },
   {
    "context": 1048576,
@@ -1636,11 +1648,35 @@
   },
   {
    "context": 1048576,
+   "id": "openuncensored/deepseek-rsi"
+  },
+  {
+   "context": 1048576,
+   "id": "openuncensored/deepseek-rsi:thinking"
+  },
+  {
+   "context": 1048576,
    "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored"
   },
   {
    "context": 1048576,
    "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"
+  },
+  {
+   "context": 262144,
+   "id": "openuncensored/inkling-2-mini-uncensored"
+  },
+  {
+   "context": 262144,
+   "id": "openuncensored/inkling-2-small-uncensored"
+  },
+  {
+   "context": 1048576,
+   "id": "openuncensored/kimi-k3.1-pro-uncensored"
+  },
+  {
+   "context": 262144,
+   "id": "openuncensored/muse-glimmer-1.5-30b-uncensored"
   },
   {
    "context": 262144,

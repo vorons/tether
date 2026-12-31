@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "edenai",
  "models": [
   {
@@ -153,10 +153,6 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-1017"
-  },
-  {
-   "context": 262144,
-   "id": "devstral-medium-latest"
   },
   {
    "context": 1048576,
@@ -329,14 +325,6 @@
   {
    "context": 202752,
    "id": "glm-5v-turbo"
-  },
-  {
-   "context": 4097,
-   "id": "gpt-3.5-turbo"
-  },
-  {
-   "context": 8191,
-   "id": "gpt-4"
   },
   {
    "context": 1047576,
@@ -527,10 +515,6 @@
    "id": "gpt-oss-safeguard-20b"
   },
   {
-   "context": 2000000,
-   "id": "grok-4-fast-non-reasoning"
-  },
-  {
    "context": 1000000,
    "id": "grok-4.20-0309-non-reasoning"
   },
@@ -559,16 +543,8 @@
    "id": "grok-4.7"
   },
   {
-   "context": 256000,
-   "id": "hy3"
-  },
-  {
    "context": 1048576,
    "id": "hy4"
-  },
-  {
-   "context": 1000000,
-   "id": "hy4-preview"
   },
   {
    "context": 1048576,
@@ -643,10 +619,6 @@
    "id": "llama-prompt-guard-2-86m"
   },
   {
-   "context": 1048576,
-   "id": "lyria-4"
-  },
-  {
    "context": 262144,
    "id": "magistral-medium-latest"
   },
@@ -707,10 +679,6 @@
    "id": "mistral-5-nano"
   },
   {
-   "context": 131072,
-   "id": "mistral-large-2407"
-  },
-  {
    "context": 262144,
    "id": "mistral-large-2512"
   },
@@ -737,10 +705,6 @@
   {
    "context": 262144,
    "id": "mistral-medium-latest"
-  },
-  {
-   "context": 131072,
-   "id": "mistral-nemo"
   },
   {
    "context": 128000,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "neuralwatt",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 262128,
    "id": "gemma-4-31b"
+  },
+  {
+   "context": 262128,
+   "id": "gemma-4-31b-flex"
   },
   {
    "context": 1048560,
@@ -67,11 +71,11 @@
    "id": "nw-large-flex"
   },
   {
-   "context": 262128,
+   "context": 1048560,
    "id": "nw-small"
   },
   {
-   "context": 262128,
+   "context": 1048560,
    "id": "nw-small-flex"
   },
   {
@@ -83,16 +87,28 @@
    "id": "qwen-3.8-27b-flex"
   },
   {
-   "context": 262128,
+   "context": 1048560,
    "id": "qwen3.6-35b"
   },
   {
-   "context": 262128,
+   "context": 1048560,
    "id": "qwen3.6-35b-fast"
   },
   {
-   "context": 262128,
+   "context": 1048560,
    "id": "qwen3.6-35b-flex"
+  },
+  {
+   "context": 1048560,
+   "id": "qwen4-35b"
+  },
+  {
+   "context": 1048560,
+   "id": "qwen4-35b-fast"
+  },
+  {
+   "context": 1048560,
+   "id": "qwen4-35b-flex"
   }
  ],
  "schema": 1

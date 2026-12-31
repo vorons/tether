@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "opencode",
  "models": [
   {
@@ -101,6 +101,10 @@
   {
    "context": 1048576,
    "id": "crouton-alpha-free"
+  },
+  {
+   "context": 1048576,
+   "id": "crux-alpha-free"
   },
   {
    "context": 1000000,

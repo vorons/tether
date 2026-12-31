@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "llmgateway",
  "models": [
   {
@@ -161,6 +161,10 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-abliterated-latest"
   },
   {
    "context": 1040000,
@@ -815,7 +819,7 @@
    "id": "nemotron-3-ultra-550b"
   },
   {
-   "context": 262144,
+   "context": 1048576,
    "id": "nemotron-3.5-super-vl"
   },
   {

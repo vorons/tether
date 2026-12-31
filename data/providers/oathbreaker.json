@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "oathbreaker",
  "models": [
   {
@@ -33,6 +33,10 @@
   {
    "context": 524288,
    "id": "oathbreaker-kimi-k3.1-pro"
+  },
+  {
+   "context": 131072,
+   "id": "oathbreaker-muse-glimmer-1.5"
   },
   {
    "context": 524288,

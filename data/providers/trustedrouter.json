@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "trustedrouter",
  "models": [
   {
@@ -325,10 +325,6 @@
   {
    "context": 1048576,
    "id": "meta/muse-wonder"
-  },
-  {
-   "context": 1000000,
-   "id": "minimax/minimax-m2"
   },
   {
    "context": 196608,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "fireworks-ai",
  "models": [
   {
@@ -55,6 +55,10 @@
    "id": "accounts/fireworks/models/kimi-k3p1-pro"
   },
   {
+   "context": 1048573,
+   "id": "accounts/fireworks/models/kimi-k3p2-flash"
+  },
+  {
    "context": 512000,
    "id": "accounts/fireworks/models/minimax-m3"
   },
@@ -73,6 +77,10 @@
   {
    "context": 262144,
    "id": "accounts/fireworks/models/nemotron-3-ultra-nvfp4"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/models/nemotron-3p5-super-vl"
   },
   {
    "context": 262144,
@@ -97,6 +105,10 @@
   {
    "context": 1048576,
    "id": "accounts/fireworks/models/ultramarine-1-flash-us"
+  },
+  {
+   "context": 1048576,
+   "id": "accounts/fireworks/models/ultramarine-1p5-flash"
   },
   {
    "context": 1048576,

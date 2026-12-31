@@ -1,5 +1,5 @@
 {
- "generated_at": 1798631505,
+ "generated_at": 1798719443,
  "id": "kenari",
  "models": [
   {
@@ -48,6 +48,10 @@
   },
   {
    "context": 1000000,
+   "id": "deepseek-v4-1-flash-1214-abliterated"
+  },
+  {
+   "context": 1000000,
    "id": "deepseek-v4-1-flash-1214-fast"
   },
   {
@@ -56,7 +60,7 @@
   },
   {
    "context": 1000000,
-   "id": "deepseek-v4-pro"
+   "id": "deepseek-v4-pro-0813"
   },
   {
    "context": 1048576,
