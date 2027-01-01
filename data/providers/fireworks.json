@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "fireworks",
  "models": [
   {
@@ -272,6 +272,10 @@
   },
   {
    "context": 1048576,
+   "id": "accounts/fireworks/routers/kimi-k3p1-pro-flex"
+  },
+  {
+   "context": 1048576,
    "id": "accounts/fireworks/routers/kimi-k3p1-pro-spot"
   },
   {
@@ -285,6 +289,18 @@
   {
    "context": 1048576,
    "id": "accounts/fireworks/routers/kimi-k3p1-pro-us-spot"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/routers/kimi-k3p2-flash-flex"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/routers/kimi-k3p2-flash-spot"
+  },
+  {
+   "context": 1048573,
+   "id": "accounts/fireworks/routers/kimi-k3p2-flash-us"
   },
   {
    "context": 1048576,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "kilo",
  "models": [
   {
@@ -629,10 +629,6 @@
   {
    "context": 1048576,
    "id": "meta/muse-wonder"
-  },
-  {
-   "context": 16384,
-   "id": "microsoft/phi-4"
   },
   {
    "context": 204800,
@@ -1797,6 +1793,10 @@
   {
    "context": 1048576,
    "id": "z-ai/glm-5.4"
+  },
+  {
+   "context": 262144,
+   "id": "z-ai/glm-5.4:tee"
   },
   {
    "context": 200000,

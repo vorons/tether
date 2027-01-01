@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "nano-gpt",
  "models": [
   {
@@ -527,6 +527,10 @@
    "id": "bytedance-seed/seed-2.0-lite"
   },
   {
+   "context": 256000,
+   "id": "bytedance/doubao-seed-2.1-pro"
+  },
+  {
    "context": 128000,
    "id": "bytedance/doubao-seed-character"
   },
@@ -1008,18 +1012,6 @@
   },
   {
    "context": 262144,
-   "id": "inclusionai/ling-3.0-flash"
-  },
-  {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-flash-vl"
-  },
-  {
-   "context": 262144,
-   "id": "inclusionai/ling-3.0-flash:thinking"
-  },
-  {
-   "context": 262144,
    "id": "inclusionai/ling-3.1-flash"
   },
   {
@@ -1305,10 +1297,6 @@
   {
    "context": 8192,
    "id": "mlabonne/NeuralDaredevil-8B-abliterated"
-  },
-  {
-   "context": 262144,
-   "id": "moonshotai/Kimi-K2-Instruct-0905"
   },
   {
    "context": 256000,
@@ -2063,6 +2051,10 @@
    "id": "qwen/qwen4-35b-a3b-abliterated"
   },
   {
+   "context": 1048576,
+   "id": "qwen/qwen4-35b-a3b-fp8-abliterated"
+  },
+  {
    "context": 262144,
    "id": "qwen/qwen4-35b-a3b-uncensored"
   },
@@ -2153,10 +2145,6 @@
   {
    "context": 30000,
    "id": "synth-2.5-pro"
-  },
-  {
-   "context": 262144,
-   "id": "tencent/hy3"
   },
   {
    "context": 1048576,

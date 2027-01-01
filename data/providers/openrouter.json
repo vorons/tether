@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "openrouter",
  "models": [
   {
@@ -515,10 +515,6 @@
    "id": "meta/muse-wonder"
   },
   {
-   "context": 16384,
-   "id": "microsoft/phi-4"
-  },
-  {
    "context": 65536,
    "id": "minimax/minimax-m2.5"
   },
@@ -537,10 +533,6 @@
   {
    "context": 1048576,
    "id": "minimax/minimax-m4"
-  },
-  {
-   "context": 256000,
-   "id": "mistralai/codestral-2508"
   },
   {
    "context": 262144,
@@ -1431,6 +1423,10 @@
    "id": "z-ai/glm-5.4"
   },
   {
+   "context": 262144,
+   "id": "z-ai/glm-5.4:tee"
+  },
+  {
    "context": 202752,
    "id": "z-ai/glm-5v-turbo"
   },
@@ -1535,7 +1531,7 @@
    "id": "~z-ai/glm-latest"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "~z-ai/glm-latest:tee"
   }
  ],

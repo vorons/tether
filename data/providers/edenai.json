@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "edenai",
  "models": [
   {
@@ -101,14 +101,6 @@
   {
    "context": 132000,
    "id": "command-r7b-12-2024"
-  },
-  {
-   "context": 1048576,
-   "id": "deep-research-max-preview-04-2026"
-  },
-  {
-   "context": 1048576,
-   "id": "deep-research-preview-04-2026"
   },
   {
    "context": 131072,
@@ -309,10 +301,6 @@
   {
    "context": 1048576,
    "id": "glm-5.3-flash"
-  },
-  {
-   "context": 1048576,
-   "id": "glm-5.3-flashx"
   },
   {
    "context": 1048576,
@@ -571,20 +559,12 @@
    "id": "kimi-k2.7-code"
   },
   {
-   "context": 262144,
-   "id": "kimi-k2.7-code-highspeed"
-  },
-  {
    "context": 1048576,
    "id": "kimi-k3"
   },
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro"
-  },
-  {
-   "context": 1048576,
-   "id": "kimi-k3.1-pro-highspeed"
   },
   {
    "context": 1048576,
@@ -649,10 +629,6 @@
   {
    "context": 1048576,
    "id": "minimax-m4"
-  },
-  {
-   "context": 1000000,
-   "id": "minimax-m4-highspeed"
   },
   {
    "context": 32768,
@@ -773,10 +749,6 @@
   {
    "context": 4096,
    "id": "palmyra-vision-7b"
-  },
-  {
-   "context": 16384,
-   "id": "phi-4"
   },
   {
    "context": 262140,

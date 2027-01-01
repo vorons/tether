@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "sandbase",
  "models": [
   {
@@ -17,6 +17,10 @@
   {
    "context": 1000000,
    "id": "deepseek/deepseek-v4-pro"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek/deepseek-v4.1-flash-1214:free"
   },
   {
    "context": 1048576,

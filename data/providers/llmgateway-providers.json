@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "llmgateway-providers",
  "models": [
   {
@@ -105,6 +105,10 @@
   {
    "context": 262144,
    "id": "alibaba/qwen3.5-35b-a3b"
+  },
+  {
+   "context": 229376,
+   "id": "alibaba/qwen3.6-27b"
   },
   {
    "context": 262144,
@@ -1003,6 +1007,10 @@
    "id": "fireworks/kimi-k3.1-pro"
   },
   {
+   "context": 1048571,
+   "id": "fireworks/kimi-k3.2-flash"
+  },
+  {
    "context": 1040384,
    "id": "fireworks/minimax-m3.1-flash"
   },
@@ -1181,22 +1189,6 @@
   {
    "context": 1048576,
    "id": "google-vertex/gemini-helium"
-  },
-  {
-   "context": 1048576,
-   "id": "greenference/glm-5.3-flash"
-  },
-  {
-   "context": 16384,
-   "id": "greenference/qwen3-14b"
-  },
-  {
-   "context": 8192,
-   "id": "greenference/qwen3-30b-a3b"
-  },
-  {
-   "context": 16384,
-   "id": "greenference/qwen3.6-27b"
   },
   {
    "context": 131072,
@@ -1881,6 +1873,10 @@
   {
    "context": 1000000,
    "id": "runware/glm-5.3-flash"
+  },
+  {
+   "context": 1000000,
+   "id": "runware/glm-5.4"
   },
   {
    "context": 950000,

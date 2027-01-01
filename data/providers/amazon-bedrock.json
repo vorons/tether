@@ -1,5 +1,5 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "amazon-bedrock",
  "models": [
   {
@@ -317,6 +317,10 @@
   {
    "context": 1048576,
    "id": "global.moonshotai.kimi-k3.1"
+  },
+  {
+   "context": 1048576,
+   "id": "global.moonshotai.kimi-k3.2-flash"
   },
   {
    "context": 1050000,
@@ -805,6 +809,10 @@
   {
    "context": 1048576,
    "id": "us.moonshotai.kimi-k3.1"
+  },
+  {
+   "context": 1048576,
+   "id": "us.moonshotai.kimi-k3.2-flash"
   },
   {
    "context": 1050000,

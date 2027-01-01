@@ -1,7 +1,11 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "cortecs",
  "models": [
+  {
+   "context": 262144,
+   "id": "bienenelfe-1.1"
+  },
   {
    "context": 200000,
    "id": "claude-4-5-sonnet"

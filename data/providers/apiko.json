@@ -1,10 +1,22 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "apiko",
  "models": [
   {
    "context": 1000000,
+   "id": "claude-fable-5-2"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-haiku-5-5"
+  },
+  {
+   "context": 1000000,
    "id": "claude-opus-5-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-opus-5-6"
   },
   {
    "context": 1000000,
@@ -12,7 +24,35 @@
   },
   {
    "context": 1000000,
+   "id": "claude-sonnet-5-6"
+  },
+  {
+   "context": 1000000,
    "id": "deepseek-v4-pro"
+  },
+  {
+   "context": 1000000,
+   "id": "deepseek-v4.1-flash-1214"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-helium"
+  },
+  {
+   "context": 1048576,
+   "id": "gemini-4-neon"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.2-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.3-astra"
+  },
+  {
+   "context": 500000,
+   "id": "grok-4.7"
   }
  ],
  "schema": 1

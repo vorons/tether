@@ -1,14 +1,22 @@
 {
- "generated_at": 1798719443,
+ "generated_at": 1798807611,
  "id": "coralbricks",
  "models": [
   {
    "context": 1048576,
-   "id": "amazon-ergo-1.0-value"
+   "id": "deepseek-v4.1-flash"
   },
   {
    "context": 1048576,
-   "id": "deepseek-v4.1-flash"
+   "id": "deepseek-v4.1-flash-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-abliterated-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "deepseek-v4.1-flash-abliterated-value"
   },
   {
    "context": 1048576,
@@ -17,6 +25,38 @@
   {
    "context": 1048576,
    "id": "deepseek-v4.1-flash-value"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.4-abliterated-value"
+  },
+  {
+   "context": 1048576,
+   "id": "glm-5.4-value"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b-abliterated"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b-abliterated-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b-abliterated-value"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b-fast"
+  },
+  {
+   "context": 1048576,
+   "id": "qwen4-35b-a3b-value"
   }
  ],
  "schema": 1
