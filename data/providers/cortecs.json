@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "cortecs",
  "models": [
   {
@@ -285,6 +285,10 @@
   {
    "context": 1048576,
    "id": "kimi-k3.1-pro"
+  },
+  {
+   "context": 1048576,
+   "id": "kimi-k3.2-flash"
   },
   {
    "context": 262144,

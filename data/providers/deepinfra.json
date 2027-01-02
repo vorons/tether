@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "deepinfra",
  "models": [
   {
@@ -183,10 +183,6 @@
    "id": "google/gemma-4-31B-it"
   },
   {
-   "context": 131072,
-   "id": "google/gemma-4-31B-it-Ultra"
-  },
-  {
    "context": 262144,
    "id": "google/gemma-4-31B-it-turbo"
   },
@@ -225,10 +221,6 @@
   {
    "context": 131072,
    "id": "meta-models/Muse-Glimmer-30B"
-  },
-  {
-   "context": 16384,
-   "id": "microsoft/phi-4"
   },
   {
    "context": 131072,
@@ -273,10 +265,6 @@
   {
    "context": 131072,
    "id": "openai/gpt-oss-120b"
-  },
-  {
-   "context": 131072,
-   "id": "openai/gpt-oss-120b-Ultra"
   },
   {
    "context": 131072,

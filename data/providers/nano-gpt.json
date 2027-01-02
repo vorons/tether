@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "nano-gpt",
  "models": [
   {
@@ -319,7 +319,7 @@
    "id": "alibaba/qwen-flash"
   },
   {
-   "context": 1000000,
+   "context": 1048576,
    "id": "amazon/ergo-1.0"
   },
   {
@@ -557,6 +557,10 @@
   {
    "context": 1048576,
    "id": "creekside/qwen4-35b-a3b-uncensored"
+  },
+  {
+   "context": 262140,
+   "id": "daily-co/phonellm-mini-alpha-2"
   },
   {
    "context": 262144,
@@ -1007,6 +1011,10 @@
    "id": "hyperresearch/ousia-1"
   },
   {
+   "context": 131000,
+   "id": "ibm-granite/granite-4.0-h-micro"
+  },
+  {
    "context": 131072,
    "id": "ibm-granite/granite-4.2-8b"
   },
@@ -1085,10 +1093,6 @@
   {
    "context": 1048576,
    "id": "lyber/ergo-abliterated"
-  },
-  {
-   "context": 1048576,
-   "id": "lyber/hy4.1-flash-abliterated"
   },
   {
    "context": 1048576,
@@ -1319,10 +1323,6 @@
    "id": "moonshotai/kimi-k2.7-code"
   },
   {
-   "context": 262144,
-   "id": "moonshotai/kimi-k2.7-code-highspeed"
-  },
-  {
    "context": 1048576,
    "id": "moonshotai/kimi-k3"
   },
@@ -1389,10 +1389,6 @@
   {
    "context": 16384,
    "id": "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF"
-  },
-  {
-   "context": 262144,
-   "id": "nvidia/nemotron-3-nano-30b-a3b"
   },
   {
    "context": 262144,
@@ -1619,7 +1615,7 @@
    "id": "openai/gpt-oss-20b"
   },
   {
-   "context": 131072,
+   "context": 128000,
    "id": "openai/gpt-oss-safeguard-20b"
   },
   {
@@ -1657,10 +1653,6 @@
   {
    "context": 262144,
    "id": "openuncensored/inkling-2-small-uncensored"
-  },
-  {
-   "context": 1048576,
-   "id": "openuncensored/kimi-k3.1-pro-uncensored"
   },
   {
    "context": 262144,
@@ -2095,6 +2087,10 @@
    "id": "relace/relace-search"
   },
   {
+   "context": 1048576,
+   "id": "river/river-1-base"
+  },
+  {
    "context": 262144,
    "id": "routerhub/gemma-4-26b-uncensored"
   },
@@ -2145,6 +2141,10 @@
   {
    "context": 30000,
    "id": "synth-2.5-pro"
+  },
+  {
+   "context": 128000,
+   "id": "synth-2.6-flash-r"
   },
   {
    "context": 1048576,

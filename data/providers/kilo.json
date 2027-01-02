@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "kilo",
  "models": [
   {
@@ -803,6 +803,10 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b"
   },
   {
+   "context": 1000000,
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
+  },
+  {
    "context": 262144,
    "id": "nvidia/nemotron-3.5-lightning"
   },
@@ -1475,6 +1479,10 @@
    "id": "ricursiveai/ripple-65b-preview"
   },
   {
+   "context": 1048576,
+   "id": "river/river-1-base"
+  },
+  {
    "context": 1000000,
    "id": "sakana/fugu-max"
   },
@@ -1629,6 +1637,10 @@
   {
    "context": 524288,
    "id": "upstage/solar-mini-4-5-free"
+  },
+  {
+   "context": 524288,
+   "id": "upstage/solar-mini4"
   },
   {
    "context": 524288,
@@ -1907,7 +1919,7 @@
    "id": "~z-ai/glm-latest"
   },
   {
-   "context": 1048576,
+   "context": 262144,
    "id": "~z-ai/glm-latest:tee"
   }
  ],

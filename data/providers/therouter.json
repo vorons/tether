@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "therouter",
  "models": [
   {
@@ -7,8 +7,28 @@
    "id": "anthropic/claude-haiku-4.5"
   },
   {
+   "context": 1000000,
+   "id": "anthropic/claude-opus-4.6"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-opus-4.7"
+  },
+  {
+   "context": 1000000,
+   "id": "anthropic/claude-sonnet-4.6"
+  },
+  {
    "context": 128000,
    "id": "openai/gpt-4o-mini"
+  },
+  {
+   "context": 1000000,
+   "id": "openai/gpt-5.4"
+  },
+  {
+   "context": 1000000,
+   "id": "openai/gpt-5.5"
   }
  ],
  "schema": 1

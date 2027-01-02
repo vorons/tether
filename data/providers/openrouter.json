@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "openrouter",
  "models": [
   {
@@ -1183,6 +1183,10 @@
    "id": "ricursiveai/ripple-65b-preview"
   },
   {
+   "context": 1048576,
+   "id": "river/river-1-base"
+  },
+  {
    "context": 1000000,
    "id": "sakana/fugu-max"
   },
@@ -1297,6 +1301,10 @@
   {
    "context": 524288,
    "id": "upstage/solar-mini-4-5"
+  },
+  {
+   "context": 524288,
+   "id": "upstage/solar-mini4"
   },
   {
    "context": 524288,

@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "huggingface",
  "models": [
   {
@@ -317,10 +317,6 @@
   {
    "context": 1048576,
    "id": "meta-models/Muse-Spark-Open-816B-A42B"
-  },
-  {
-   "context": 16384,
-   "id": "microsoft/phi-4"
   },
   {
    "context": 1048576,

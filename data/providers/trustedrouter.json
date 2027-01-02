@@ -1,5 +1,5 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "trustedrouter",
  "models": [
   {
@@ -403,7 +403,7 @@
    "id": "moonshotai/kimi-k2.7-code"
   },
   {
-   "context": 1024000,
+   "context": 262144,
    "id": "moonshotai/kimi-k2.7-code-highspeed"
   },
   {

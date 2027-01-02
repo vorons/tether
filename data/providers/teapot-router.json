@@ -1,7 +1,15 @@
 {
- "generated_at": 1798807611,
+ "generated_at": 1798889280,
  "id": "teapot-router",
  "models": [
+  {
+   "context": 1000000,
+   "id": "claude-fable-5"
+  },
+  {
+   "context": 1000000,
+   "id": "claude-fable-5-2"
+  },
   {
    "context": 200000,
    "id": "claude-haiku-4-5"
@@ -29,6 +37,22 @@
   {
    "context": 1050000,
    "id": "gpt-6.1-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.1-terra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.2-astra"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.2-sol"
+  },
+  {
+   "context": 1050000,
+   "id": "gpt-6.3-astra"
   }
  ],
  "schema": 1
